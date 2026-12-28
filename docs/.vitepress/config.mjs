@@ -11,7 +11,11 @@ export default defineConfig({
     ['meta', { name: 'robots', content: 'noindex, nofollow' }],
     ['meta', { property: 'og:site_name', content: 'Software Studio' }],
     ['meta', { property: 'og:image', content: 'https://softwarestudio.github.io/logo.webp' }],
-    ['meta', { name: 'twitter:card', content: 'summary' }]
+    ['meta', { name: 'twitter:card', content: 'summary' }],
+    // Isolated previews must not connect to live support channels.
+    ...(process.env.ISOLATED_PREVIEW === 'true' ? [] : [
+      ['script', { src: 'https://code.jivosite.com/widget/36P0LkvpSF', async: '' }]
+    ])
   ],
   transformHead({ pageData }) {
     const title = pageData.title ? pageData.title + ' | Software Studio' : 'Software Studio'
