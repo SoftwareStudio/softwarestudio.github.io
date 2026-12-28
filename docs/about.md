@@ -1,6 +1,10 @@
+---
+description: Meet Software Studio, a Manchester-based AI-assisted software engineering and architecture consultancy.
+---
+
 # About Software Studio
 
-Software Studio is a software engineering consultancy based in Manchester, UK. We help founders and development teams decide what to build, investigate what went wrong and judge when a change is ready to ship.
+Software Studio is an AI-assisted software engineering and architecture consultancy based in Manchester, UK. We help founders and development teams design software systems, guide AI-assisted implementation and assess when a change is ready to ship. Our focus is engineering decisions, technical oversight and evidence-based validation, from concept to production.
 
 ## Why engineering oversight matters
 

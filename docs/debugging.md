@@ -1,6 +1,10 @@
-# Debugging & repair
+---
+description: Evidence-based software debugging, root cause analysis, regression testing and recovery.
+---
 
-An AI assistant fixes a failing test. The next day, the same fault appears in a different screen. We investigate what the failures have in common.
+# Software debugging & recovery
+
+An AI assistant fixes a failing test. The next day, the same fault appears in a different screen. We investigate what the failures have in common, using evidence and reproducible tests rather than repeated speculative changes.
 
 ## From symptom to cause
 

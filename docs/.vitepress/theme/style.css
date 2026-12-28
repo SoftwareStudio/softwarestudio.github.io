@@ -107,3 +107,15 @@ footer .wrap{display:block}
 .end{font-size:12px;gap:10px}
 }
 @media(max-width:380px){.contact-button svg{display:none}.brand{font-size:16px}.actions{align-items:flex-start;flex-direction:column}}
+
+/* Engineering navigation and supplied brand mark. */
+.brand img{height:auto;aspect-ratio:1;object-fit:contain;border-radius:6px;flex-shrink:0}
+.services-menu{position:relative}
+.services-menu summary{cursor:pointer;white-space:nowrap}
+.services-menu summary:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.services-menu summary:hover{color:var(--green)}
+.services-dropdown{position:absolute;top:calc(100% + 16px);left:0;min-width:280px;padding:10px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px #0002}
+.services-dropdown a{display:block;padding:10px 12px;line-height:1.4}
+.contact-mobile{display:none}
+@media(max-width:1100px){nav{gap:18px}.contact-desktop{display:none}.contact-mobile{display:inline}}
+@media(max-width:850px){.services-dropdown{position:static;min-width:0;margin-top:12px;box-shadow:none}.services-menu summary{padding-block:4px}}

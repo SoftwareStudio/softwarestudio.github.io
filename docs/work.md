@@ -1,6 +1,10 @@
+---
+description: Explore Software Studio's mobile product portfolio and illustrative software engineering review questions.
+---
+
 # Our work
 
-Our mobile products illustrate the kinds of engineering questions we bring to software reviews.
+Our mobile product portfolio spans personal finance, event planning, location-based travel tools and educational games. These products illustrate the engineering questions we bring to system design, implementation oversight and software reviews. The scenarios below are illustrative review questions, not documented project outcomes.
 
 ## CashOut
 
