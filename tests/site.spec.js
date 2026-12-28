@@ -20,17 +20,23 @@ for (const path of pages) {
         failures.push(`${response.status()} ${response.url()}`)
       }
     })
+    // Stub the third-party script so CI never contacts the live support service.
+    await page.route('https://code.jivosite.com/widget/**', route => route.fulfill({ contentType: 'application/javascript', body: '' }))
     const response = await page.goto(path, { waitUntil: 'networkidle' })
     expect(response.status()).toBe(200)
     await expect(page.locator('main h1')).toBeVisible()
     await expect(page.locator('html')).toHaveClass(colorScheme === 'dark' ? /dark/ : /^(?!.*dark).*$/)
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/)
+    const jivoScript = page.locator('script[src="https://code.jivosite.com/widget/36P0LkvpSF"]')
     if (process.env.ISOLATED_PREVIEW === 'true') {
+      await expect(page.locator('script[src*="code.jivosite.com/widget/"]')).toHaveCount(0)
       await expect(page.locator('a[href*="wa.me"]')).toHaveCount(0)
       await expect(page.locator('footer .qr img')).toHaveAttribute('src', '/preview-qr.svg')
       await expect(page.locator('header .contact-button')).toHaveAttribute('aria-disabled', 'true')
       await expect(page.locator('footer .button')).toHaveAttribute('aria-disabled', 'true')
     } else {
+      await expect(jivoScript).toHaveCount(1)
+      await expect(jivoScript).toHaveAttribute('async', '')
       await expect(page.locator('header .contact-button')).toHaveAttribute('href', /^https:\/\/wa\.me\//)
       await expect(page.locator('footer .qr img')).toHaveAttribute('src', '/whatsapp.svg')
     }
