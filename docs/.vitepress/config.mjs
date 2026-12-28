@@ -25,6 +25,7 @@ export default defineConfig({
     ]
   },
   themeConfig: {
+    isolatedPreview: process.env.ISOLATED_PREVIEW === 'true',
     whatsapp: 'https://wa.me/message/CAJ7IHEIPTUCO1',
     number: '+44 330 043 2703',
     services: {

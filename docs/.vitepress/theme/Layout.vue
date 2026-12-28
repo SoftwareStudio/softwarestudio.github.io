@@ -26,7 +26,7 @@ function closeNavigation() {
       </details>
       <a v-for="(url,label) in theme.nav" :key="label" :href="url">{{ label }}</a>
     </nav>
-    <a class="button contact-button" :href="theme.whatsapp" aria-label="Talk to an engineer on WhatsApp"><span class="contact-desktop">Talk to an engineer</span><span class="contact-mobile">WhatsApp</span> <ArrowUpRight/></a>
+    <a v-if="!theme.isolatedPreview" class="button contact-button" :href="theme.whatsapp" aria-label="Talk to an engineer on WhatsApp"><span class="contact-desktop">Talk to an engineer</span><span class="contact-mobile">WhatsApp</span> <ArrowUpRight/></a>
     <button @click="open=!open" :aria-expanded="open" aria-label="Navigation"><component :is="open ? X : Menu"/></button>
   </div>
 </header>
@@ -37,7 +37,7 @@ function closeNavigation() {
       <div class="label"><i/>{{ fm.label }}</div>
       <h1>{{ fm.heroTitle }}<br>{{ fm.second }} <em>{{ fm.highlight }}</em></h1>
       <p>{{ fm.intro }}</p>
-      <div class="actions"><a class="button green" :href="theme.whatsapp">{{ fm.action }} <ArrowUpRight/></a>
+      <div class="actions"><a v-if="!theme.isolatedPreview" class="button green" :href="theme.whatsapp">{{ fm.action }} <ArrowUpRight/></a>
       <a class="textLink" href="/review.html">{{ fm.sample }} <ArrowRight/></a></div>
     </div>
     <Stack/>
@@ -63,9 +63,9 @@ function closeNavigation() {
 </main>
 <footer><div class="wrap">
   <div><div class="label">Manchester, UK</div><h2>Talk to an engineer</h2>
-    <a :href="theme.whatsapp" class="button"><MessageCircle/> WhatsApp {{ theme.number }} <ArrowUpRight/></a>
+    <a v-if="!theme.isolatedPreview" :href="theme.whatsapp" class="button"><MessageCircle/> WhatsApp {{ theme.number }} <ArrowUpRight/></a>
   </div>
-  <a :href="theme.whatsapp" class="qr"><img src="/whatsapp.svg" width="128" alt="Scan to message Software Studio on WhatsApp"></a>
+  <a v-if="!theme.isolatedPreview" :href="theme.whatsapp" class="qr"><img src="/whatsapp.svg" width="128" alt="Scan to message Software Studio on WhatsApp"></a>
   <div class="end"><a href="/">© Software Studio</a><a href="/review.html">Sample review</a><a href="/about.html">About us</a></div>
 </div></footer>
 </template>
