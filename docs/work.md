@@ -18,15 +18,11 @@ This project demonstrates our expertise in architecting business-critical logist
 
 ## Mobile product portfolio
 
-Our mobile product portfolio spans personal finance, event planning, location-based travel tools and educational games. These products illustrate the engineering questions we bring to system design, implementation oversight and software reviews. The scenarios below are illustrative review questions, not documented project outcomes.
+Our mobile product portfolio spans personal finance, location-based travel tools and educational games. These products illustrate the engineering questions we bring to system design, implementation oversight and software reviews. The review questions for our travel tools and educational games are illustrative, not documented project outcomes.
 
 ### CashOut
 
-A simple expense tracker for recording spending. A useful test for an expense app is to interrupt a save and reopen the app. Does the total still match the individual transactions?
-
-### Trovent
-
-An event planner for invitations and attendance. If a guest changes their RSVP on two devices, the organiser needs a reliable headcount. We would start by defining which change takes precedence.
+We engineered CashOut, a mobile expense tracking app that uses AI to scan receipts and extract transaction details, reducing manual data entry and simplifying expense recording. The project demonstrates how AI can be integrated into everyday business and personal finance workflows.
 
 ### UK Motorway Services Alert and PAK Road Services
 
