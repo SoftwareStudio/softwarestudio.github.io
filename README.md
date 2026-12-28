@@ -19,7 +19,7 @@ For the isolated PR build and browser checks, run `ISOLATED_PREVIEW=true npm run
 
 Keep **Settings → Pages → Build and deployment → Source** set to **GitHub Actions**.
 
-1. Open a pull request. The [Studio preview workflow](.github/workflows/pages.yml) builds and tests it without publishing. Download its isolated preview and browser report from the workflow run.
+1. Open a pull request. The [PR validation workflow](.github/workflows/pr-validation.yml) builds and tests both production and isolated preview configurations without publishing. Download its isolated preview and browser report from the workflow run.
 2. Merge into `master`. GitHub Actions builds the site and deploys only `docs/.vitepress/dist` to [GitHub Pages](https://softwarestudio.github.io/).
 3. Check the [workflow run](https://github.com/SoftwareStudio/softwarestudio.github.io/actions/workflows/pages.yml) and open the preview to verify your changes.
 

@@ -27,7 +27,12 @@ for (const path of pages) {
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/)
     if (process.env.ISOLATED_PREVIEW === 'true') {
       await expect(page.locator('a[href*="wa.me"]')).toHaveCount(0)
-      await expect(page.locator('img[src*="whatsapp"]')).toHaveCount(0)
+      await expect(page.locator('footer .qr img')).toHaveAttribute('src', '/preview-qr.svg')
+      await expect(page.locator('header .contact-button')).toHaveAttribute('aria-disabled', 'true')
+      await expect(page.locator('footer .button')).toHaveAttribute('aria-disabled', 'true')
+    } else {
+      await expect(page.locator('header .contact-button')).toHaveAttribute('href', /^https:\/\/wa\.me\//)
+      await expect(page.locator('footer .qr img')).toHaveAttribute('src', '/whatsapp.svg')
     }
     for (const image of await page.locator('img').all()) {
       await expect(image).toHaveJSProperty('complete', true)

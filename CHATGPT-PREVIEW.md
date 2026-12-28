@@ -10,7 +10,7 @@ ISOLATED_PREVIEW=true npm run build
 npm run preview -- --host 127.0.0.1 --port 4173 --strictPort
 ```
 
-Open http://127.0.0.1:4173/ in a browser. Review navigation and content at desktop and mobile widths, in both light and dark modes. The PR build excludes WhatsApp contact links and the QR code; it retains `noindex`. The normal build remains the production build.
+Open http://127.0.0.1:4173/ in a browser. Review navigation and content at desktop and mobile widths, in both light and dark modes. The PR build preserves contact button layout, disables contact links and substitutes a non-scannable QR placeholder; it retains `noindex`. The normal build remains the production build.
 
 In another terminal, with the preview server stopped, run:
 
@@ -22,9 +22,11 @@ npx playwright show-report
 
 On Linux, `npx playwright install --with-deps chromium` also installs browser system dependencies. The tests serve the built output, check internal links and assets, JavaScript errors and axe WCAG AA violations, and save screenshots in the HTML report. Automated checks do not replace manual accessibility or visual review.
 
+To test the production configuration locally, stop the server and run `ISOLATED_PREVIEW=false npm run build` followed by `ISOLATED_PREVIEW=false npm run test:e2e`. Do not publish this build as a PR preview.
+
 ## PR status and artifacts
 
-In the PR **Checks** tab, open **Studio preview / build** and inspect the logs. The run uploads `isolated-preview` after a successful build, and `playwright-report` (including screenshots and failure traces) even when tests fail, if files exist. Download the artifacts from the workflow run; they expire after seven days. The report can be opened locally as `playwright-report/index.html`. A failed or pending check is not a successful review.
+In the PR **Checks** tab, open **PR validation / browser-tests (preview)** and inspect the logs. The run uploads `isolated-preview` after a successful build, and `playwright-report-preview` and `playwright-report-production` (including screenshots and failure traces) even when tests fail, if files exist. Download the artifacts from the workflow run; they expire after seven days. The report can be opened locally as `playwright-report/index.html`. A failed or pending check is not a successful review.
 
 To inspect the downloaded `isolated-preview` zip, extract it into an empty directory and serve that directory at the root of a local HTTP server, for example `python3 -m http.server 4173 --bind 127.0.0.1 --directory /absolute/path/to/extracted-preview`. Open http://127.0.0.1:4173/. PR artifacts are untrusted active content: use an isolated browser or VM, not an authenticated production browser, and do not expose the server to the network.
 
