@@ -12,7 +12,7 @@ const icons = [ScanSearch, Bug, GitPullRequest, Blocks]
   <div class="wrap bar" @click="e => e.target.closest('a') && (open=false)">
     <a class="brand" href="/"><img src="/mark.svg" width="37" alt="">Software Studio</a>
     <nav :class="{open}"><a v-for="(url,label) in theme.nav" :key="label" :href="url">{{ label }}</a></nav>
-    <a class="button dark" :href="theme.whatsapp">WhatsApp <ArrowUpRight/></a>
+    <a class="button contact-button" :href="theme.whatsapp">WhatsApp <ArrowUpRight/></a>
     <button @click="open=!open" :aria-expanded="open" aria-label="Navigation"><component :is="open ? X : Menu"/></button>
   </div>
 </header>
