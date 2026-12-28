@@ -5,14 +5,28 @@ import { ArrowUpRight, ArrowRight, Menu, X, ScanSearch, Bug, GitPullRequest, Blo
 import Stack from './Stack.vue'
 const { theme, page, frontmatter: fm } = useData()
 const open = ref(false)
-const icons = [ScanSearch, Bug, GitPullRequest, Blocks]
+const servicesMenu = ref(null)
+const icons = { '/architecture.html': Blocks, '/supervision.html': GitPullRequest, '/code-review.html': ScanSearch, '/debugging.html': Bug }
+function closeNavigation() {
+  open.value = false
+  if (servicesMenu.value) servicesMenu.value.open = false
+}
 </script>
 <template>
-<header @keydown.esc="open=false">
-  <div class="wrap bar" @click="e => e.target.closest('a') && (open=false)">
-    <a class="brand" href="/"><img src="/mark.svg" width="37" alt="">Software Studio</a>
-    <nav :class="{open}"><a v-for="(url,label) in theme.nav" :key="label" :href="url">{{ label }}</a></nav>
-    <a class="button contact-button" :href="theme.whatsapp">WhatsApp <ArrowUpRight/></a>
+<header @keydown.esc="closeNavigation">
+  <div class="wrap bar" @click="e => e.target.closest('a') && closeNavigation()">
+    <a class="brand" href="/"><img src="/logo.webp" width="37" height="37" alt="">Software Studio</a>
+    <nav :class="{open}" aria-label="Main navigation">
+      <details ref="servicesMenu" class="services-menu">
+        <summary>Engineering services</summary>
+        <div class="services-dropdown">
+          <a href="/#services">All engineering services</a>
+          <a v-for="(url,label) in theme.services" :key="label" :href="url">{{ label }}</a>
+        </div>
+      </details>
+      <a v-for="(url,label) in theme.nav" :key="label" :href="url">{{ label }}</a>
+    </nav>
+    <a class="button contact-button" :href="theme.whatsapp" aria-label="Talk to an engineer on WhatsApp"><span class="contact-desktop">Talk to an engineer</span><span class="contact-mobile">WhatsApp</span> <ArrowUpRight/></a>
     <button @click="open=!open" :aria-expanded="open" aria-label="Navigation"><component :is="open ? X : Menu"/></button>
   </div>
 </header>
@@ -21,7 +35,7 @@ const icons = [ScanSearch, Bug, GitPullRequest, Blocks]
   <section class="wrap hero">
     <div>
       <div class="label"><i/>{{ fm.label }}</div>
-      <h1>{{ fm.title }}<br>{{ fm.second }} <em>{{ fm.highlight }}</em></h1>
+      <h1>{{ fm.heroTitle }}<br>{{ fm.second }} <em>{{ fm.highlight }}</em></h1>
       <p>{{ fm.intro }}</p>
       <div class="actions"><a class="button green" :href="theme.whatsapp">{{ fm.action }} <ArrowUpRight/></a>
       <a class="textLink" href="/review.html">{{ fm.sample }} <ArrowRight/></a></div>
@@ -32,8 +46,8 @@ const icons = [ScanSearch, Bug, GitPullRequest, Blocks]
     <div class="label"><i/>Our services</div>
     <h2>{{ fm.servicesTitle }}</h2>
     <div class="cards">
-      <a v-for="(item,n) in fm.services" :key="item.link" :href="item.link">
-        <component :is="icons[n] || Blocks" class="symbol"/><ArrowUpRight class="corner"/>
+      <a v-for="item in fm.services" :key="item.link" :href="item.link">
+        <component :is="icons[item.link] || Blocks" class="symbol"/><ArrowUpRight class="corner"/>
         <h3>{{ item.name }}</h3><p>{{ item.text }}</p>
       </a>
     </div>
