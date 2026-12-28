@@ -3,6 +3,7 @@ import { useData } from 'vitepress'
 import { ref } from 'vue'
 import { ArrowUpRight, ArrowRight, Menu, X, ScanSearch, Bug, GitPullRequest, Blocks, MessageCircle, ArrowLeft } from '@lucide/vue'
 import Stack from './Stack.vue'
+import EngineeringInsights from './EngineeringInsights.vue'
 const { theme, page, frontmatter: fm } = useData()
 const open = ref(false)
 const servicesMenu = ref(null)
@@ -56,6 +57,7 @@ function closeNavigation() {
     <div><div class="label"><i/>Our process</div><h2>How we work</h2><a class="textLink" href="/work.html">Explore our work <ArrowRight/></a></div>
     <Content/>
   </section>
+  <EngineeringInsights/>
 </main>
 <main v-else class="wrap article">
   <a class="textLink" href="/#services"><ArrowLeft/> All services</a>
