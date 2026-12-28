@@ -6,6 +6,8 @@ Public concept site at https://softwarestudio.github.io/ built with VitePress. T
 
 Use Node 24. Run `npm ci`, then `npm run dev`. Run `npm run build` and `npm run preview` to check the static output.
 
+For the isolated PR build and browser checks, run `ISOLATED_PREVIEW=true npm run build`, `npx playwright install chromium`, and `ISOLATED_PREVIEW=true npm run test:e2e`. Open the report with `npx playwright show-report`. See [CHATGPT-PREVIEW.md](CHATGPT-PREVIEW.md) for PR review and artifact instructions.
+
 ## Editing
 
 - Edit the hero and service cards in the YAML at the top of docs/index.md. The process steps below it are Markdown.
@@ -17,7 +19,7 @@ Use Node 24. Run `npm ci`, then `npm run dev`. Run `npm run build` and `npm run 
 
 Keep **Settings → Pages → Build and deployment → Source** set to **GitHub Actions**.
 
-1. Open a pull request. The [Studio preview workflow](.github/workflows/pages.yml) checks the build without publishing.
+1. Open a pull request. The [PR validation workflow](.github/workflows/pr-validation.yml) builds and tests both production and isolated preview configurations without publishing. Download its isolated preview and browser report from the workflow run.
 2. Merge into `master`. GitHub Actions builds the site and deploys only `docs/.vitepress/dist` to [GitHub Pages](https://softwarestudio.github.io/).
 3. Check the [workflow run](https://github.com/SoftwareStudio/softwarestudio.github.io/actions/workflows/pages.yml) and open the preview to verify your changes.
 
