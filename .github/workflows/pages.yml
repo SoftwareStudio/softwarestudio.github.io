@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   build:
@@ -25,6 +26,20 @@ jobs:
         if: github.event_name != 'pull_request'
         with:
           path: docs/.vitepress/dist
+      # The inherited branch publisher also runs on master. Finish after it.
+      # Keep this outside the deployment concurrency group to avoid deadlock.
+      - name: Wait for any branch-based Pages build
+        if: github.event_name == 'push'
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          while true; do
+            active=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&event=dynamic" \
+              --jq '[.workflow_runs[] | select(.name == "pages build and deployment" and .status != "completed")] | length')
+            if [ "$active" = 0 ]; then break; fi
+            sleep 5
+          done
   deploy:
     if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
     needs: build

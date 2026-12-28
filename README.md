@@ -14,3 +14,5 @@ Use Node 24. Run `npm ci`, then `npm run dev`. Run `npm run build` and `npm run 
 - Keep the sample report clearly fictional. Use public material only. Never commit customer data, secrets, private project details or credentials.
 
 Open a pull request for a build check. Merging to master publishes via GitHub Actions using the built-in Pages deployment permissions. Only docs/.vitepress/dist is deployed. Keep the preview on the github.io domain and retain the noindex directive.
+
+The repository also has legacy branch publishing enabled. The workflow waits for it before deploying VitePress. Selecting GitHub Actions as the sole publishing source under Settings → Pages removes the temporary branch build.
