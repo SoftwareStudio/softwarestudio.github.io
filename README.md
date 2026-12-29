@@ -25,27 +25,27 @@ This branch pins VitePress 2.0.0-alpha.21 and the Bootstrap 6.0.0-alpha.2 grid w
 - Add services under docs/services, then update navigation and the home cards. Add sectors under docs/industries and link from the industry index. Keep existing URLs stable. For a large archive, paginate before the index grows to hundreds of entries.
 - Run npm run build to type-check the theme and check generated metadata, links, article order and footer versions. Run npm run test:e2e after building. See editorial for article and project templates.
 
-## Indexing and launch
+## Build, test and publish
 
-The default build is indexable. It generates canonical links, metadata, structured data, robots.txt and sitemap.xml for https://softwarestudio.github.io/. Use AZURE_PREVIEW_BUILD=true to exclude Azure builds from indexing and disable live analytics, chat and WhatsApp links.
+All hosts serve the same VitePress output. The [shared build](.github/actions/build-site/action.yml) uses Node 24, installs locked dependencies, builds the site, checks the generated HTML and runs Playwright on the static output. Deployment jobs consume that tested artifact.
 
-If softwarestudio.co.uk is connected later, set SITE_ORIGIN=https://softwarestudio.co.uk in the production build environment at cutover. Test the switch locally with the following commands in a POSIX shell.
+| Event or manual action | Result |
+| --- | --- |
+| Push or merge to `master` | Build, test, publish to GitHub Pages and verify the public footer. |
+| [Build and deploy Pages](.github/workflows/pages.yml) on `master` | Leave Publish selected to redeploy. Clear it to run checks and download the artifact without deploying. |
+| [Version bump and deploy](.github/workflows/version-bump.yml) on `master` | Choose patch, minor or major. Build and test the next version, push both manifests and its annotated tag atomically, then publish those files to Pages. |
+| Open, update or reopen a PR targeting `master` | Run the same checks. Eligible in-repository PRs publish the artifact to Azure. Forks and Dependabot changes only run tests. |
+| Close or merge a PR | Remove its Azure environment. Merging to master also starts the Pages workflow. |
+| [Test and deploy Azure](.github/workflows/site-layout.yml) on `master` | Publish master to Azure on demand when the resource is available. Manage the resource separately. |
 
-```sh
-SITE_ORIGIN=https://softwarestudio.co.uk npm run build
-SITE_ORIGIN=https://softwarestudio.co.uk npm run test:e2e
-```
+To start any manual action, select it under **Actions**, choose **Run workflow** and select **master**. Set Pages deployment source to **GitHub Actions**. The github-pages environment retains its approval rules.
 
-Run npm run build again without overrides to restore the GitHub Pages URLs. Preserve .html page routes and trailing slashes on index pages. Check redirects, canonical URLs and the sitemap against the new hostname before resubmitting in Search Console.
+### Versioning
 
-## Existing GitHub Pages deployment
+`package.json` controls the footer. The build regenerates the version module and verifies it on every content page. The release workflow calls the Pages workflow directly because commits made with the Actions token do not start another push run. A failed test leaves master and tags unchanged. If the push succeeds but publishing fails, rerun **Build and deploy Pages** on current master without incrementing again. A newer master revision supersedes an older build.
 
-Keep **Settings → Pages → Build and deployment → Source** set to **GitHub Actions**.
+### Host settings
 
-Pushes to `master` build the site and deploy only `docs/.vitepress/dist` to [GitHub Pages](https://softwarestudio.github.io/). To deploy without a new commit, select **Run workflow** on `master` in the [production workflow](.github/workflows/pages.yml). The deployment job retains its GitHub Pages environment approval requirements.
+Both hosts use the same Analytics container, WhatsApp links, QR code, chat, search metadata and sitemap. Filter Analytics by hostname for production reporting. Host-level HTTP headers may still differ. End-to-end tests check the integration markup and intercept external traffic.
 
-## Website version
-
-The initial version is `0.0.1`. `package.json` is the source of truth; `predev`, `prebuild` and `postversion` regenerate the module consumed by the reusable footer version component. The build checks the rendered version in every Markdown page before publishing.
-
-Use the manual [version bump workflow](.github/workflows/version-bump.yml) on `master` to run `npm version patch`, `minor` or `major`, commit both npm manifests and push an annotated Git tag. Versioning does not dispatch production deployment. GitHub Actions bot-token pushes do not trigger the Pages push workflow, so publish separately using the existing production workflow or a later normal push to `master`.
+The canonical origin defaults to https://softwarestudio.github.io. When moving to softwarestudio.co.uk, set the repository Actions variable `SITE_ORIGIN` to `https://softwarestudio.co.uk` without a trailing slash. Check redirects and the sitemap after the domain is connected. To test locally, set the same variable for both the build and test commands.

@@ -20,8 +20,7 @@ Tell us which part of the working day you would like to change. A few sentences 
 
 ## Get in touch
 
-<p v-if="!theme.isolatedPreview"><a :href="theme.whatsapp">Message Software Studio on WhatsApp</a> · {{ theme.number }}</p>
-<p v-else>Message Software Studio on WhatsApp at {{ theme.number }}.</p>
+<p><a :href="theme.whatsapp">Message Software Studio on WhatsApp</a> · {{ theme.number }}</p>
 
 Please keep your initial message free of customer records, passwords and private source code.
 

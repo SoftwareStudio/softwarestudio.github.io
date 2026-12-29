@@ -1,8 +1,6 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted } from 'vue'
-import { useData } from 'vitepress'
 
-const { theme } = useData()
 let events: AbortController | undefined
 
 function loadChat() {
@@ -16,7 +14,6 @@ function loadChat() {
 }
 
 onMounted(() => {
-  if (theme.value.isolatedPreview) return
   events = new AbortController()
   for (const event of ['pointerdown', 'keydown', 'scroll']) {
     window.addEventListener(event, loadChat, { passive: true, signal: events.signal })

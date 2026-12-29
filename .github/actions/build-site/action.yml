@@ -1,0 +1,39 @@
+name: Build and test Software Studio
+description: Build the static site once and test its generated HTML in Chromium.
+inputs:
+  bump:
+    description: Optional version increment before testing
+    default: ''
+outputs:
+  version:
+    description: Website version checked in every rendered footer
+    value: ${{ steps.site.outputs.version }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v6
+      with:
+        node-version: 24
+        cache: npm
+    - name: Prepare release manifests
+      if: inputs.bump != ''
+      shell: bash
+      env:
+        BUMP: ${{ inputs.bump }}
+      run: |
+        case "$BUMP" in patch|minor|major) ;; *) exit 1 ;; esac
+        npm version "$BUMP" --no-git-tag-version --ignore-scripts
+    - run: npm ci
+      shell: bash
+    - run: npm run build
+      shell: bash
+    - run: npx playwright install --with-deps chromium
+      shell: bash
+    - run: npm run test:e2e
+      shell: bash
+    - id: site
+      shell: bash
+      run: |
+        version=$(node -p "require('./package.json').version")
+        echo "version=$version" >> "$GITHUB_OUTPUT"
+        echo "Built and tested Software Studio v$version" >> "$GITHUB_STEP_SUMMARY"
