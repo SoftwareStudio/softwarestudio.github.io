@@ -22,7 +22,7 @@ Any special vouchers applied to your domain or hosting account to get you a disc
 
 ## Clients' Responsibilities with Regard to Copyright
 
-In situations where the client provides images, text, animations or any other content for their website they are legally responsible for ensuring that this material does not infringe any copyright. Certain images provided by Softwarestudio.co.uk in the construction of the website may have been purchased under licence from stock image suppliers. These images are generally only licensed for use on a single website and may not be used in publicity material. The website owner is legally responsible for ensuring that this does not happen. If you wish to use any images from the site for other purposes please contact us ([email@webricate.com](mailto:email@webricate.com)) for clarification.
+In situations where the client provides images, text, animations or any other content for their website they are legally responsible for ensuring that this material does not infringe any copyright. Certain images provided by Softwarestudio.co.uk in the construction of the website may have been purchased under licence from stock image suppliers. These images are generally only licensed for use on a single website and may not be used in publicity material. The website owner is legally responsible for ensuring that this does not happen. If you wish to use any images from the site for other purposes please contact us ([support@softwarestudio.co.uk](mailto:support@softwarestudio.co.uk)) for clarification.
 
 ## Quotations
 
