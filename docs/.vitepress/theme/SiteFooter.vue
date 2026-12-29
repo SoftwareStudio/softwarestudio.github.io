@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { ArrowUpRight, MessageCircle } from '@lucide/vue'
 import { useData } from 'vitepress'
-import ContactCta from './ContactCta.vue'
 import SiteVersion from './SiteVersion.vue'
 
 const { theme } = useData()
@@ -13,10 +12,11 @@ const { theme } = useData()
       <div>
         <div class="label">Manchester, UK</div>
         <h2>Talk to an engineer</h2>
-        <ContactCta v-if="!theme.isolatedPreview" class="footer-contact"><MessageCircle/> WhatsApp +44 330 043 2703 <ArrowUpRight/></ContactCta>
-        <a v-else class="button footer-contact" href="/contact/">Discuss your project <ArrowUpRight/></a>
+        <a class="button footer-contact" :href="theme.whatsapp">
+          <MessageCircle/> WhatsApp {{ theme.number }} <ArrowUpRight/>
+        </a>
       </div>
-      <a v-if="!theme.isolatedPreview" class="qr" href="https://wa.me/message/CAJ7IHEIPTUCO1">
+      <a class="qr" :href="theme.whatsapp">
         <img src="/whatsapp.svg" width="128" height="128" alt="Scan to message Software Studio on WhatsApp">
       </a>
       <div class="footer-end">

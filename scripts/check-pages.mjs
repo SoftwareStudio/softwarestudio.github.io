@@ -5,16 +5,14 @@ import { join } from 'node:path'
 const dist = 'docs/.vitepress/dist'
 const read = name => readFileSync(join(dist, name), 'utf8')
 const origin = process.env.SITE_ORIGIN || 'https://softwarestudio.github.io'
-const live = process.env.AZURE_PREVIEW_BUILD !== 'true'
-const sitemap = live ? read('sitemap.xml') : ''
-assert.equal(existsSync(join(dist, 'sitemap.xml')), live, 'Check sitemap environment')
-assert.equal(read('robots.txt').includes('Sitemap: ' + origin + '/sitemap.xml'), live)
+const sitemap = read('sitemap.xml')
+assert(read('robots.txt').includes('Sitemap: ' + origin + '/sitemap.xml'))
 const titles = new Set()
 const descriptions = new Set()
 const pages = readdirSync(dist, { recursive: true }).filter(p => p.endsWith('.html'))
 for (const file of pages) {
   const html = read(file)
-  const index = live && file !== '404.html'
+  const index = file !== '404.html'
   assert.equal(html.includes('name="robots" content="noindex'), !index, file + ' robots')
   assert.equal(html.includes('rel="canonical"'), index, file + ' canonical')
   if (file === '404.html') continue
@@ -47,4 +45,4 @@ for (const file of pages) {
 const dates = [...read('blog/index.html').matchAll(/<time datetime="([^"]+)"/g)].map(m => m[1])
 assert.equal(dates.length, pages.filter(p => p.startsWith('blog/') && p !== 'blog/index.html').length)
 assert.deepEqual(dates, [...dates].sort().reverse(), 'Blog order')
-console.log('Verified ' + titles.size + ' content pages in ' + (live ? 'production' : 'preview') + ' mode')
+console.log('Verified ' + titles.size + ' content pages for ' + origin)

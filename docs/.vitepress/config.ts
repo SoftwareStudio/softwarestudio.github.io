@@ -2,16 +2,13 @@ import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { defineConfigWithTheme, type HeadConfig } from 'vitepress'
 
-const isolatedPreview = process.env.AZURE_PREVIEW_BUILD === 'true'
 const origin = process.env.SITE_ORIGIN || 'https://softwarestudio.github.io'
 if (!['https://softwarestudio.github.io', 'https://softwarestudio.co.uk'].includes(origin))
   throw new Error('Unexpected SITE_ORIGIN. Use a supported HTTPS origin without a trailing slash.')
-const production = !isolatedPreview
 const description = 'Manchester software engineers building bespoke business software, mobile apps and cloud integrations for UK and US teams.'
 const name = 'Software Studio'
 
-// Only production traffic should reach the live Google Analytics property.
-const tags: HeadConfig[] = isolatedPreview ? [] : [
+const tags: HeadConfig[] = [
     ['script', {}, `window.dataLayer = window.dataLayer || [];
 window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
 function gtag(){dataLayer.push(arguments);}
@@ -20,7 +17,6 @@ gtag('js', new Date());`],
 ]
 
 interface StudioTheme {
-  isolatedPreview: boolean
   whatsapp: string
   number: string
   services: Record<string, string>
@@ -39,9 +35,9 @@ export default defineConfigWithTheme<StudioTheme>({
     ['meta', { property: 'og:site_name', content: name }],
     ['meta', { name: 'twitter:card', content: 'summary' }]
   ],
-  sitemap: production ? { hostname: origin } : undefined,
+  sitemap: { hostname: origin },
   buildEnd({ outDir }) {
-    const robots = 'User-agent: *\nAllow: /\n' + (production ? `Sitemap: ${origin}/sitemap.xml\n` : '')
+    const robots = `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`
     writeFileSync(join(outDir, 'robots.txt'), robots)
   },
   transformHead({ pageData }) {
@@ -63,7 +59,7 @@ export default defineConfigWithTheme<StudioTheme>({
       ['meta', { name: 'twitter:description', content: summary }]
     ]
     page.frontmatter.head = head
-    if (!production || path === '/404.html') {
+    if (path === '/404.html') {
       head.push(['meta', { name: 'robots', content: 'noindex, nofollow' }])
       return
     }
@@ -84,7 +80,6 @@ export default defineConfigWithTheme<StudioTheme>({
     return
   },
   themeConfig: {
-    isolatedPreview,
     whatsapp: 'https://wa.me/message/CAJ7IHEIPTUCO1',
     number: '+44 330 043 2703',
     services: {
