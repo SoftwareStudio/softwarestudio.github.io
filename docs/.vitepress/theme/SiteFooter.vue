@@ -4,6 +4,7 @@ import { useData } from 'vitepress'
 import SiteVersion from './SiteVersion.vue'
 
 const { theme } = useData()
+function openPrivacy() { window.dispatchEvent(new Event('studio-privacy-open')) }
 </script>
 
 <template>
@@ -16,15 +17,34 @@ const { theme } = useData()
           <MessageCircle/> WhatsApp {{ theme.number }} <ArrowUpRight/>
         </a>
       </div>
+      <div class="footer-address">
+        <h3>Contact us</h3>
+        <address>
+          Software Studio<br>
+          7 Avon Road<br>
+          Manchester<br>
+          M19 1HP<br>
+          United Kingdom
+        </address>
+      </div>
       <a class="qr" :href="theme.whatsapp">
         <img src="/whatsapp.svg" width="128" height="128" alt="Scan to message Software Studio on WhatsApp">
       </a>
       <div class="footer-end">
-        <a href="/">© Software Studio</a>
+        <div class="footer-company">
+          <a href="/">© 2015 SoftwareStudio.co.uk</a>
+          Part of Subhani Brothers Ltd. Reg. No. 06889671, VAT. 461855375, United Kingdom
+        </div>
         <a href="/work.html">Full portfolio</a>
         <a href="/review.html">Reviews</a>
         <a href="/contact/">Contact</a>
         <a href="/about.html">About us</a>
+        <a href="/terms-and-conditions.html">Terms and Conditions</a>
+            <a href="/privacy-policy.html">Privacy Policy</a>
+            <a href="/cookie-policy.html">Cookie Policy</a>
+            <a href="/data-processing-agreement.html">Data Processing Agreement</a>
+            <a href="/application-legal.html">Application Terms and Privacy</a>
+        <button type="button" class="footer-privacy" @click="openPrivacy">Privacy settings</button>
         <SiteVersion/>
       </div>
     </div>

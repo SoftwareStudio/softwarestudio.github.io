@@ -198,3 +198,7 @@ time, .byline { color: var(--green); font: 600 14px ui-monospace, monospace; }
   nav.open { gap: 8px; }
   nav.open a, nav.open summary { padding-block: 12px; }
 }
+
+.about-menu .services-dropdown { left: auto; right: 0; }
+.footer-privacy { background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; }
+@media (max-width: 850px) { .about-menu .services-dropdown { position: static; } }

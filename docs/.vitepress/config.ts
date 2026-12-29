@@ -8,13 +8,6 @@ if (!['https://softwarestudio.github.io', 'https://softwarestudio.co.uk'].includ
 const description = 'Manchester software engineers building bespoke business software, mobile apps and cloud integrations for UK and US teams.'
 const name = 'Software Studio'
 
-const tags: HeadConfig[] = [
-    ['script', {}, `window.dataLayer = window.dataLayer || [];
-window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());`],
-    ['script', { async: '', src: 'https://www.googletagmanager.com/gtm.js?id=GTM-KQSKRHDF' }],
-]
 
 interface StudioTheme {
   whatsapp: string
@@ -29,7 +22,6 @@ export default defineConfigWithTheme<StudioTheme>({
   description,
   srcExclude: ['**/_drafts/**'],
   head: [
-    ...tags,
     ['meta', { name: 'google-site-verification', content: '66ZKVFkpwTAhCbZ-gqHf1Fn8X5Z6ZSwR0ctZt4yHrE8' }],
     ['link', { rel: 'icon', href: '/logo.webp', type: 'image/webp' }],
     ['meta', { property: 'og:site_name', content: name }],
@@ -93,6 +85,6 @@ export default defineConfigWithTheme<StudioTheme>({
       'Code review': '/code-review.html',
       'Debugging & recovery': '/debugging.html'
     },
-    nav: { Industries: '/industries/', Projects: '/projects/', Blog: '/blog/', About: '/about.html' }
+    nav: { Industries: '/industries/', Projects: '/projects/', Blog: '/blog/' }
   }
 })

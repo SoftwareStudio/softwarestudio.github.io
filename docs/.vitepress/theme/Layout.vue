@@ -4,7 +4,7 @@ import { useData } from 'vitepress'
 import { ArrowRight, ArrowUpRight, ArrowLeft, Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch } from '@lucide/vue'
 import SiteHeader from './SiteHeader.vue'
 import SiteFooter from './SiteFooter.vue'
-import ChatWidget from './ChatWidget.vue'
+import PrivacyControls from './PrivacyControls.vue'
 import Stack from './Stack.vue'
 const { page, frontmatter: fm } = useData()
 const icons: Record<string, Component> = { Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch }
@@ -59,12 +59,12 @@ const back = computed(() => {
         <time :datetime="fm.date">{{ fm.date }}</time> · Software Studio · {{ fm.topic }}
       </div>
       <Content/>
-      <aside v-if="!fm.collection && page.relativePath !== 'contact/index.md'" class="next-action">
+      <aside v-if="!fm.collection && page.relativePath !== 'contact/index.md' && !fm.legal" class="next-action">
         <strong>Have a similar project in mind?</strong>
         <a href="/contact/">Discuss it with an engineer →</a>
       </aside>
     </article>
   </main>
   <SiteFooter/>
-  <ChatWidget/>
+  <PrivacyControls/>
 </template>
