@@ -11,9 +11,7 @@ if (process.argv.includes('--verify')) {
   // Keep this build assertion separate from Playwright's layout-only tests.
   const docs = new URL('../docs/', import.meta.url)
   const dist = new URL('.vitepress/dist/', docs)
-  const pages = readdirSync(docs, { withFileTypes: true })
-    .filter(file => file.isFile() && file.name.endsWith('.md'))
-    .map(file => file.name.replace(/\.md$/, '.html'))
+  const pages = readdirSync(dist, { recursive: true }).filter(name => name.endsWith('.html') && name !== '404.html')
   if (!pages.length) throw new Error('No site pages found to verify')
   for (const page of pages) {
     const html = readFileSync(new URL(page, dist), 'utf8')

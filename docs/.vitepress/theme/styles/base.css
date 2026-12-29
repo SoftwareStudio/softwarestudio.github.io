@@ -128,3 +128,5 @@ em {
 .header-anchor {
   display: none;
 }
+
+.hero h1 { text-wrap: balance; }

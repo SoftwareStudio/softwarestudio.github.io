@@ -37,13 +37,12 @@
   color: var(--accent-text);
 }
 
-.cards {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 17px;
+.service-grid {
+  --bs-gutter-x: 18px;
+  --bs-gutter-y: 18px;
 }
 
-.cards a {
+.service-grid a {
   padding: 28px 23px 32px;
   border: 1px solid var(--line);
   border-radius: 16px;
@@ -51,12 +50,12 @@
   transition: transform .2s, border-color .2s;
 }
 
-.cards a:hover {
+.service-grid a:hover {
   transform: translateY(-4px);
   border-color: var(--green);
 }
 
-.cards p {
+.service-grid p {
   font-size: 15px;
 }
 
@@ -142,96 +141,60 @@ footer a:focus-visible {
   background: var(--section);
 }
 
-.insights-grid {
-  display: grid;
-  grid-template-columns: 40% minmax(0, 1fr);
-  gap: 24px;
+
+.more, .proof .textLink, .insights-link { margin-top: 24px; }
+.more a, .proof .textLink, .insights-link { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
+.proof { padding-block: 76px; }
+.proof h2 { max-width: 23ch; margin-bottom: 20px; }
+.proof p { max-width: 66ch; }
+.proof .textLink { margin-right: 26px; }
+.collection { max-width: 1000px; }
+.collection .row, #engineering-insights .row { --bs-gutter-y: 24px; margin-block: 30px; }
+.entry, .article a.entry {
+  display: block;
+  border-top: 1px solid var(--line);
+  padding-block: 22px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  line-height: 1.55;
 }
-
-.insights-grid h2 {
-  margin-bottom: 20px;
+.entry strong {
+  display: block;
+  color: var(--ink);
+  font-size: clamp(20px, 2vw, 27px);
+  line-height: 1.3;
+  letter-spacing: -.035em;
+  margin: 8px 0;
 }
-
-.insights-grid p {
-  max-width: 450px;
+.entry:hover strong { color: var(--green); text-decoration: underline; }
+time, .byline { color: var(--green); font: 600 14px ui-monospace, monospace; }
+.byline { margin-top: 40px; line-height: 1.6; }
+.article, .hero { overflow-wrap: anywhere; }
+.article li { margin-block: 12px; }
+.services-dropdown, nav.open { max-height: calc(100dvh - 96px); overflow-y: auto; }
+@media (max-width: 1100px) {
+  .actions { gap: 16px; }
+  .button, .textLink { font-size: 14px; }
 }
-
-.insights-link {
-  margin-top: 24px;
-  color: var(--green);
-}
-
-.insights-feed {
-  min-width: 0;
-  padding: 20px;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: var(--surface);
-}
-
-.insights-feed-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding-bottom: 12px;
-  font-size: 15px;
-  font-weight: 750;
-}
-
-.insights-feed-heading span:last-child {
-  font-size: 22px;
-}
-
-.insights-fallback {
-  max-width: none !important;
-  margin-top: 12px;
-  font-size: 13px;
-}
-
-@media (max-width: 1050px) {
-  .cards {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .actions {
-    gap: 16px;
-  }
-
-  .button,
-  .textLink {
-    font-size: 14px;
-  }
-}
-
 @media (max-width: 850px) {
-  .services-dropdown {
-    position: static;
-    min-width: 0;
-    margin-top: 12px;
-    box-shadow: none;
-  }
-
-  .insights-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 28px;
-  }
-
-  #engineering-insights {
-    padding: 48px 0;
-  }
+  .services-dropdown { position: static; min-width: 0; max-height: none; margin-top: 12px; box-shadow: none; }
+  #engineering-insights, .proof { padding-block: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service-grid a:hover { transform: none; }
 }
 
-@media (max-width: 600px) {
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
-  .insights-feed {
-    padding: 12px;
-  }
-
-  .insights-feed-heading {
-    font-size: 13px;
-  }
+.next-action {
+  margin-top: 44px;
+  padding: 24px;
+  display: grid;
+  gap: 10px;
+  border-radius: 14px;
+  background: var(--section);
+}
+@media (max-width: 850px) {
+  .menu-toggle { min-height: 44px; min-width: 38px; align-items: center; justify-content: center; }
+  nav.open { gap: 8px; }
+  nav.open a, nav.open summary { padding-block: 12px; }
 }

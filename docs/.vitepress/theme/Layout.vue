@@ -1,50 +1,70 @@
-<script setup>
+<script setup lang="ts">
+import { computed, type Component } from 'vue'
 import { useData } from 'vitepress'
-import { ArrowRight, ArrowUpRight, ScanSearch, Bug, GitPullRequest, Blocks, ArrowLeft } from '@lucide/vue'
+import { ArrowRight, ArrowUpRight, ArrowLeft, Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch } from '@lucide/vue'
 import SiteHeader from './SiteHeader.vue'
 import SiteFooter from './SiteFooter.vue'
-import ContactCta from './ContactCta.vue'
 import ChatWidget from './ChatWidget.vue'
 import Stack from './Stack.vue'
-import EngineeringInsights from './EngineeringInsights.vue'
 const { page, frontmatter: fm } = useData()
-const icons = { '/architecture.html': Blocks, '/supervision.html': GitPullRequest, '/code-review.html': ScanSearch, '/debugging.html': Bug }
+const icons: Record<string, Component> = { Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch }
+const back = computed(() => {
+  const [section, file] = page.value.relativePath.split('/')
+  if (file && file !== 'index.md' && ['blog', 'projects', 'industries'].includes(section))
+    return { url: '/' + section + '/', label: 'All ' + (section === 'blog' ? 'articles' : section) }
+  if (section === 'services') return { url: '/#services', label: 'All services' }
+  return { url: '/', label: 'Software Studio' }
+})
 </script>
+
 <template>
-<a class="skip-link" href="#main-content">Skip to content</a>
-<SiteHeader/>
-<main id="main-content" v-if="page.isNotFound" class="wrap article"><h1>Page not found</h1><a href="/">Back to the studio</a></main>
-<main id="main-content" v-else-if="fm.home">
-  <section class="wrap hero">
-    <div>
-      <div class="label"><i/>{{ fm.label }}</div>
-      <h1>{{ fm.heroTitle }}<br>{{ fm.second }} <em>{{ fm.highlight }}</em></h1>
-      <p>{{ fm.intro }}</p>
-      <div class="actions"><ContactCta class="green">{{ fm.action }} <ArrowUpRight/></ContactCta>
-      <a class="textLink" href="/review.html">{{ fm.sample }} <ArrowRight/></a></div>
-    </div>
-    <Stack/>
-  </section>
-  <section id="services"><div class="wrap">
-    <div class="label"><i/>Our services</div>
-    <h2>{{ fm.servicesTitle }}</h2>
-    <div class="cards">
-      <a v-for="item in fm.services" :key="item.link" :href="item.link">
-        <component :is="icons[item.link] || Blocks" class="symbol"/><ArrowUpRight class="corner"/>
-        <h3>{{ item.name }}</h3><p>{{ item.text }}</p>
-      </a>
-    </div>
-  </div></section>
-  <section class="wrap process" id="process">
-    <div><div class="label"><i/>Our process</div><h2>How we work</h2><a class="textLink" href="/work.html">Explore our work <ArrowRight/></a></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <SiteHeader/>
+  <main id="main-content" v-if="page.isNotFound" class="wrap article">
+    <h1>Page not found</h1><a href="/">Back to the studio</a>
+  </main>
+  <main id="main-content" v-else-if="fm.home">
+    <section class="wrap hero">
+      <div>
+        <div class="label"><i/>{{ fm.label }}</div>
+        <h1>{{ fm.heroTitle }} <em>{{ fm.highlight }}</em></h1>
+        <p>{{ fm.intro }}</p>
+        <div class="actions">
+          <a href="/contact/" class="button green">{{ fm.action }} <ArrowUpRight/></a>
+          <a class="textLink" href="/projects/">{{ fm.sample }} <ArrowRight/></a>
+        </div>
+      </div>
+      <Stack/>
+    </section>
+    <section id="services"><div class="wrap">
+      <div class="label"><i/>Our services</div>
+      <h2>{{ fm.servicesTitle }}</h2>
+      <div class="row md:row-cols-2 lg:row-cols-3 service-grid">
+        <a v-for="item in fm.services" :key="item.link" :href="item.link">
+          <component :is="icons[item.icon] || Blocks" class="symbol"/><ArrowUpRight class="corner"/>
+          <h3>{{ item.name }}</h3><p>{{ item.text }}</p>
+        </a>
+      </div>
+      <p class="more">Engineering support &nbsp;
+        <a href="/architecture.html">System design</a> · <a href="/supervision.html">AI supervision</a> ·
+        <a href="/code-review.html">Code review</a> · <a href="/debugging.html">Debugging</a>
+      </p>
+    </div></section>
     <Content/>
-  </section>
-  <EngineeringInsights/>
-</main>
-<main id="main-content" v-else class="wrap article">
-  <a class="textLink" href="/#services"><ArrowLeft/> All services</a>
-  <Content/>
-</main>
-<SiteFooter/>
-<ChatWidget/>
+  </main>
+  <main id="main-content" v-else class="wrap article" :class="{ collection: fm.collection }">
+    <a class="textLink" :href="back.url"><ArrowLeft/> {{ back.label }}</a>
+    <article>
+      <div v-if="fm.date" class="byline">
+        <time :datetime="fm.date">{{ fm.date }}</time> · Software Studio · {{ fm.topic }}
+      </div>
+      <Content/>
+      <aside v-if="!fm.collection && page.relativePath !== 'contact/index.md'" class="next-action">
+        <strong>Have a similar project in mind?</strong>
+        <a href="/contact/">Discuss it with an engineer →</a>
+      </aside>
+    </article>
+  </main>
+  <SiteFooter/>
+  <ChatWidget/>
 </template>
