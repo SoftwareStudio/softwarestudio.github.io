@@ -22,6 +22,8 @@ Tell us which part of the working day you would like to change. A few sentences 
 
 <p><a :href="theme.whatsapp">Message Software Studio on WhatsApp</a> · {{ theme.number }}</p>
 
+Email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk). See our [Privacy Policy](/privacy-policy.html).
+
 Please keep your initial message free of customer records, passwords and private source code.
 
 [See examples of our work](/projects/)

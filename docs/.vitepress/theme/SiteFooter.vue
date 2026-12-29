@@ -4,6 +4,7 @@ import { useData } from 'vitepress'
 import SiteVersion from './SiteVersion.vue'
 
 const { theme } = useData()
+function openPrivacy() { window.dispatchEvent(new Event('studio-privacy-open')) }
 </script>
 
 <template>
@@ -39,6 +40,11 @@ const { theme } = useData()
         <a href="/contact/">Contact</a>
         <a href="/about.html">About us</a>
         <a href="/terms-and-conditions.html">Terms and Conditions</a>
+            <a href="/privacy-policy.html">Privacy Policy</a>
+            <a href="/cookie-policy.html">Cookie Policy</a>
+            <a href="/data-processing-agreement.html">Data Processing Agreement</a>
+            <a href="/application-legal.html">Application Terms and Privacy</a>
+        <button type="button" class="footer-privacy" @click="openPrivacy">Privacy settings</button>
         <SiteVersion/>
       </div>
     </div>
