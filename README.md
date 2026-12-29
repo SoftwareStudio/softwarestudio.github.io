@@ -1,6 +1,8 @@
 # Software Studio
 
-Public concept site at https://softwarestudio.github.io/ built with VitePress. The production domain is managed separately.
+The live site is https://softwarestudio.github.io/ and uses VitePress. The default Pages build allows indexing and generates canonical links, robots.txt and sitemap.xml for this host. Azure previews use `AZURE_PREVIEW_BUILD=true` to keep previews out of search results.
+
+When a custom domain is connected, change `origin` in docs/.vitepress/config.mjs to the new HTTPS origin without a trailing slash. Rebuild and check redirects, canonical URLs and the sitemap before submitting the new sitemap in Search Console.
 
 ## Local development
 
