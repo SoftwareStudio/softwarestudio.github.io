@@ -36,6 +36,7 @@ function closeNavigationFromLink(event: MouseEvent) {
           <summary>About</summary>
           <div class="services-dropdown">
             <a href="/about.html">About us</a>
+            <a href="/settings.html">Website settings</a>
             <a href="/terms-and-conditions.html">Terms and Conditions</a>
             <a href="/privacy-policy.html">Privacy Policy</a>
             <a href="/cookie-policy.html">Cookie Policy</a>

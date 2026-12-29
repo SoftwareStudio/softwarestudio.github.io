@@ -52,25 +52,25 @@ h3 {
 
 h1 {
   margin: 26px 0 22px;
-  font-size: clamp(48px, 5.65vw, 81px);
+  font-size: clamp(3rem, calc(5.65vw * var(--studio-scale, 1)), 5.0625rem);
   letter-spacing: -.062em;
 }
 
 h2 {
   margin: 16px 0 34px;
-  font-size: clamp(36px, 3.4vw, 50px);
+  font-size: clamp(2.25rem, calc(3.4vw * var(--studio-scale, 1)), 3.125rem);
 }
 
 h3 {
   margin: 28px 0 12px;
-  font-size: 23px;
+  font-size: 1.4375rem;
   letter-spacing: -.04em;
 }
 
 p,
 li {
   color: var(--muted);
-  font-size: 17px;
+  font-size: 1.0625rem;
   line-height: 1.68;
 }
 
@@ -84,7 +84,7 @@ em {
   align-items: center;
   gap: 12px;
   color: var(--green);
-  font: 600 12px ui-monospace, monospace;
+  font: 600 0.75rem ui-monospace, monospace;
   letter-spacing: 1.65px;
   text-transform: uppercase;
 }
@@ -105,17 +105,17 @@ em {
 
 .article h1 {
   margin: 44px 0 26px;
-  font-size: clamp(42px, 5vw, 68px);
+  font-size: clamp(2.625rem, calc(5vw * var(--studio-scale, 1)), 4.25rem);
 }
 
 .article h2 {
   margin: 44px 0 16px;
-  font-size: 30px;
+  font-size: 1.875rem;
 }
 
 .article p {
   margin: 16px 0;
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 .article a {

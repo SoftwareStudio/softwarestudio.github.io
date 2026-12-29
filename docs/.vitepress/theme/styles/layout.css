@@ -20,7 +20,7 @@ nav,
 
 .brand {
   gap: 10px;
-  font-size: 23px;
+  font-size: 1.4375rem;
   font-weight: 800;
   letter-spacing: -1.1px;
 }
@@ -35,7 +35,7 @@ nav,
 
 nav {
   gap: 36px;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 650;
 }
 
@@ -65,7 +65,7 @@ nav {
 
 .hero p {
   max-width: 535px;
-  font-size: clamp(17px, 1.45vw, 21px);
+  font-size: clamp(1.0625rem, calc(1.45vw * var(--studio-scale, 1)), 1.3125rem);
   line-height: 1.6;
 }
 
@@ -129,7 +129,7 @@ footer .label i {
   margin-top: 58px;
   padding-top: 26px;
   border-top: 1px solid #71877a;
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
 .footer-company {
@@ -139,7 +139,7 @@ footer .label i {
 
 .footer-address h3 {
   margin: 0 0 8px;
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 .footer-address address {
@@ -232,7 +232,7 @@ footer .label i {
   }
 
   h1 {
-    font-size: clamp(39px, 9.6vw, 72px);
+    font-size: clamp(2.4375rem, calc(9.6vw * var(--studio-scale, 1)), 4.5rem);
   }
 
   .process {
@@ -244,7 +244,7 @@ footer .label i {
 @media (max-width: 600px) {
   .brand {
     gap: 6px;
-    font-size: 18px;
+    font-size: 1.125rem;
   }
 
   .brand img {
@@ -256,14 +256,14 @@ footer .label i {
   }
 
   .label {
-    font-size: 10px;
+    font-size: 0.625rem;
     letter-spacing: 1.25px;
   }
 
   .contact-button {
     gap: 5px;
     padding: 10px;
-    font-size: 12px;
+    font-size: 0.75rem;
   }
 
   .actions {
@@ -273,7 +273,7 @@ footer .label i {
 
   .actions a {
     gap: 6px;
-    font-size: 13px;
+    font-size: 0.8125rem;
   }
 
   .green {
@@ -302,13 +302,13 @@ footer .label i {
 
   .footer-end {
     gap: 10px;
-    font-size: 12px;
+    font-size: 0.75rem;
   }
 }
 
 @media (max-width: 380px) {
   .brand {
-    font-size: 16px;
+    font-size: 1rem;
   }
 
   .contact-button svg {

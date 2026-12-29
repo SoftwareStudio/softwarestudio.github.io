@@ -9,7 +9,7 @@ Our [Privacy Policy](/privacy-policy.html) explains how we handle personal data.
 
 ## Essential storage
 
-The website stores your privacy preferences locally under the key `studio-privacy-v1`, including choices, version and timestamp, for up to six months unless changed or cleared earlier. It may also use essential appearance preferences and hosting/security technologies. These are not used to enable optional tracking without a choice.
+The website stores your privacy preferences locally under the key `studio-privacy-v1`, including choices, version and timestamp, for up to six months unless changed or cleared earlier. Your requested appearance preferences are stored locally under `studio-appearance-v1` and VitePress's `vitepress-theme-appearance` key until reset or cleared. Hosting/security technologies may also be used. These are not used to enable optional tracking without a choice.
 
 ## Optional analytics
 
@@ -21,6 +21,6 @@ JivoChat loads only after you opt in to live chat. It may use browser storage an
 
 ## Your choices
 
-Use the Privacy settings button in the footer to accept all, reject all or select individual categories. Optional services are off by default. Refusing them does not prevent browsing. Withdrawal reloads the page to stop active scripts and prevents the disabled services from loading on subsequent visits. We attempt to remove known first-party analytics cookies; other provider storage can be cleared using browser settings. Withdrawal does not affect prior lawful processing.
+Use [Website settings](/settings.html) or the Privacy settings button in the footer to accept all, reject all or select individual categories. Optional services are off by default. Refusing them does not prevent browsing. Withdrawal reloads the page to stop active scripts and prevents the disabled services from loading on subsequent visits. We attempt to remove known first-party analytics cookies; other provider storage can be cleared using browser settings. Withdrawal does not affect prior lawful processing.
 
 Questions: [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk).

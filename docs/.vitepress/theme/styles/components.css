@@ -3,7 +3,7 @@
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
 }
 
@@ -56,7 +56,7 @@
 }
 
 .service-grid p {
-  font-size: 15px;
+  font-size: 0.9375rem;
 }
 
 .symbol {
@@ -162,20 +162,20 @@ footer a:focus-visible {
 .entry strong {
   display: block;
   color: var(--ink);
-  font-size: clamp(20px, 2vw, 27px);
+  font-size: clamp(1.25rem, calc(2vw * var(--studio-scale, 1)), 1.6875rem);
   line-height: 1.3;
   letter-spacing: -.035em;
   margin: 8px 0;
 }
 .entry:hover strong { color: var(--green); text-decoration: underline; }
-time, .byline { color: var(--green); font: 600 14px ui-monospace, monospace; }
+time, .byline { color: var(--green); font: 600 0.875rem ui-monospace, monospace; }
 .byline { margin-top: 40px; line-height: 1.6; }
 .article, .hero { overflow-wrap: anywhere; }
 .article li { margin-block: 12px; }
 .services-dropdown, nav.open { max-height: calc(100dvh - 96px); overflow-y: auto; }
 @media (max-width: 1100px) {
   .actions { gap: 16px; }
-  .button, .textLink { font-size: 14px; }
+  .button, .textLink { font-size: 0.875rem; }
 }
 @media (max-width: 850px) {
   .services-dropdown { position: static; min-width: 0; max-height: none; margin-top: 12px; box-shadow: none; }

@@ -44,6 +44,7 @@ function openPrivacy() { window.dispatchEvent(new Event('studio-privacy-open')) 
             <a href="/cookie-policy.html">Cookie Policy</a>
             <a href="/data-processing-agreement.html">Data Processing Agreement</a>
             <a href="/application-legal.html">Application Terms and Privacy</a>
+        <a href="/settings.html">Website settings</a>
         <button type="button" class="footer-privacy" @click="openPrivacy">Privacy settings</button>
         <SiteVersion/>
       </div>
