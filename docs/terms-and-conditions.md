@@ -1,89 +1,78 @@
 ---
-description: Software Studio's terms and conditions for client contracts, project delivery, payments, third-party costs, licensing and support.
+description: Software Studio business-to-business software engineering terms, including delivery, fees, intellectual property and support.
+legal: true
 ---
 
 # Terms and Conditions
 
-## Client
+## 1. Parties and scope
 
-A party dealing directly with Software Studio for any kind of work is referred to as client. This also includes companies acting on behalf of their clients.
+Software Studio is a trading name of Subhani Brothers Ltd, registered in England and Wales (company number 06889671), 7 Avon Road, Manchester, M19 1HP, United Kingdom (VAT number 461855375). These terms govern services supplied to business clients worldwide, including the UK and US: bespoke software, mobile applications, backend systems, APIs, cloud architecture, integrations, modernisation, websites, consultancy, AI supervision, code review and debugging. Consumer use of our own products is governed separately; mandatory legal rights remain unaffected.
 
-## Contract
+## 2. Contract and scope
 
-Approval of all work, including domain searching, telephone support and approval of work through project sites shall be deemed a contractual agreement between Software Studio and the client.
+A contract is formed when authorised representatives agree a written quotation, statement of work (SOW) or other agreement incorporating these terms, including by email. We will provide the applicable terms before acceptance. Preliminary enquiries do not alone create a paid engagement. The SOW sets out scope, deliverables, dependencies, price, milestones and acceptance criteria. Expressly agreed project-specific terms prevail over these general terms; the applicable data processing agreement prevails on processing matters. Changes to scope, fees and schedules require mutual written approval. Estimates are not fixed prices unless expressly agreed. Prototypes, documentation, deployment, training, accessibility testing and SEO are included only as specified; no search ranking or business outcome is guaranteed.
 
-**Important:** Client accepts the terms and conditions outlined in this document if either initial payment has been made or work has been committed to in any form including, email and initial meeting minutes on project sites.
+## 3. Client responsibilities
 
-## Third Party Charges
+The client supplies timely decisions, accurate requirements, lawful materials and authorised access. Both parties protect credentials and use appropriate secure channels. Our standard services do not involve accessing client production databases containing personal data. Any exception requires a prior written agreement, appropriate safeguards and applicable data processing terms. Where client dependencies cause delays, we will notify the client and reasonably revise the schedule. Additional charges require written agreement. Persistent delays may lead to proportionate suspension or termination, not automatic billing for unperformed work.
 
-All third party costs arising from any mutual contract with client to complete work are being met by client. Software Studio recommends that clients register their own domain names so that they have full ownership of these but where we have registered a domain name on the client's behalf, with client's approval, we will transfer all domain information to client at the end of project. Similarly any hosting information we obtain during website design or application development will be handed over to client with full access.
+## 4. Fees and payment
 
-Any special vouchers applied to your domain or hosting account to get you a discount on domain or hosting are property of Softwarestudio.co.uk. You can use them to buy further products after approval. Any third party costs incurred by Software Studio, if not paid by client, can be returned or cease to work at any time. Any hosting or domain not paid within 15 days can be removed or cancelled by Software Studio without notice.
+Fixed-price, hourly and milestone-based engagements are available. Advance payments, currency, taxes, approved expenses, invoicing and due dates are specified in each agreement, subject to mandatory law. The client must promptly identify genuine invoice disputes and pay undisputed sums when due. For qualifying late commercial debts, we may claim statutory interest, fixed compensation and recoverable collection costs under the Late Payment of Commercial Debts (Interest) Act 1998 and associated legislation. No additional automatic percentage penalty applies.
 
-## Clients' Responsibilities with Regard to Copyright
+## 5. Delivery and acceptance
 
-In situations where the client provides images, text, animations or any other content for their website they are legally responsible for ensuring that this material does not infringe any copyright. Certain images provided by Softwarestudio.co.uk in the construction of the website may have been purchased under licence from stock image suppliers. These images are generally only licensed for use on a single website and may not be used in publicity material. The website owner is legally responsible for ensuring that this does not happen. If you wish to use any images from the site for other purposes please contact us ([farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk)) for clarification.
+We exercise reasonable skill and care and notify the client when agreed deliverables are available for testing. The client has 14 calendar days from delivery of a testable deliverable to accept or report material non-conformities against the agreed acceptance criteria in writing. We will remedy substantiated material defects and resubmit; the testing period restarts for the corrected deliverable. Minor issues not materially preventing agreed use are recorded for correction. In the absence of a material rejection within the testing period, the deliverable is deemed accepted, without prejudice to latent defects, the warranty below or mandatory rights. Time-based advice is not subject to deliverable acceptance unless agreed.
 
-## Quotations
+## 6. Defects and support
 
-The price quoted to the client is for the work agreed on the quotation only. The quote given to client always contains a detailed document with complete requirement on which the quote is based. If there is any need of further work, as evaluated by Software Studio then, client may have to pay extra charges for such work. Software Studio also has right to reduce or enhance functionality of items written within quote if client has been given a price range rather than actual price figure.
+For 30 calendar days after acceptance we will correct, without additional labour charge, reproducible defects attributable to our work that cause non-conformity with agreed requirements and are reported during that period. We will investigate and remedy within a reasonable time. New features, unauthorised modifications, misuse, unsupported environments and third-party changes not attributable to our breach are excluded from this warranty. Other contractual or mandatory remedies are unaffected. Maintenance, updates, monitoring, backups, security patching, incident response and service levels require a separate paid support agreement.
 
-## Search Engine Promotion
+## 7. Intellectual property and handover
 
-Software Studio provides search engine optimisation services as a separate contract than web design or development. It's client's responsibility to promote their website on search engines however all our designs and developed websites include search engine friendly code. We design and develop websites keeping search engine optimization in mind however due to nature of content it is different for every website.
+Ownership and licensing of bespoke deliverables, source code, designs and documentation are negotiated and recorded for each project before work begins. These general terms do not automatically assign copyright. Any assignment must satisfy applicable legal formalities. Each party retains pre-existing intellectual property unless expressly agreed otherwise. The agreement specifies rights to use, modify, distribute and maintain software, payment conditions, reusable components, repositories and handover materials. Third-party and open-source components remain subject to their licences; material restrictions will be identified. The client grants rights to use supplied materials only as needed to perform the contract. Client names, logos, screenshots and case studies may be published only with prior permission.
 
-## Mock-ups and Conceptualising
+## 8. Hosting and external services
 
-The process of producing website concepts or mockups is sometimes referred to as conceptualising. Mock ups can include graphics and design proposals with actual/random colours. For website design these are part of the package for high cost sites (above £800). For websites with less cost these are not produced unless agreed in contract or paid for in advance. If you require to view a mockup then your preferred colour scheme, fonts and design requirements must be with us within initial stage of your project. If we do not have this information an appropriate design will still be produced and if it's not to your taste, it might not be possible to change all of it and redo it without extra charges. Another website or a website template that you like can be shown as an example of what you require from us before we start working on it.
+Client-owned and Studio-managed infrastructure are both available. The agreement specifies ownership, access, fees, renewals, backups, recovery, security responsibilities and exit arrangements. Client-owned domain and platform accounts are recommended where practical. Cloud platforms, app stores, APIs and other external services are subject to their own fees, conditions and availability. We cannot guarantee external approvals, uptime or unchanged interfaces, but remain responsible for our agreed integration work and reasonable skill and care. Material changes outside scope require agreement. We will not deliberately delete client data or cancel client domains as a debt collection measure.
 
-## Content
+## 9. Confidentiality, subcontractors and AI
 
-Web content specifically text and images are not provided as part of the package, we can write articles for you at an additional cost or include article writing in contract for an additional cost. It is client's responsibility to provide Software Studio with content that they want to place on website. To carry out all tasks on scheduled time we must get content on time. To ensure your deadlines are being met you must cooperate and provide us content at right time. We recommend you provide us all information in advance. If we have to wait for your content at any stage, we reserve the right to apply a surcharge of up to 25%. This may lead to delay in your project deadline. If you are unsure please speak to us beforehand to avoid this.
+Both parties protect non-public information, use it only for the contract and disclose it only to authorised persons bound by suitable confidentiality obligations. Exceptions include information lawfully public, independently developed, properly received without restriction or legally required to be disclosed. Confidentiality survives termination.
 
-## Failure to Provide Content
+Every subcontractor engaged to deliver client services requires prior written client approval and appropriate confidentiality, security and data protection obligations. We remain responsible for their contractual performance. Data sub-processors also require applicable authorisation and equivalent processing obligations.
 
-In case you fail to provide us content within 1 month of work start date, Software Studio reserves the right to close/lock the project and remaining balance agreed on project contract becomes payable immediately. Text should be delivered in non-protected format and images should be sent in an editable format and none of them should be in read only form. Any password protection or limitation of access may cause delay in your project.
+AI-assisted engineering is permitted with human oversight, verification and confidentiality safeguards. Client confidential information, proprietary code and personal data must not be sent to unauthorised AI services. We respect project-specific restrictions and establish necessary processing and transfer safeguards before any personal data use. AI does not displace our duty of reasonable skill and care.
 
-## Cancellation
+## 10. Data protection, security and compliance
 
-Should the client wish to cancel at any point during the process they shall remain liable for the work that has taken place and shall be invoiced accordingly.
+Each party complies with applicable data protection law in its role. Where we process personal data on behalf of a client, a written [Data Processing Agreement](/data-processing-agreement.html) with a completed project schedule is required before processing. Our [Privacy Policy](/privacy-policy.html) addresses our own controller activities.
 
-## Advance Payment
+We apply reasonable technical and organisational measures appropriate to the agreed services and risks, and notify clients without undue delay of relevant security incidents affecting contracted services. No software is guaranteed free of vulnerabilities. The agreement allocates infrastructure, credentials, patching, deployment and incident response responsibilities. Clients identify sector-specific, accessibility and regulatory requirements; we implement agreed requirements and comply with obligations applicable to us. Neither party may use services unlawfully.
 
-An advance of 50% of the total cost of the project is required before work can commence. After work commences this is non-refundable.
+## 11. Liability
 
-## Payment Terms
+Subject to applicable law and the exceptions below, our aggregate liability arising from the relevant contract, whether in contract, tort (including negligence), breach of statutory duty or otherwise, is limited to 100% of the fees paid or payable to us under that contract, excluding VAT and pass-through third-party costs. For recurring services the SOW should specify an appropriate cap reference period.
 
-Payment is currently accepted by cheque or BACS in UK Pounds Sterling, unless otherwise agreed. If your cheque is returned by the bank as unpaid for any reason, you will be liable for a “returned cheque” charge of £35.
+Neither party is liable for indirect or consequential loss, subject to the same exceptions. Direct loss is not excluded simply because it concerns profit, data or interruption. Both parties take reasonable steps to mitigate loss. The cap does not limit payment of properly due fees. Nothing excludes or limits liability for death or personal injury caused by negligence, fraud or fraudulent misrepresentation, or liability that cannot lawfully be limited. Mandatory data protection rights and liabilities remain unaffected. Restrictions apply only to the extent lawful and reasonable.
 
-## Payment
+## 12. Suspension and termination
 
-Payment of any balance will be due within 15 days of final invoice date. Full publication of the Web Pages may take place only after full payment has been received. Any material previously published may be removed if payment is not received. When this occurs a minimum charge of £50 will be required to have the site restored.
+Either party may terminate for material breach not remedied within 14 calendar days of written notice (or a reasonable longer agreed period), or immediately for an irremediable material breach where lawful. We may proportionately suspend affected services after reasonable notice for overdue undisputed fees or serious non-cooperation, or immediately for urgent security or legal risks. We explain the reason and cooperate on restoration and agreed data retrieval.
 
-## Late Payment
+The client may cancel in writing and pay for work properly performed and reasonable previously authorised non-cancellable commitments, less amounts paid. Unearned advance payments are refunded after deduction of properly due sums. Additional exit fees require express agreement. On termination both parties cooperate on agreed handover, access revocation and return or deletion of information subject to law, intellectual property terms and any DPA. Accrued payment, confidentiality, IP, liability and dispute provisions survive as appropriate.
 
-Accounts that have not been settled within 7 days of our final reminder will incur a late payment charge of 10% of the amount outstanding. You will also be charged statutory interest of 8% above the reference rate (fixed for the six month period within which date the invoices became overdue) pursuant to the late payment legislation.
+## 13. Events outside reasonable control
 
-## Future Support
+Neither party is responsible for delay or failure to the extent caused by events outside reasonable control, provided it promptly notifies the other and mitigates the effect. Accrued payment obligations remain. If disruption continues, the parties discuss a revised plan or orderly termination.
 
-Client accepts the site fully functional and completed work. There is a testing period of 1 week for each of our project. If you are unhappy with anything you need to report it within 7 days. Any incomplete work, missing code/files or updates missing on behalf of Software Studio will be completed for free. Any additional functionality will incur extra charge or maybe made part of the project with extended deadline. Softwarestudio.co.uk is not responsible for future support by usual agreement. We provide support upon request and for an agreed fee. No guarantee of future support is given unless an ongoing support package is negotiated.
+## 14. Governing law and disputes
 
-## Future Site Problems
+The law of England and Wales governs the contract. Authorised representatives first attempt good-faith negotiation. If unresolved, the courts of England and Wales have exclusive jurisdiction, subject to mandatory applicable law. Either party may seek urgent relief or preserve legal rights.
 
-Unfortunately malicious software, website hacking, spyware, security issues and viruses are part of today's Internet presence. It is highly unlikely that these will affect your website, and Softwarestudio.co.uk will make sure you are protected from this as much as we can. We cannot be held responsible for problems that develop on completed sites as a result of illegal activity. Anything uploaded on client's hosting space prior to its access by Software Studio and after our process has completed, is client's responsibility and if requested we can backup and delete every irrelevant thing for a small fee.
+## 15. General and contact
 
-## Compliance with E-commerce, Accessibility or Other Regulations
+Failure to enforce a provision is not a waiver. Unenforceable provisions do not invalidate the remainder to the extent lawful. Updated published terms apply prospectively to new contracts; existing contracts change only by mutual agreement or as required by law.
 
-We design websites in accordance with the client's specifications. It is the client's responsibility to ensure that the website and its content comply with standing regulations. We cannot accept responsibility for any failure to comply with regulations related to accessibility, selling online or those related to a specific business or trade. We can research this on the client's behalf upon request, but in any business where complex compliance issues exist we recommend that the client takes legal advice from their company lawyer.
-
-## Site Licensing
-
-All work is licensed to clients on full final payment as agreed in contract. Should you wish to remove source code from our hosting environment we will upon a fee of £50 remove the source code and all graphics, branding, images and databases. For projects where there has been no agreement on licensing the source code remains with Software Studio. If any setup is required client will have to pay an extra fee for each setup.
-
-## Notes
-
-Should Softwarestudio.co.uk waive any of these terms on an individual basis, this shall not affect the validity of remaining clauses or commit Softwarestudio.co.uk to waive the same clause on any other occasion.
-
-By agreeing to these terms and conditions your statutory rights are not affected.
-
-Softwarestudio.co.uk reserves the right to change or modify any of these terms or conditions at any time. Should clarification of any of the above be required please contact us from one of our websites [Softwarestudio.co.uk](https://softwarestudio.co.uk).
+Contact [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk).
