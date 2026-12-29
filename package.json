@@ -7,20 +7,27 @@
     "generate:version": "node scripts/site-version.mjs",
     "predev": "npm run generate:version",
     "dev": "vitepress dev docs",
-    "prebuild": "npm run generate:version",
+    "prebuild": "npm run typecheck",
     "build": "vitepress build docs",
-    "postbuild": "node scripts/site-version.mjs --verify",
+    "postbuild": "node scripts/site-version.mjs --verify && node scripts/check-pages.mjs",
     "postversion": "npm run generate:version",
     "preview": "vitepress preview docs",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "typecheck": "npm run generate:version && vue-tsc --noEmit",
+    "start": "vitepress preview docs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "6.0.0",
     "@lucide/vue": "1.96.0",
-    "vitepress": "1.6.4",
+    "bootstrap": "6.0.0-alpha.2",
+    "vitepress": "2.0.0-alpha.21",
     "vue": "3.5.48"
   },
   "devDependencies": {
-    "@playwright/test": "1.66.1"
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
+    "typescript": "6.0.3",
+    "vite": "8.4.6",
+    "vue-tsc": "3.4.5"
   }
 }

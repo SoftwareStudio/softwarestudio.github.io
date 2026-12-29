@@ -16,6 +16,8 @@ Our engineering approach focused on transforming complex logistics workflows int
 
 This project demonstrates our expertise in architecting business-critical logistics systems where reliability, automation, system integration and sustainable software architecture are fundamental to business success.
 
+[Explore the logistics project](/projects/logistics.md)
+
 ## Mobile product portfolio
 
 Our mobile product portfolio spans personal finance, location-based travel tools and educational games. These products illustrate the engineering questions we bring to system design, implementation oversight and software reviews. The review questions for our travel tools and educational games are illustrative, not documented project outcomes.
@@ -23,6 +25,8 @@ Our mobile product portfolio spans personal finance, location-based travel tools
 ### CashOut
 
 We engineered CashOut, a mobile expense tracking app that uses AI to scan receipts and extract transaction details, reducing manual data entry and simplifying expense recording. The project demonstrates how AI can be integrated into everyday business and personal finance workflows.
+
+[See CashOut in detail](/projects/cashout.md)
 
 ### UK Motorway Services Alert and PAK Road Services
 

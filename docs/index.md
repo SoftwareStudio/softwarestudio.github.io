@@ -1,41 +1,62 @@
 ---
 home: true
-title: AI-Assisted Software Engineering & Architecture
-description: UK-based software engineering consultancy specialising in architecture, AI development supervision, code review and debugging.
-heroTitle: AI builds software.
-second: We
-highlight: engineer it.
-label: AI-assisted software engineering & architecture consultancy
-intro: We design software architecture, guide AI-assisted development and validate software for reliability, security and scalability. Our engineers bring technical oversight from concept to production.
+title: Bespoke Software Development & Mobile Apps UK
+description: Manchester engineers building bespoke business software and mobile apps, integrating logistics systems and modernising legacy software for UK and US teams.
+heroTitle: Bespoke software
+highlight: for the way you work.
+label: Software engineers in Manchester, UK
+intro: We build custom software and mobile apps for UK and US businesses. We connect the systems you already use and replace manual steps, from dispatch to invoicing.
 action: Talk to an engineer
-sample: View sample review
-servicesTitle: Engineering services
+sample: Explore our projects
+servicesTitle: What do you need to change?
 services:
-  - name: Software architecture & design
-    link: /architecture.html
-    text: Design scalable software systems, data models, APIs and infrastructure before implementation begins.
-  - name: AI development supervision
-    link: /supervision.html
-    text: Guide AI coding agents with clear engineering specifications, implementation decisions and human oversight.
-  - name: AI code review & engineering assurance
+  - name: Bespoke software
+    link: /services/bespoke-software.html
+    icon: Blocks
+    text: Build a system around your orders, approvals and exceptions.
+  - name: Mobile apps
+    link: /services/mobile-apps.html
+    icon: Smartphone
+    text: Give drivers and field teams a way to work away from a desk.
+  - name: Cloud architecture
+    link: /services/cloud-architecture.html
+    icon: Cloud
+    text: Compare AWS, Azure and Google Cloud for your workload and budget.
+  - name: Legacy modernisation
+    link: /services/legacy-modernisation.html
+    icon: RefreshCw
+    text: Replace an ageing system one workflow at a time.
+  - name: Workflow automation
+    link: /services/workflow-automation.html
+    icon: Workflow
+    text: Connect your CRM, finance tools and reporting so staff enter data once.
+  - name: Engineering reviews
     link: /code-review.html
-    text: Evaluate AI-generated software for correctness, security, reliability and maintainability.
-  - name: Software debugging & recovery
-    link: /debugging.html
-    text: Investigate software failures, identify root causes and verify the agreed repairs.
+    icon: FileSearch
+    text: Check architecture, AI-generated code and release risks with an engineer.
 ---
-### 01 &nbsp; Understand
+<script setup>
+import EngineeringInsights from './.vitepress/theme/EngineeringInsights.vue'
+</script>
 
-We agree the business requirements, critical workflows, technical constraints and measurable acceptance criteria.
+<section class="wrap proof">
+  <div class="label"><i/>Featured project · UK logistics</div>
+  <h2>From the driver’s phone to the operations desk</h2>
+  <p>For a UK logistics company, we connected driver apps, customer records, operational systems and reporting through APIs.</p>
+  <a class="textLink" href="/projects/logistics.html">Explore the logistics system →</a>
+  <a class="textLink" href="/industries/">See all six industries →</a>
+</section>
 
-### 02 &nbsp; Design
+<EngineeringInsights/>
 
-We define the architecture, data relationships, API boundaries and engineering specifications before implementation.
-
-### 03 &nbsp; Supervise
-
-We guide AI-assisted implementation, review changes and keep engineering decisions aligned with the agreed design.
-
-### 04 &nbsp; Validate
-
-We review the code, investigate failures, check tests and assess release readiness against the original requirements.
+<section class="wrap process" id="process">
+  <div><div class="label"><i/>Our process</div><h2>How we work</h2><a class="textLink" href="/review.html">See a sample review →</a></div>
+  <div>
+    <h3>01 · Map the work</h3>
+    <p>Show us a routine job and a difficult exception. Together we agree what a better result would look like and how to measure it.</p>
+    <h3>02 · Test a small change</h3>
+    <p>We choose one workflow and test the riskiest integration before committing to a larger build.</p>
+    <h3>03 · Plan the release</h3>
+    <p>We agree how to check the data, support the people using the system and roll back if a release goes wrong.</p>
+  </div>
+</section>

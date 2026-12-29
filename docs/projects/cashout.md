@@ -1,0 +1,19 @@
+---
+title: CashOut mobile expense app
+sector: Mobile finance
+description: CashOut uses AI to extract transaction details from a photograph of a receipt and reduce manual expense entry.
+---
+
+# CashOut mobile expense app
+
+Recording a purchase on a phone usually starts with a small piece of paper and several fields to type in. We built CashOut to let people scan the receipt and use AI to extract transaction details for the expense record.
+
+## Why the camera matters
+
+The receipt already contains much of the information the user needs. Capturing it at the point of purchase moves the work from transcribing a document towards checking the extracted details.
+
+## What to test in a similar project
+
+Use receipts with tips, multiple tax rates and faint print. Compare the amount paid against the figure suggested by the app. A recognisable number can still be the subtotal. Give the user a way to correct it before posting to a finance system.
+
+[Discuss a mobile app](/services/mobile-apps.md) · [Read our receipt testing guide](/blog/receipt-scanning.md)
