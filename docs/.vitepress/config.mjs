@@ -1,6 +1,8 @@
 import { defineConfig } from 'vitepress'
+import { readFileSync } from 'node:fs'
 
 const description = 'Software Studio is a UK-based software engineering consultancy specialising in software architecture, AI development supervision, code review and software debugging.'
+const { version } = JSON.parse(readFileSync(new URL('../../package.json', import.meta.url), 'utf8'))
 
 export default defineConfig({
   lang: 'en-GB',
@@ -11,11 +13,7 @@ export default defineConfig({
     ['meta', { name: 'robots', content: 'noindex, nofollow' }],
     ['meta', { property: 'og:site_name', content: 'Software Studio' }],
     ['meta', { property: 'og:image', content: 'https://softwarestudio.github.io/logo.webp' }],
-    ['meta', { name: 'twitter:card', content: 'summary' }],
-    // Isolated previews must not connect to live support channels.
-    ...(process.env.ISOLATED_PREVIEW === 'true' ? [] : [
-      ['script', { src: 'https://code.jivosite.com/widget/36P0LkvpSF', async: '' }]
-    ])
+    ['meta', { name: 'twitter:card', content: 'summary' }]
   ],
   transformHead({ pageData }) {
     const title = pageData.title ? pageData.title + ' | Software Studio' : 'Software Studio'
@@ -29,7 +27,8 @@ export default defineConfig({
     ]
   },
   themeConfig: {
-    isolatedPreview: process.env.ISOLATED_PREVIEW === 'true',
+    version,
+    isolatedPreview: process.env.AZURE_PREVIEW_BUILD === 'true',
     whatsapp: 'https://wa.me/message/CAJ7IHEIPTUCO1',
     number: '+44 330 043 2703',
     services: {

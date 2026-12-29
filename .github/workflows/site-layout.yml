@@ -1,22 +1,16 @@
-name: PR validation
+name: Site layout and Azure
 on:
   pull_request:
     types: [opened, synchronize, reopened, closed]
 permissions:
   contents: read
 concurrency:
-  group: pr-validation-${{ github.event.pull_request.number }}
+  group: site-pr-${{ github.event.pull_request.number }}
   cancel-in-progress: false
 jobs:
-  browser-tests:
+  layout:
     if: github.event.action != 'closed'
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        mode: ['production', 'preview']
-    env:
-      ISOLATED_PREVIEW: ${{ matrix.mode == 'preview' && 'true' || 'false' }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -27,36 +21,32 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - uses: actions/upload-artifact@v4
-        if: matrix.mode == 'preview'
-        with:
-          name: isolated-preview
-          path: docs/.vitepress/dist
-          retention-days: 7
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: playwright-report-${{ matrix.mode }}
-          path: |
-            playwright-report/
-            test-results/
-          if-no-files-found: warn
-          retention-days: 7
 
   azure-preview:
-    if: github.event.pull_request.base.ref == 'master' && github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
-    needs: browser-tests
+    needs: layout
+    if: github.event.action != 'closed' && github.event.pull_request.base.ref == 'master' && github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     permissions:
       contents: read
       pull-requests: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v6
         with:
-          name: isolated-preview
-          path: preview
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Build isolated PR site
+        env:
+          AZURE_PREVIEW_BUILD: true
+        run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Check isolated PR layout
+        run: npm run test:e2e
       - name: Check current PR revision
         id: current
         env:
@@ -68,7 +58,7 @@ jobs:
           if [ "$current" = "open:$HEAD_SHA" ]; then
             echo "deploy=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: Deploy tested static artifact
+      - name: Deploy built static site
         if: steps.current.outputs.deploy == 'true'
         id: deploy
         uses: Azure/static-web-apps-deploy@1a947af9992250f3bc2e68ad0754c0b0c11566c9
@@ -76,18 +66,18 @@ jobs:
           azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
           repo_token: ${{ github.token }}
           action: upload
-          app_location: preview
+          app_location: docs/.vitepress/dist
           api_location: ""
           output_location: ""
           skip_app_build: true
           skip_api_build: true
           production_branch: master
-      - name: Record preview URL
+      - name: Record Azure environment URL
         if: steps.current.outputs.deploy == 'true'
         env:
           PREVIEW_URL: ${{ steps.deploy.outputs.static_web_app_url }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        run: printf 'Azure preview %s\n\nPR head %s\n' "$PREVIEW_URL" "$HEAD_SHA" >> "$GITHUB_STEP_SUMMARY"
+        run: printf 'Azure environment %s\n\nPR head %s\n' "$PREVIEW_URL" "$HEAD_SHA" >> "$GITHUB_STEP_SUMMARY"
 
   azure-cleanup:
     if: github.event.action == 'closed' && github.event.pull_request.base.ref == 'master' && github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'

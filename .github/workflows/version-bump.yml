@@ -1,0 +1,62 @@
+name: Version bump
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: Version bump for master
+        type: choice
+        required: true
+        default: patch
+        options:
+          - patch
+          - minor
+          - major
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: site-version-bump
+  cancel-in-progress: false
+
+jobs:
+  bump-version:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out master
+        uses: actions/checkout@v6
+        with:
+          ref: master
+          fetch-depth: 0
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Bump, tag and push version
+        env:
+          VERSION_BUMP: ${{ inputs.bump }}
+        run: |
+          case "$VERSION_BUMP" in
+            patch|minor|major) ;;
+            *) exit 1 ;;
+          esac
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          npm version "$VERSION_BUMP" --no-git-tag-version --ignore-scripts
+          version=$(node -p "require('./package.json').version")
+          tag="v$version"
+          git add -- package.json package-lock.json
+          git commit -m "chore(release): $tag"
+          git tag -a "$tag" -m "$tag"
+          git push --atomic origin HEAD:refs/heads/master "refs/tags/$tag"
+      - name: Dispatch production deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # A GITHUB_TOKEN push does not trigger the Pages workflow's push event.
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/dispatches" --field ref=master

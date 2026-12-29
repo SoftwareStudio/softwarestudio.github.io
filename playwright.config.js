@@ -10,12 +10,12 @@ export default defineConfig({
   use: {
     baseURL: 'http://127.0.0.1:4173',
     trace: 'retain-on-failure',
-    screenshot: 'only-on-failure'
   },
   projects: [
     ...['light', 'dark'].flatMap(colorScheme => [
       { name: `desktop-${colorScheme}`, use: { ...devices['Desktop Chrome'], colorScheme } },
-      { name: `mobile-${colorScheme}`, use: { ...devices['Pixel 5'], defaultBrowserType: 'chromium', colorScheme } }
+      { name: `tablet-${colorScheme}`, use: { ...devices['Desktop Chrome'], viewport: { width: 768, height: 1024 }, colorScheme } },
+      { name: `mobile-${colorScheme}`, use: { ...devices['Pixel 5'], viewport: { width: 320, height: 740 }, colorScheme } }
     ])
   ],
   webServer: {

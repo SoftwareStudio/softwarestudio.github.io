@@ -1,5 +1,6 @@
 {
   "name": "software-studio",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -15,7 +16,6 @@
     "vue": "3.5.48"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.66.1"
   }
 }

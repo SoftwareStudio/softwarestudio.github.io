@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+  --ink: #14221d;
+  --green: #005a36;
+  --muted: #46544b;
+  --line: #68796e;
+  --paper: #fafbf7;
+  --section: #edf3ed;
+  --surface: #fff;
+  --symbol-bg: #dce9df;
+  --dot-ring: #def5e6;
+  --button-bg: #14221d;
+  --button-text: #fff;
+  --accent-bg: #005a36;
+  --accent-text: #fff;
+  --hover-bg: #bdecc9;
+  --hover-text: #14221d;
+  --focus: #005a36;
+  color: var(--ink);
+  background: var(--paper);
+  font: 16px 'Manrope Variable', sans-serif;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --ink: #e7f2eb;
+  --green: #83e5ad;
+  --muted: #b5c7bb;
+  --line: #71877a;
+  --paper: #111b17;
+  --section: #172720;
+  --surface: #203229;
+  --symbol-bg: #294b39;
+  --dot-ring: #294b39;
+  --button-bg: #e7f2eb;
+  --button-text: #14221d;
+  --accent-bg: #83e5ad;
+  --accent-text: #14221d;
+  --hover-bg: #bdecc9;
+  --hover-text: #14221d;
+  --focus: #83e5ad;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--ink);
+  background: var(--paper);
+}
