@@ -13,6 +13,8 @@ for (const path of pages) {
     })
     const response = await page.goto(path, { waitUntil: 'domcontentloaded' })
     expect(response.status()).toBe(200)
+    await expect(page.locator('head meta[name="google-site-verification"]'))
+      .toHaveAttribute('content', '66ZKVFkpwTAhCbZ-gqHf1Fn8X5Z6ZSwR0ctZt4yHrE8')
     await expect(page.locator('main h1')).toBeVisible()
     await expect(page.getByRole('contentinfo')).toBeVisible()
     await expect(page.locator('footer .site-version')).toBeVisible()
