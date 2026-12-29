@@ -1,0 +1,67 @@
+<script setup lang="ts">
+import { onMounted, ref } from 'vue'
+import { getThemeMode, setThemeMode } from './appearance'
+const key = 'studio-appearance-v1'
+const mode = ref('auto')
+const size = ref('normal')
+const contrast = ref('normal')
+const colour = ref('green')
+const notice = ref('')
+function apply() {
+  const root = document.documentElement
+  root.dataset.studioSize = size.value
+  root.dataset.studioContrast = contrast.value
+  root.dataset.studioColour = colour.value
+  try {
+    localStorage.setItem(key, JSON.stringify({ size: size.value, contrast: contrast.value, colour: colour.value }))
+    notice.value = 'Appearance preferences saved on this device.'
+  } catch { notice.value = 'Appearance applied for this visit; browser storage is unavailable.' }
+}
+function changeMode() {
+  setThemeMode(mode.value)
+  apply()
+}
+function reset() {
+  mode.value = 'auto'; size.value = 'normal'; contrast.value = 'normal'; colour.value = 'green'
+  changeMode()
+}
+function openPrivacy() { window.dispatchEvent(new Event('studio-privacy-open')) }
+onMounted(() => {
+  try {
+    mode.value = getThemeMode()
+    const p = JSON.parse(localStorage.getItem(key) || '{}')
+    if (['normal','large','larger'].includes(p.size)) size.value = p.size
+    if (['normal','high'].includes(p.contrast)) contrast.value = p.contrast
+    if (['green','blue','violet'].includes(p.colour)) colour.value = p.colour
+  } catch { /* defaults */ }
+})
+</script>
+
+<template>
+  <div class="website-settings">
+    <fieldset>
+      <legend>Appearance</legend>
+      <div class="settings-field"><label for="studio-theme">Theme</label>
+        <select id="studio-theme" v-model="mode" @change="changeMode"><option value="auto">System default</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </div>
+      <div class="settings-field"><label for="studio-size">Text size</label>
+        <select id="studio-size" v-model="size" @change="apply"><option value="normal">Standard (100%)</option><option value="large">Large (112.5%)</option><option value="larger">Extra large (125%)</option></select>
+      </div>
+      <div class="settings-field"><label for="studio-contrast">Contrast</label>
+        <select id="studio-contrast" v-model="contrast" @change="apply"><option value="normal">Standard</option><option value="high">High contrast</option></select>
+      </div>
+      <div class="settings-field"><label for="studio-colour">Accent colour</label>
+        <select id="studio-colour" v-model="colour" @change="apply"><option value="green">Studio green</option><option value="blue">Blue</option><option value="violet">Violet</option></select>
+      </div>
+      <div class="settings-preview"><strong>Appearance preview</strong><p>Readable text, <a href="/about.html">a sample link</a> and a primary action.</p><a class="button green" href="/contact/">Contact</a></div>
+      <button type="button" @click="reset">Reset appearance</button>
+      <p role="status">{{ notice }}</p>
+    </fieldset>
+    <fieldset>
+      <legend>Cookies and privacy</legend>
+      <p>Review or withdraw permission for optional analytics and live chat. Appearance settings are separate from these choices.</p>
+      <button type="button" @click="openPrivacy">Manage cookie choices</button>
+      <p><a href="/cookie-policy.html">Read our Cookie Policy</a></p>
+    </fieldset>
+  </div>
+</template>

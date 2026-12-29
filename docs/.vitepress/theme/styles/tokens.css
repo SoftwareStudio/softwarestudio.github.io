@@ -18,7 +18,7 @@
   --focus: #005a36;
   color: var(--ink);
   background: var(--paper);
-  font: 16px 'Manrope Variable', sans-serif;
+  font: 1rem 'Manrope Variable', sans-serif;
 }
 
 :root.dark {

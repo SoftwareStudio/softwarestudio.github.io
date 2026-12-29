@@ -21,7 +21,9 @@ export default defineConfigWithTheme<StudioTheme>({
   title: name,
   description,
   srcExclude: ['**/_drafts/**'],
+  appearance: false,
   head: [
+    ['script', {}, `var mode = 'auto'; try { mode = localStorage.getItem('vitepress-theme-appearance') || 'auto'; } catch {} document.documentElement.classList.toggle('dark', mode === 'dark' || (mode !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)); try { var p = JSON.parse(localStorage.getItem('studio-appearance-v1') || '{}'); if (['large','larger'].includes(p.size)) document.documentElement.dataset.studioSize = p.size; if (p.contrast === 'high') document.documentElement.dataset.studioContrast = 'high'; if (['blue','violet'].includes(p.colour)) document.documentElement.dataset.studioColour = p.colour; } catch {}`],
     ['meta', { name: 'google-site-verification', content: '66ZKVFkpwTAhCbZ-gqHf1Fn8X5Z6ZSwR0ctZt4yHrE8' }],
     ['link', { rel: 'icon', href: '/logo.webp', type: 'image/webp' }],
     ['meta', { property: 'og:site_name', content: name }],
