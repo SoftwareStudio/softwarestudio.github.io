@@ -102,7 +102,8 @@ footer {
 
 .footer-wrap {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  column-gap: clamp(24px, 4vw, 64px);
   align-items: center;
   padding: 64px 0 32px;
 }
@@ -131,8 +132,23 @@ footer .label i {
   font-size: 14px;
 }
 
-.footer-end a:first-child {
-  margin-right: auto;
+.footer-company {
+  flex-basis: 100%;
+  line-height: 1.6;
+}
+
+.footer-address h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.footer-address address {
+  font-style: normal;
+  line-height: 1.6;
+}
+
+.footer-end .site-version {
+  margin-left: auto;
 }
 
 .site-version {
@@ -156,6 +172,21 @@ footer .label i {
 }
 
 @media (max-width: 850px) {
+  .footer-wrap {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 32px;
+  }
+
+  .footer-address {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .qr {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
   .bar {
     height: 72px;
     gap: 12px;
@@ -259,6 +290,14 @@ footer .label i {
 
   .footer-wrap {
     display: block;
+  }
+
+  .footer-address {
+    margin-top: 32px;
+  }
+
+  .footer-end .site-version {
+    margin-left: 0;
   }
 
   .footer-end {
