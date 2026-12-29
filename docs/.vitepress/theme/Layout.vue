@@ -59,7 +59,7 @@ const back = computed(() => {
         <time :datetime="fm.date">{{ fm.date }}</time> · Software Studio · {{ fm.topic }}
       </div>
       <Content/>
-      <aside v-if="!fm.collection && page.relativePath !== 'contact/index.md'" class="next-action">
+      <aside v-if="!fm.collection && page.relativePath !== 'contact/index.md' && page.relativePath !== 'terms-and-conditions.md'" class="next-action">
         <strong>Have a similar project in mind?</strong>
         <a href="/contact/">Discuss it with an engineer →</a>
       </aside>
