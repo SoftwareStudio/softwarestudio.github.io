@@ -15,6 +15,16 @@ for (const path of pages) {
     expect(response.status()).toBe(200)
     await expect(page.locator('head meta[name="google-site-verification"]'))
       .toHaveAttribute('content', '66ZKVFkpwTAhCbZ-gqHf1Fn8X5Z6ZSwR0ctZt4yHrE8')
+    await expect(page.locator('head script[src="https://www.googletagmanager.com/gtm.js?id=GTM-KQSKRHDF"]'))
+      .toHaveAttribute('async', '')
+    const tagState = await page.evaluate(() => ({
+      initialization: window.dataLayer.find(entry => entry.event === 'gtm.js'),
+      gtagInitialized: window.dataLayer.some(entry => entry[0] === 'js' && entry[1] instanceof Date),
+      gtagAvailable: typeof window.gtag === 'function'
+    }))
+    expect(tagState.initialization['gtm.start']).toEqual(expect.any(Number))
+    expect(tagState.gtagInitialized).toBe(true)
+    expect(tagState.gtagAvailable).toBe(true)
     await expect(page.locator('main h1')).toBeVisible()
     await expect(page.getByRole('contentinfo')).toBeVisible()
     await expect(page.locator('footer .site-version')).toBeVisible()
