@@ -1,0 +1,237 @@
+.button,
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.button {
+  padding: 16px 22px;
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--ink);
+  transition: background-color .2s, color .2s;
+}
+
+.button svg,
+.textLink svg {
+  width: 19px;
+  height: 19px;
+}
+
+.button:hover {
+  background: var(--hover-bg);
+  color: var(--hover-text);
+}
+
+.contact-button {
+  padding: 12px 19px;
+  background: var(--button-bg);
+  color: var(--button-text);
+}
+
+.green {
+  background: var(--accent-bg);
+  color: var(--accent-text);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.cards a {
+  padding: 28px 23px 32px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  transition: transform .2s, border-color .2s;
+}
+
+.cards a:hover {
+  transform: translateY(-4px);
+  border-color: var(--green);
+}
+
+.cards p {
+  font-size: 15px;
+}
+
+.symbol {
+  width: 46px;
+  height: 46px;
+  padding: 9px;
+  border-radius: 11px;
+  background: var(--symbol-bg);
+  color: var(--green);
+  stroke-width: 1.7;
+}
+
+.corner {
+  float: right;
+  width: 21px;
+}
+
+.actions {
+  gap: 28px;
+  margin-top: 34px;
+  flex-wrap: wrap;
+}
+
+.services-menu {
+  position: relative;
+}
+
+.services-menu summary {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.services-menu summary:hover {
+  color: var(--green);
+}
+
+.services-dropdown {
+  position: absolute;
+  top: calc(100% + 16px);
+  left: 0;
+  min-width: 280px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 8px 24px #0002;
+}
+
+.services-dropdown a {
+  display: block;
+  padding: 10px 12px;
+  line-height: 1.4;
+}
+
+.services-dropdown a:hover {
+  color: var(--green);
+}
+
+.services-dropdown a:focus-visible,
+.footer-contact:focus-visible {
+  outline-offset: 2px;
+}
+
+footer .button {
+  background: #fff;
+  color: #14221d;
+}
+
+footer .button:hover {
+  background: #bdecc9;
+  color: #14221d;
+}
+
+footer a:focus-visible {
+  outline-color: #83e5ad;
+}
+
+#engineering-insights {
+  padding: 68px 0 80px;
+  border-block-start: 1px solid var(--line);
+  background: var(--section);
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: 40% minmax(0, 1fr);
+  gap: 24px;
+}
+
+.insights-grid h2 {
+  margin-bottom: 20px;
+}
+
+.insights-grid p {
+  max-width: 450px;
+}
+
+.insights-link {
+  margin-top: 24px;
+  color: var(--green);
+}
+
+.insights-feed {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.insights-feed-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.insights-feed-heading span:last-child {
+  font-size: 22px;
+}
+
+.insights-fallback {
+  max-width: none !important;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+@media (max-width: 1050px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .actions {
+    gap: 16px;
+  }
+
+  .button,
+  .textLink {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 850px) {
+  .services-dropdown {
+    position: static;
+    min-width: 0;
+    margin-top: 12px;
+    box-shadow: none;
+  }
+
+  .insights-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  #engineering-insights {
+    padding: 48px 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .insights-feed {
+    padding: 12px;
+  }
+
+  .insights-feed-heading {
+    font-size: 13px;
+  }
+}

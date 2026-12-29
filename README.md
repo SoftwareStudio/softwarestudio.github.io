@@ -2,11 +2,11 @@
 
 Public concept site at https://softwarestudio.github.io/ built with VitePress. The production domain is managed separately.
 
-## Local preview
+## Local development
 
 Use Node 24. Run `npm ci`, then `npm run dev`. Run `npm run build` and `npm run preview` to check the static output.
 
-For the isolated PR build and browser checks, run `ISOLATED_PREVIEW=true npm run build`, `npx playwright install chromium`, and `ISOLATED_PREVIEW=true npm run test:e2e`. Open the report with `npx playwright show-report`. See [CHATGPT-PREVIEW.md](CHATGPT-PREVIEW.md) for PR review and artifact instructions.
+Run `npx playwright install chromium` and `npm run test:e2e` for local layout and responsive checks. The browser tests use only the local site server.
 
 ## Editing
 
@@ -15,14 +15,14 @@ For the isolated PR build and browser checks, run `ISOLATED_PREVIEW=true npm run
 - Navigation and WhatsApp details live in docs/.vitepress/config.mjs. Regenerate docs/public/whatsapp.svg if the chat link changes.
 - Keep the sample report clearly fictional. Use public material only. Never commit customer data, secrets, private project details or credentials.
 
-## Publishing the preview
+## Production deployment
 
 Keep **Settings → Pages → Build and deployment → Source** set to **GitHub Actions**.
 
-1. Open a pull request. The [PR validation workflow](.github/workflows/pr-validation.yml) builds and tests both production and isolated preview configurations without publishing. Download its isolated preview and browser report from the workflow run.
-2. Merge into `master`. GitHub Actions builds the site and deploys only `docs/.vitepress/dist` to [GitHub Pages](https://softwarestudio.github.io/).
-3. Check the [workflow run](https://github.com/SoftwareStudio/softwarestudio.github.io/actions/workflows/pages.yml) and open the preview to verify your changes.
+Pushes to `master` build the site and deploy only `docs/.vitepress/dist` to [GitHub Pages](https://softwarestudio.github.io/). To deploy without a new commit, select **Run workflow** on `master` in the [production workflow](.github/workflows/pages.yml). The deployment job retains its GitHub Pages environment approval requirements.
 
-To republish without a commit, select **Run workflow** on `master`. The workflow uses GitHub's built-in Pages permissions and needs no custom secrets.
+## Website version
 
-Keep the preview on the github.io domain and retain the `noindex` directive. The content is still public.
+The initial version is `0.0.1`. `package.json` is the source of truth; `predev`, `prebuild` and `postversion` regenerate the module consumed by the reusable footer version component. The build checks the rendered version in every Markdown page before publishing.
+
+Use the manual [version bump workflow](.github/workflows/version-bump.yml) on `master` to run `npm version patch`, `minor` or `major`, commit both npm manifests and push an annotated Git tag. Versioning does not dispatch production deployment. GitHub Actions bot-token pushes do not trigger the Pages push workflow, so publish separately using the existing production workflow or a later normal push to `master`.

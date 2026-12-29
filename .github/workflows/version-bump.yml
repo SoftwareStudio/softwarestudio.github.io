@@ -1,0 +1,53 @@
+name: Version bump
+
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: Version increment for master
+        type: choice
+        required: true
+        default: patch
+        options:
+          - patch
+          - minor
+          - major
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-version-bump
+  cancel-in-progress: false
+
+jobs:
+  bump-version:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out master
+        uses: actions/checkout@v6
+        with:
+          ref: master
+          fetch-depth: 0
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Bump version, commit and push tag
+        env:
+          VERSION_BUMP: ${{ inputs.bump }}
+        run: |
+          case "$VERSION_BUMP" in
+            patch|minor|major) ;;
+            *) exit 1 ;;
+          esac
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # npm handles the manifests, commit, annotated tag and postversion hook.
+          npm version "$VERSION_BUMP" -m "chore(release): v%s"
+          tag="v$(node -p "require('./package.json').version")"
+          git push --atomic origin HEAD:refs/heads/master "refs/tags/$tag"
+      # Deployment is deliberately independent. Run the existing Pages workflow
+      # when publishing is wanted; the version job does not dispatch it.
