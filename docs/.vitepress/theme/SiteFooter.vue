@@ -25,6 +25,7 @@ const { theme } = useData()
         <a href="/review.html">Reviews</a>
         <a href="/contact/">Contact</a>
         <a href="/about.html">About us</a>
+        <a href="/terms-and-conditions.html">Terms and Conditions</a>
         <SiteVersion/>
       </div>
     </div>
