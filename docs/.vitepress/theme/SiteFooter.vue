@@ -22,7 +22,7 @@ const { theme } = useData()
       <div class="footer-end">
         <a href="/">© Software Studio</a>
         <a href="/work.html">Full portfolio</a>
-        <a href="/review.html">Sample review</a>
+        <a href="/review.html">Reviews</a>
         <a href="/contact/">Contact</a>
         <a href="/about.html">About us</a>
         <SiteVersion/>
