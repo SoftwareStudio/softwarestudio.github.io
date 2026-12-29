@@ -17,6 +17,10 @@ if (process.argv.includes('--verify')) {
   if (!pages.length) throw new Error('No site pages found to verify')
   for (const page of pages) {
     const html = readFileSync(new URL(page, dist), 'utf8')
+    const blocked = /<meta\b(?=[^>]*\bname=["'](?:robots|googlebot)["'])(?=[^>]*\bcontent=["'][^"']*\b(?:noindex|none)\b)[^>]*>/i.test(html)
+    if (process.env.AZURE_PREVIEW_BUILD !== 'true' && blocked) {
+      throw new Error(page + ' blocks indexing on GitHub Pages')
+    }
     if (!html.includes('data-site-version="' + version + '"') ||
         !html.includes('>v' + version + '</span>')) {
       throw new Error(page + ' is missing footer version v' + version)

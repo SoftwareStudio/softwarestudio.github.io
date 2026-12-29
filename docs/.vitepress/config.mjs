@@ -18,7 +18,6 @@ gtag('js', new Date());`],
     ['script', { async: true, src: 'https://www.googletagmanager.com/gtm.js?id=GTM-KQSKRHDF' }],
     ['link', { rel: 'icon', href: '/logo.webp', type: 'image/webp' }],
     ['meta', { name: 'google-site-verification', content: '66ZKVFkpwTAhCbZ-gqHf1Fn8X5Z6ZSwR0ctZt4yHrE8' }],
-    ['meta', { name: 'robots', content: 'noindex, nofollow' }],
     ['meta', { property: 'og:site_name', content: 'Software Studio' }],
     ['meta', { property: 'og:image', content: origin + '/logo.webp' }],
     ['meta', { name: 'twitter:card', content: 'summary' }]
