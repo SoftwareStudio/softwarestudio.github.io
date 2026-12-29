@@ -1,9 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
-import { useData } from 'vitepress'
-const { isDark } = useData()
+import { getThemeMode, setThemeMode } from './appearance'
 const key = 'studio-appearance-v1'
-const themeKey = 'vitepress-theme-appearance'
 const mode = ref('auto')
 const size = ref('normal')
 const contrast = ref('normal')
@@ -20,9 +18,7 @@ function apply() {
   } catch { notice.value = 'Appearance applied for this visit; browser storage is unavailable.' }
 }
 function changeMode() {
-  // VitePress uses this key to initialise the theme before rendering.
-  isDark.value = mode.value === 'dark' || (mode.value === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches)
-  try { localStorage.setItem(themeKey, mode.value) } catch { /* current visit only */ }
+  setThemeMode(mode.value)
   apply()
 }
 function reset() {
@@ -32,8 +28,7 @@ function reset() {
 function openPrivacy() { window.dispatchEvent(new Event('studio-privacy-open')) }
 onMounted(() => {
   try {
-    const storedMode = localStorage.getItem(themeKey)
-    if (storedMode && ['auto','light','dark'].includes(storedMode)) mode.value = storedMode
+    mode.value = getThemeMode()
     const p = JSON.parse(localStorage.getItem(key) || '{}')
     if (['normal','large','larger'].includes(p.size)) size.value = p.size
     if (['normal','high'].includes(p.contrast)) contrast.value = p.contrast
@@ -46,18 +41,18 @@ onMounted(() => {
   <div class="website-settings">
     <fieldset>
       <legend>Appearance</legend>
-      <label>Theme
-        <select v-model="mode" @change="changeMode"><option value="auto">System default</option><option value="light">Light</option><option value="dark">Dark</option></select>
-      </label>
-      <label>Text size
-        <select v-model="size" @change="apply"><option value="normal">Standard (100%)</option><option value="large">Large (112.5%)</option><option value="larger">Extra large (125%)</option></select>
-      </label>
-      <label>Contrast
-        <select v-model="contrast" @change="apply"><option value="normal">Standard</option><option value="high">High contrast</option></select>
-      </label>
-      <label>Accent colour
-        <select v-model="colour" @change="apply"><option value="green">Studio green</option><option value="blue">Blue</option><option value="violet">Violet</option></select>
-      </label>
+      <div class="settings-field"><label for="studio-theme">Theme</label>
+        <select id="studio-theme" v-model="mode" @change="changeMode"><option value="auto">System default</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </div>
+      <div class="settings-field"><label for="studio-size">Text size</label>
+        <select id="studio-size" v-model="size" @change="apply"><option value="normal">Standard (100%)</option><option value="large">Large (112.5%)</option><option value="larger">Extra large (125%)</option></select>
+      </div>
+      <div class="settings-field"><label for="studio-contrast">Contrast</label>
+        <select id="studio-contrast" v-model="contrast" @change="apply"><option value="normal">Standard</option><option value="high">High contrast</option></select>
+      </div>
+      <div class="settings-field"><label for="studio-colour">Accent colour</label>
+        <select id="studio-colour" v-model="colour" @change="apply"><option value="green">Studio green</option><option value="blue">Blue</option><option value="violet">Violet</option></select>
+      </div>
       <div class="settings-preview"><strong>Appearance preview</strong><p>Readable text, <a href="/about.html">a sample link</a> and a primary action.</p><a class="button green" href="/contact/">Contact</a></div>
       <button type="button" @click="reset">Reset appearance</button>
       <p role="status">{{ notice }}</p>

@@ -23,3 +23,5 @@
   :root:is([data-studio-size="large"],[data-studio-size="larger"]) nav.open { display: grid; }
 }
 .privacy-panel p, .privacy-panel .privacy-actions button { font-size: .875rem !important; }
+
+.settings-field { display: grid; gap: .4rem; }

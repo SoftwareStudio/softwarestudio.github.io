@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed, type Component } from 'vue'
+import { computed, onMounted, onUnmounted, type Component } from 'vue'
+import { syncThemeMode } from './appearance'
 import { useData } from 'vitepress'
 import { ArrowRight, ArrowUpRight, ArrowLeft, Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch } from '@lucide/vue'
 import SiteHeader from './SiteHeader.vue'
@@ -7,6 +8,17 @@ import SiteFooter from './SiteFooter.vue'
 import PrivacyControls from './PrivacyControls.vue'
 import Stack from './Stack.vue'
 const { page, frontmatter: fm } = useData()
+let media: MediaQueryList | undefined
+onMounted(() => {
+  media = matchMedia('(prefers-color-scheme: dark)')
+  syncThemeMode()
+  media.addEventListener('change', syncThemeMode)
+  window.addEventListener('storage', syncThemeMode)
+})
+onUnmounted(() => {
+  media?.removeEventListener('change', syncThemeMode)
+  window.removeEventListener('storage', syncThemeMode)
+})
 const icons: Record<string, Component> = { Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch }
 const back = computed(() => {
   const [section, file] = page.value.relativePath.split('/')
