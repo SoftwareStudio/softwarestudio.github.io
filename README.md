@@ -21,4 +21,8 @@ Keep **Settings → Pages → Build and deployment → Source** set to **GitHub 
 
 Pushes to `master` build the site and deploy only `docs/.vitepress/dist` to [GitHub Pages](https://softwarestudio.github.io/). To deploy without a new commit, select **Run workflow** on `master` in the [production workflow](.github/workflows/pages.yml). The deployment job retains its GitHub Pages environment approval requirements.
 
-Use the manual [version bump workflow](.github/workflows/version-bump.yml) to create an annotated patch, minor or major version tag. It explicitly dispatches the production workflow after pushing the version commit and tag.
+## Website version
+
+The initial version is `0.0.1`. `package.json` is the source of truth; `predev`, `prebuild` and `postversion` regenerate the module consumed by the reusable footer version component. The build checks the rendered version in every Markdown page before publishing.
+
+Use the manual [version bump workflow](.github/workflows/version-bump.yml) on `master` to run `npm version patch`, `minor` or `major`, commit both npm manifests and push an annotated Git tag. Versioning does not dispatch production deployment. GitHub Actions bot-token pushes do not trigger the Pages push workflow, so publish separately using the existing production workflow or a later normal push to `master`.

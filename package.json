@@ -1,11 +1,16 @@
 {
   "name": "software-studio",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "private": true,
   "type": "module",
   "scripts": {
+    "generate:version": "node scripts/site-version.mjs",
+    "predev": "npm run generate:version",
     "dev": "vitepress dev docs",
+    "prebuild": "npm run generate:version",
     "build": "vitepress build docs",
+    "postbuild": "node scripts/site-version.mjs --verify",
+    "postversion": "npm run generate:version",
     "preview": "vitepress preview docs",
     "test:e2e": "playwright test"
   },

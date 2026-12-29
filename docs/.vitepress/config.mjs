@@ -1,8 +1,6 @@
 import { defineConfig } from 'vitepress'
-import { readFileSync } from 'node:fs'
 
 const description = 'Software Studio is a UK-based software engineering consultancy specialising in software architecture, AI development supervision, code review and software debugging.'
-const { version } = JSON.parse(readFileSync(new URL('../../package.json', import.meta.url), 'utf8'))
 
 export default defineConfig({
   lang: 'en-GB',
@@ -27,7 +25,6 @@ export default defineConfig({
     ]
   },
   themeConfig: {
-    version,
     isolatedPreview: process.env.AZURE_PREVIEW_BUILD === 'true',
     whatsapp: 'https://wa.me/message/CAJ7IHEIPTUCO1',
     number: '+44 330 043 2703',

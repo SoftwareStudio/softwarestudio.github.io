@@ -5,3 +5,5 @@ docs/.vitepress/dist/
 .DS_Store
 playwright-report/
 test-results/
+# Regenerated from package.json before each site build.
+docs/.vitepress/theme/version.generated.js
