@@ -12,7 +12,6 @@
   border-radius: 9px;
   background: var(--surface);
   color: var(--ink);
-  transition: background-color .2s, color .2s;
 }
 
 .button svg,
@@ -47,11 +46,9 @@
   border: 1px solid var(--line);
   border-radius: 16px;
   background: var(--surface);
-  transition: transform .2s, border-color .2s;
 }
 
 .service-grid a:hover {
-  transform: translateY(-4px);
   border-color: var(--green);
 }
 
@@ -180,9 +177,6 @@ time, .byline { color: var(--green); font: 600 0.875rem ui-monospace, monospace;
 @media (max-width: 850px) {
   .services-dropdown { position: static; min-width: 0; max-height: none; margin-top: 12px; box-shadow: none; }
   #engineering-insights, .proof { padding-block: 44px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .service-grid a:hover { transform: none; }
 }
 
 .next-action {

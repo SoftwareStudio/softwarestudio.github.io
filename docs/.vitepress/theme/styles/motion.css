@@ -1,0 +1,53 @@
+@keyframes studio-open {
+  from { opacity: 0; transform: translateY(-6px); }
+}
+@keyframes studio-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .services-menu[open] .services-dropdown,
+  nav.open {
+    animation: studio-open 170ms var(--studio-ease);
+  }
+
+  .button, .privacy-actions button, .website-settings button, .menu-toggle {
+    transition: transform 220ms var(--studio-ease), background-color 150ms, color 150ms;
+  }
+
+  :is(.button, .privacy-actions button, .website-settings button, .menu-toggle):active {
+    transform: scale(.97);
+    transition-duration: 75ms;
+  }
+
+  .service-grid a {
+    transition: transform 240ms var(--studio-ease), border-color 160ms;
+  }
+
+  :is(.button, .textLink) svg, .corner {
+    transition: transform 320ms var(--studio-spring);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .service-grid a:hover { transform: translateY(-3px); }
+    .service-grid a:hover .corner, .button:hover svg { transform: translate(3px, -3px); }
+    .actions .textLink:hover svg { transform: translateX(4px); }
+    .article > .textLink:hover svg { transform: translateX(-4px); }
+  }
+
+  @supports (animation-timeline: scroll(root)) {
+    .byline::before {
+      content: '';
+      position: fixed;
+      inset: 0 0 auto;
+      height: 3px;
+      background: var(--green);
+      pointer-events: none;
+      z-index: 4;
+      transform-origin: left;
+      animation: studio-progress auto linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
