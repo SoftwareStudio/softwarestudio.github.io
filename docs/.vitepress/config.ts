@@ -2,9 +2,9 @@ import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { defineConfigWithTheme, type HeadConfig } from 'vitepress'
 
-const origin = process.env.SITE_ORIGIN || 'https://softwarestudio.github.io'
-if (!['https://softwarestudio.github.io', 'https://softwarestudio.co.uk'].includes(origin))
-  throw new Error('Unexpected SITE_ORIGIN. Use a supported HTTPS origin without a trailing slash.')
+const origin = 'https://softwarestudio.co.uk'
+if (process.env.SITE_ORIGIN && process.env.SITE_ORIGIN !== origin)
+  throw new Error('Unexpected SITE_ORIGIN. The primary origin is https://softwarestudio.co.uk (without a trailing slash).')
 const description = 'Manchester software engineers building bespoke business software, mobile apps and cloud integrations for UK and US teams.'
 const name = 'Software Studio'
 
