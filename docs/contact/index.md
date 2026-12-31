@@ -26,4 +26,10 @@ Email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk). See o
 
 Please keep your initial message free of customer records, passwords and private source code.
 
+## An example first message
+
+> We run a delivery team in Manchester. Drivers send photos by email and the office matches them to jobs by hand. We want to keep our booking system and give dispatchers a way to spot missing photos before the end of each shift. Can we discuss a small trial next month?
+
+For an existing application, mention the part you want to keep working during the change. If you need help with a published app or game, use the [product support directory](/application-legal.md) to find the right contact.
+
 [See examples of our work](/projects/)

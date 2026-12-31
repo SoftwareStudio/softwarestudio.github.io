@@ -43,6 +43,10 @@ For software operated by a client, the client's product terms and privacy notice
 - [BCN Driver App Lite — Booking Online Ltd](/app-legal/bcn-driver-app-lite.html)
 - [BCN Driver App Pro — Booking Online Ltd](/app-legal/bcn-driver-app-pro.html)
 
+## Earlier releases
+
+If you still have an older installation, you can find contact and privacy information for [Fruity Crush](/fruity-crush-privacy-policy/) and [PAK Road Services](/pak-road-services-privacy-policy/). Current store availability is unconfirmed.
+
 ## Website enquiries
 
 Our [Privacy Policy](/privacy-policy.html) applies to enquiries sent directly to Software Studio. Contact [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) for product legal information or privacy enquiries.

@@ -49,6 +49,14 @@ test('product catalogue, category filter, details and legal navigation', async (
   await expect(page.locator('.showcase-hero img')).toHaveAttribute('src', /^https:\/\//)
   await expect(page.locator('.showcase-gallery img').first()).toHaveAttribute('src', /^https:\/\//)
   await expect(page.getByRole('heading', { name: 'Engineering considerations' })).toHaveCount(0)
+  await expect(page.locator('.showcase-gallery a')).toHaveCount(0)
+  const enlarge = page.getByRole('button', { name: 'Enlarge Fishy Crush screenshot 1', exact: true })
+  await enlarge.click()
+  const viewer = page.getByRole('dialog', { name: 'Fishy Crush screenshot' })
+  await expect(viewer).toBeVisible()
+  await expect(viewer.locator('img')).toHaveAttribute('src', await page.locator('.showcase-gallery img').first().getAttribute('src'))
+  await viewer.getByRole('button', { name: 'Close' }).click()
+  await expect(viewer).toBeHidden()
   await page.getByRole('link', { name: 'Product privacy and legal information' }).click()
   await expect(page).toHaveURL(/\/fishy-crush-privacy-policy\/$/)
   await expect(page.locator('main a[href="/privacy-policy.html"]')).toBeVisible()
@@ -59,8 +67,8 @@ test('product catalogue, category filter, details and legal navigation', async (
   await expect(page.getByRole('link', { name: 'View Google Play listing' })).toHaveAttribute('href', 'https://play.google.com/store/apps/details?id=uk.softwarestudio.expense')
   await expect.poll(async () => {
     const schema = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent() || '{}')
-    return schema['@type']
-  }).toBe('SoftwareApplication')
+    return [schema['@type'], schema.about?.name, schema.about?.genre]
+  }).toEqual(['WebPage', 'CashOut mobile expense app', 'Finance'])
 })
 
 test('Booking Online white-label apps use client attribution and support', async ({ page }) => {

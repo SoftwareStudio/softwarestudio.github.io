@@ -1,5 +1,5 @@
 ---
-title: "Fishy Crush — Privacy and legal information"
+title: "Fishy Crush privacy and support"
 description: "Privacy information, support and legal notice links for Fishy Crush."
 legal: true
 ---
@@ -15,3 +15,9 @@ Read our [main Privacy Policy](/privacy-policy.html) for information about Subha
 ## Application terms and support
 
 See [Application Terms and Privacy](/application-legal.html). For questions about this product, its permissions, privacy rights or applicable terms, email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) and include the product name. Please do not include sensitive personal data in your initial message.
+
+## Describing a match that did not score
+
+Tell us which fish you swapped and how many matching pieces were in the row or column after the move. A short description such as “three blue fish across the top row” is enough to start. Did the fish disappear, did the score change, or did both stay the same?
+
+Please specify whether you downloaded Fishy Crush from Google Play or the App Store. If you saw different results on two devices, include both game versions.

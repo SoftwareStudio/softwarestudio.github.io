@@ -1,5 +1,6 @@
 ---
 title: How to stop a driver app recording the same delivery twice
+seoTitle: Prevent duplicate driver app records
 date: "2026-12-29"
 topic: Mobile apps and APIs
 description: A lost response can turn one delivery into two records. Use a stable event ID and a retry test to catch the problem before rollout.

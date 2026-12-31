@@ -1,5 +1,5 @@
 ---
-title: "BCN Driver App Lite — Client application privacy and support"
+title: "BCN Driver App Lite privacy and support"
 description: "Official publisher privacy information and support contacts for BCN Driver App Lite, developed for Booking Online Ltd."
 legal: true
 ---
@@ -17,3 +17,9 @@ For privacy information about this application, consult [Booking Online Ltd's da
 For product support, contact [app@bookingonline.co.uk](mailto:app@bookingonline.co.uk), as listed on Google Play. For data rights, contact the relevant controller through the applicable notice.
 
 Software Studio's [website Privacy Policy](/privacy-policy.html) applies to enquiries made to us, not to the client's application operations. See [Application Terms and Privacy](/application-legal.html) for the distinction.
+
+## Reporting a missing delivery document
+
+Tell Booking Online which step you reached. Could you open the job card, see the disclaimer and record the recipient’s acceptance? If the office received a risk assessment but no confirmation, mention which document arrived.
+
+Include the Lite version number and whether you were using an iPhone or Android phone. Describe any message on screen in your own words and say when it appeared in the process. Leave out the recipient’s name, signature, delivery address and copies of completed paperwork.

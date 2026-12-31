@@ -28,7 +28,8 @@ function openPrivacy() { window.dispatchEvent(new Event('studio-privacy-open')) 
         </address>
       </div>
       <a class="qr" :href="theme.whatsapp">
-        <img src="/whatsapp.svg" width="128" height="128" alt="Scan to message Software Studio on WhatsApp">
+        <img src="/whatsapp.svg" width="128" height="128" alt="WhatsApp QR code">
+        <span>Scan for WhatsApp</span>
       </a>
       <div class="footer-end">
         <div class="footer-company">

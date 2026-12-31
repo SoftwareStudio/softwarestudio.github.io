@@ -10,8 +10,16 @@ A new starter needs a contract, equipment and access to the right tools. A late 
 
 Use the HR record as the source for the confirmed start date. Send each department just the details needed for its task, and distinguish a request from a completed action. Give the hiring manager a view of anything still outstanding.
 
+## What should happen when a date changes?
+
+Suppose a new colleague moves their start date back a fortnight. IT can reschedule account activation, but the courier may already have collected the laptop. Ask the equipment team to confirm delivery arrangements and keep the original tracking number against the request.
+
+Payroll may have closed its monthly run. Give the payroll team a way to record when the change will take effect so the manager can answer the new starter’s questions.
+
+Some tasks also depend on the role. A teacher joining midway through term may need access to a [school trip register](/industries/schools.md) only while covering a particular class.
+
 ## A scenario to test
 
-Move the start date after a laptop has shipped. Confirm which tasks can be rescheduled automatically and which need someone to step in.
+Send the revised start date twice, as might happen if a connection drops. Check that IT receives one request and that no second laptop is dispatched.
 
 [Connect your HR tools](/services/workflow-automation.md) · [Explore other industries](/industries/)

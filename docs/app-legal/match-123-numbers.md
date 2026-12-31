@@ -1,5 +1,5 @@
 ---
-title: "Match 123 Numbers — Privacy and legal information"
+title: "Match 123 Numbers privacy and support"
 description: "Privacy information, support and legal notice links for Match 123 Numbers."
 legal: true
 ---
@@ -15,3 +15,9 @@ Read our [main Privacy Policy](/privacy-policy.html) for information about Subha
 ## Application terms and support
 
 See [Application Terms and Privacy](/application-legal.html). For questions about this product, its permissions, privacy rights or applicable terms, email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) and include the product name. Please do not include sensitive personal data in your initial message.
+
+## Questions about a spoken number
+
+The number activity covers digits 1 to 9. If you hear a different number from the one you selected, include both digits in your message. If the picture looks upside down, describe which way round you were holding the device and where the number appeared.
+
+For an older installation, please include the app version if it is available. An adult can report the sequence in writing without recording anyone using the game.

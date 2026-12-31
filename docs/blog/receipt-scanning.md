@@ -1,5 +1,6 @@
 ---
 title: Does your receipt scanner pick the right total?
+seoTitle: Test receipt scanning for wrong totals
 date: "2026-12-29"
 topic: AI and mobile apps
 description: Test an expense app with a tip, a split payment and a refund to see whether extracted values are useful for finance.

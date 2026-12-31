@@ -10,6 +10,12 @@ Start with an action that happens twice. When a customer changes an address, doe
 
 An address change before dispatch might be automatic. A change after a driver leaves may need a decision. Agree which cases to flag, who receives them and what a retry should do if only one system accepted the update.
 
+## Put changes in the right order
+
+In [HR onboarding](/industries/hr.md), a manager might move a start date twice in one afternoon. A delayed message could leave payroll working to the first date even though both updates arrived.
+
+Give each change a revision number from the HR system. Before applying an update, compare it with the last revision payroll accepted. Test the integration by delivering the newer message first, then the older one twice. Payroll should retain the latest date and staff should be able to see why the other messages were skipped.
+
 ## Decide how to measure the work
 
 For a week, count the records staff retype, the corrections they make and how long the exceptions wait. Repeat after a small rollout. A faster average can hide a queue of difficult cases, so review the oldest unresolved items too.

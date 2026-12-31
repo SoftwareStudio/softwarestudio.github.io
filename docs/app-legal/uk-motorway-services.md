@@ -1,5 +1,5 @@
 ---
-title: "UK Motorway Services Alert — Privacy and legal information"
+title: "UK Motorway Services privacy and support"
 description: "Privacy information, support and legal notice links for UK Motorway Services Alert."
 legal: true
 ---
@@ -15,3 +15,9 @@ Read our [main Privacy Policy](/privacy-policy.html) for information about Subha
 ## Application terms and support
 
 See [Application Terms and Privacy](/application-legal.html). For questions about this product, its permissions, privacy rights or applicable terms, email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) and include the product name. Please do not include sensitive personal data in your initial message.
+
+## Reporting a missed alert
+
+Once you are safely parked, describe what you noticed. Did the service station appear in the nearby list with the wrong distance, or was the distance correct but the alert missing?
+
+Give the public name of the service station and mention whether another navigation app was on screen. Include your Android version and say whether notifications were enabled, if known. There is no need to send your location history or repeat the journey to reproduce the issue.

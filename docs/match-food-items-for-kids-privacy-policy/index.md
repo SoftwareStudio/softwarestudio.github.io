@@ -1,5 +1,5 @@
 ---
-title: "Match Food Items — Privacy and legal information"
+title: "Match Food Items privacy and support"
 description: "Privacy information, support and legal notice links for Match Food Items."
 legal: true
 ---
@@ -15,3 +15,9 @@ Read our [main Privacy Policy](/privacy-policy.html) for information about Subha
 ## Application terms and support
 
 See [Application Terms and Privacy](/application-legal.html). For questions about this product, its permissions, privacy rights or applicable terms, email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) and include the product name. Please do not include sensitive personal data in your initial message.
+
+## Help with a food outline
+
+Please describe which food character you dragged, the outline you chose and whether the colourful picture appeared when you released it. For a piece that seems to miss its target, say whether the same thing happens in the centre of the screen or only near an edge.
+
+If your game involves swapping food to clear groups of three, see [Foody Crush support](/app-legal/foody-crush.html). For either game, send the title and version without personal details about the player.

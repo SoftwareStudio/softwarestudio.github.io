@@ -1,5 +1,6 @@
 ---
 title: Which part of a legacy .NET application should move first?
+seoTitle: Where to start a legacy .NET migration
 date: "2026-12-29"
 topic: .NET and SQL
 description: Use a read-only report to uncover hidden dependencies and compare business results before moving live writes.

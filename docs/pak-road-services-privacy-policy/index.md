@@ -1,5 +1,5 @@
 ---
-title: "PAK Road Services — Privacy and legal information"
+title: "PAK Road Services privacy and support"
 description: "Privacy information, support and legal notice links for PAK Road Services."
 legal: true
 ---

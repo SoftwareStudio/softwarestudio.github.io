@@ -15,9 +15,11 @@ const apple = computed(() => fm.value.appleAppId ? 'https://apps.apple.com/gb/ap
     <p v-if="fm.productStatus === 'historical'">Historical product. Current store availability is not confirmed.</p>
     <template v-else>
       <p>Store listings were recorded in our catalogue review. Availability and features may vary by country and release.</p>
+      <p v-if="fm.appleCatalogueOnly">We could not confirm a direct UK App Store listing for this game. Check the publisher’s catalogue for currently available titles.</p>
       <div class="product-links">
         <a v-if="android" :href="android" class="button">View Google Play listing</a>
-        <a v-if="apple" :href="apple" class="button">View App Store listing</a>
+        <a v-if="fm.appleCatalogueOnly" href="https://apps.apple.com/gb/developer/apploft-co-uk/id474356202" class="button">Browse Apploft’s App Store catalogue</a>
+        <a v-else-if="apple" :href="apple" class="button">View App Store listing</a>
       </div>
     </template>
     <p><a :href="fm.privacyPath">Product privacy and legal information</a> · <a :href="'mailto:' + (fm.supportEmail || 'farrukh@softwarestudio.co.uk')">Product support</a></p>

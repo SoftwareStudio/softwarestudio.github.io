@@ -1,5 +1,5 @@
 ---
-title: "Fruity Crush — Privacy and legal information"
+title: "Fruity Crush privacy and support"
 description: "Privacy information, support and legal notice links for Fruity Crush."
 legal: true
 ---

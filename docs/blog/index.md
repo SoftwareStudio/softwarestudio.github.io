@@ -21,3 +21,11 @@ Practical decisions behind business software, from database migrations to mobile
     <span>{{ post.description }}</span>
   </a>
 </section>
+
+## Try a test with your team
+
+Pick a job that someone had to correct last week. Write down the result they expected, what the software recorded and what they did to fix it. Use made-up records to repeat that sequence in a test environment.
+
+Now change one thing. Interrupt the connection just after saving, move a payment across a reporting deadline or put two totals on the same receipt. Ask a colleague to explain what happened using only the information on screen.
+
+If they need a developer to check the database, you have found a useful starting point for a [code review](/code-review.md).

@@ -1,5 +1,5 @@
 ---
-title: "Match Christmas Gifts — Privacy and legal information"
+title: "Match Christmas Gifts privacy and support"
 description: "Privacy information, support and legal notice links for Match Christmas Gifts."
 legal: true
 ---
@@ -15,3 +15,9 @@ Read our [main Privacy Policy](/privacy-policy.html) for information about Subha
 ## Application terms and support
 
 See [Application Terms and Privacy](/application-legal.html). For questions about this product, its permissions, privacy rights or applicable terms, email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) and include the product name. Please do not include sensitive personal data in your initial message.
+
+## Reporting a repeated puzzle
+
+This game allows players to repeat rounds. If you expected a new puzzle, describe the last gift you matched and what you selected next. Tell us whether the same presents appeared in the same positions or whether just one shape was repeated.
+
+If the issue appeared after an update, include the version currently shown on the device. A parent or carer can describe the gift shapes and wrapping in words without sending a video of the player.

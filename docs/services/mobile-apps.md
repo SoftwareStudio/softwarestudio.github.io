@@ -14,4 +14,10 @@ A responsive web app can suit a team that looks up records and submits occasiona
 
 For a delivery app, try switching off the connection after taking a photograph. Can the driver tell what is saved on the device and what the office has received? We include these states in the brief before choosing a framework.
 
+## Plan for a handover between devices
+
+Consider a [property inspection](/industries/real-estate.md) that starts on a phone and finishes on a tablet. The inspector saves twelve photographs in a basement. Only eight reach the office before the inspector opens the report on the tablet.
+
+What should the tablet show? If the phone has already sent a list of expected files, the report can flag the four missing images. Otherwise the inspector needs a way to confirm that the upload has finished on the original phone before signing off.
+
 [Explore CashOut](/projects/cashout.md) · [Design for mobile retries](/blog/driver-app-retries.md)

@@ -16,4 +16,10 @@ We help teams choose between AWS, Microsoft Azure and Google Cloud using the wor
 
 Allow for parallel running, data transfer, licences, backups, monitoring and support. Rehearse a restore and time it before choosing the cutover window. If a dependency cannot move yet, document how traffic will cross the two environments.
 
+## What counts as a successful recovery?
+
+Suppose your [dispatch team](/industries/logistics.md) can work from a printed list for an hour. A database restore takes 40 minutes, but reconnecting the driver app takes another 30. The recovery misses the deadline even though the database is back in time.
+
+Measure the interval from the outage to the first successful delivery update. Check which jobs drivers completed during the gap and how the office will reconcile them.
+
 [Plan a legacy migration](/services/legacy-modernisation.md) · [Review the architecture](/architecture.md)

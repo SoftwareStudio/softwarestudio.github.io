@@ -1,5 +1,5 @@
 ---
-title: "DNA Dash — Privacy and legal information"
+title: "DNA Dash privacy and support"
 description: "Privacy information, support and legal notice links for DNA Dash."
 legal: true
 ---
@@ -15,3 +15,9 @@ Read our [main Privacy Policy](/privacy-policy.html) for information about Subha
 ## Application terms and support
 
 See [Application Terms and Privacy](/application-legal.html). For questions about this product, its permissions, privacy rights or applicable terms, email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) and include the product name. Please do not include sensitive personal data in your initial message.
+
+## Reporting a timing problem
+
+A DNA Dash round lasts 60 seconds. If the timer appeared to stop or end early, say how much time was left and whether you had switched away from the game. Describe the last match and whether its points appeared before the round ended.
+
+You can identify the pieces with the letters A, C, G and T. Only the puzzle sequence is relevant to the report. Please leave out any personal or medical information.
