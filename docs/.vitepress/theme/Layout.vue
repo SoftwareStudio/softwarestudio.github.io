@@ -7,6 +7,7 @@ import SiteHeader from './SiteHeader.vue'
 import SiteFooter from './SiteFooter.vue'
 import PrivacyControls from './PrivacyControls.vue'
 import Stack from './Stack.vue'
+import ProductDetails from './ProductDetails.vue'
 const { page, frontmatter: fm } = useData()
 let media: MediaQueryList | undefined
 onMounted(() => {
@@ -22,7 +23,7 @@ onUnmounted(() => {
 const icons: Record<string, Component> = { Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch }
 const back = computed(() => {
   const [section, file] = page.value.relativePath.split('/')
-  if (file && file !== 'index.md' && ['blog', 'projects', 'industries'].includes(section))
+  if (file && file !== 'index.md' && ['blog', 'projects', 'industries', 'apps', 'games'].includes(section))
     return { url: '/' + section + '/', label: 'All ' + (section === 'blog' ? 'articles' : section) }
   if (section === 'services') return { url: '/#services', label: 'All services' }
   return { url: '/', label: 'Software Studio' }
@@ -71,6 +72,7 @@ const back = computed(() => {
         <time :datetime="fm.date">{{ fm.date }}</time> · Software Studio · {{ fm.topic }}
       </div>
       <Content/>
+      <ProductDetails v-if="fm.productType"/>
       <aside v-if="!fm.collection && page.relativePath !== 'contact/index.md' && !fm.legal && !fm.settings" class="next-action">
         <strong>Have a similar project in mind?</strong>
         <a href="/contact/">Discuss it with an engineer →</a>

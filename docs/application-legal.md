@@ -9,7 +9,34 @@ Software Studio develops applications for clients and publishes its own products
 
 ## Our own applications
 
-Each application requires its own terms and privacy notice reflecting its features, permissions, data categories, providers, retention, account deletion and applicable user rights. Consult the notice linked in the application or its official store listing. This page is a directory and does not replace those notices. For CashOut or another Software Studio product, contact us if you cannot locate its current notice.
+Each application requires its own terms and privacy notice reflecting its features, permissions, data categories, providers, retention, account deletion and applicable user rights. Consult the notice linked in the application or its official store listing. This page is a directory and does not replace those notices. The product pages below link to our main Privacy Policy and provide a route for app-specific information. They are not yet complete app-specific notices; consult any notice supplied in the application and contact us for details.
+
+## Product privacy and legal information
+
+- [Match Dinos](/app-legal/match-dinos.html)
+- [Learn Arabic Letters](/app-legal/learn-arabic-letters.html)
+- [Farm Animals for Kids](/app-legal/learn-about-farm-animals.html)
+- [Match Wild Animals](/learn-about-wild-animals-privacy-policy/)
+- [Match Sea Animals](/match-sea-animals-privacy-policy/)
+- [Learn About Colours](/app-legal/learn-about-colours.html)
+- [Learn Shapes Kids Puzzle](/learn-about-shapes-privacy-policy/)
+- [Learning Game Names of Clothes](/learning-game-names-of-clothes-privacy-policy/)
+- [Matching Cars](/app-legal/matching-cars.html)
+- [Match ABC Letters](/app-legal/match-abc-letters.html)
+- [Match 123 Numbers](/app-legal/match-123-numbers.html)
+- [Match Food Items](/match-food-items-for-kids-privacy-policy/)
+- [Match Vegetables](/match-vegetables-privacy-policy/)
+- [Fishy Crush](/fishy-crush-privacy-policy/)
+- [Veggies Crush Carrot Race](/veggies-crush-privacy-policy/)
+- [Fruity Crush](/fruity-crush-privacy-policy/)
+- [Foody Crush for Food Lovers](/app-legal/foody-crush.html)
+- [Cars Crush Animals Car Race](/app-legal/cars-crush.html)
+- [Match Christmas Gifts](/match-christmas-gifts-privacy-policy/)
+- [DNA Dash](/app-legal/dna-dash.html)
+- [UK Motorway Services Alert](/app-legal/uk-motorway-services.html)
+- [PAK Road Services](/pak-road-services-privacy-policy/)
+- [Pro Cricket Coaching](/app-legal/pro-cricket-coaching.html)
+- [CashOut mobile expense app](/app-legal/cashout.html)
 
 ## Client applications
 

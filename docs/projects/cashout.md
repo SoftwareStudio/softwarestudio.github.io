@@ -2,6 +2,14 @@
 title: CashOut mobile expense app
 sector: Mobile finance
 description: CashOut uses AI to extract transaction details from a photograph of a receipt and reduce manual expense entry.
+productType: app
+productSlug: cashout
+category: "Finance"
+productStatus: listed
+privacyPath: "/app-legal/cashout.html"
+androidPackage: "uk.softwarestudio.expense"
+appleAppId: "1483762315"
+storeReviewed: "2026-12-31"
 ---
 
 # CashOut mobile expense app

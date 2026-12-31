@@ -20,6 +20,8 @@ This project demonstrates our expertise in architecting business-critical logist
 
 ## Mobile product portfolio
 
+[Browse mobile applications](/apps/) · [Browse games](/games/) · [Application legal information](/application-legal.html)
+
 Our mobile product portfolio spans personal finance, location-based travel tools and educational games. These products illustrate the engineering questions we bring to system design, implementation oversight and software reviews. The review questions for our travel tools and educational games are illustrative, not documented project outcomes.
 
 ### CashOut

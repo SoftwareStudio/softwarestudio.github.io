@@ -62,6 +62,12 @@ export default defineConfigWithTheme<StudioTheme>({
     const entity = post
       ? { '@type': 'BlogPosting', headline: page.title, datePublished: page.frontmatter.date,
           author: studio, publisher: studio, mainEntityOfPage: url, description: summary }
+      : page.frontmatter.productType
+        ? { '@type': page.frontmatter.productType === 'game' ? 'VideoGame' : 'SoftwareApplication',
+            name: page.title, url, description: summary, applicationCategory: page.frontmatter.category,
+            ...(page.frontmatter.androidPackage || page.frontmatter.appleAppId ? {
+              operatingSystem: [page.frontmatter.androidPackage ? 'Android' : '', page.frontmatter.appleAppId ? 'iOS' : ''].filter(Boolean).join(', ')
+            } : {}) }
       : path === '/' ? studio : { '@type': 'WebPage', name: page.title, url, description: summary }
     head.push(
       ['link', { rel: 'canonical', href: url }],
