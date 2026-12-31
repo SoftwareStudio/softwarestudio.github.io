@@ -36,6 +36,8 @@ function openPrivacy() { window.dispatchEvent(new Event('studio-privacy-open')) 
           Part of Subhani Brothers Ltd. Reg. No. 06889671, VAT. 461855375, United Kingdom
         </div>
         <a href="/work.html">Full portfolio</a>
+        <a href="/apps/">Mobile apps</a>
+        <a href="/games/">Games</a>
         <a href="/review.html">Reviews</a>
         <a href="/contact/">Contact</a>
         <a href="/about.html">About us</a>

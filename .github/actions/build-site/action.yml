@@ -25,6 +25,9 @@ runs:
         npm version "$BUMP" --no-git-tag-version --ignore-scripts
     - run: npm ci
       shell: bash
+    - name: Resolve official store imagery
+      shell: bash
+      run: node scripts/refresh-product-media.mjs
     - run: npm run build
       shell: bash
     - run: npx playwright install --with-deps chromium

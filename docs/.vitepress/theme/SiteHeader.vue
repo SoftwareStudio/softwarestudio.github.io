@@ -6,11 +6,13 @@ import { ArrowUpRight, Menu, X } from '@lucide/vue'
 const { theme } = useData()
 const open = ref(false)
 const servicesMenu = ref<HTMLDetailsElement | null>(null)
+const projectsMenu = ref<HTMLDetailsElement | null>(null)
 const aboutMenu = ref<HTMLDetailsElement | null>(null)
 
 function closeNavigation() {
   open.value = false
   if (servicesMenu.value) servicesMenu.value.open = false
+  if (projectsMenu.value) projectsMenu.value.open = false
   if (aboutMenu.value) aboutMenu.value.open = false
 }
 
@@ -31,7 +33,17 @@ function closeNavigationFromLink(event: MouseEvent) {
             <a v-for="(url, label) in theme.services" :key="label" :href="url">{{ label }}</a>
           </div>
         </details>
-        <a v-for="(url, label) in theme.nav" :key="label" :href="url">{{ label }}</a>
+        <a :href="theme.nav.Industries">Industries</a>
+        <details ref="projectsMenu" class="services-menu">
+          <summary>Projects</summary>
+          <div class="services-dropdown">
+            <a href="/projects/">Selected projects</a>
+            <a href="/apps/">Mobile apps</a>
+            <a href="/games/">Games</a>
+            <a href="/work.html">Full portfolio</a>
+          </div>
+        </details>
+        <a :href="theme.nav.Blog">Blog</a>
         <details ref="aboutMenu" class="services-menu about-menu">
           <summary>About</summary>
           <div class="services-dropdown">

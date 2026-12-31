@@ -19,4 +19,6 @@ Two examples of how we connect the work people do on a phone with the informatio
   </a>
 </div>
 
-[See more mobile products and our full portfolio](/work.md)
+## Explore our product work
+
+[Mobile applications](/apps/) · [Mobile games](/games/) · [Full portfolio](/work.md)
