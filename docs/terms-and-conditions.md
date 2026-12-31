@@ -5,6 +5,12 @@ legal: true
 
 # Terms and Conditions
 
+These business terms cover Software Studio’s engineering services. For an app or game, see [Application Terms and Privacy](/application-legal.md).
+
+**Find a clause**
+
+[Fees and payment](#_4-fees-and-payment) · [Delivery and acceptance](#_5-delivery-and-acceptance) · [Intellectual property](#_7-intellectual-property-and-handover) · [Data protection](#_10-data-protection-security-and-compliance) · [Termination](#_12-suspension-and-termination) · [Contact](#_15-general-and-contact)
+
 ## 1. Parties and scope
 
 Software Studio is a trading name of Subhani Brothers Ltd, registered in England and Wales (company number 06889671), 7 Avon Road, Manchester, M19 1HP, United Kingdom (VAT number 461855375). These terms govern services supplied to business clients worldwide, including the UK and US: bespoke software, mobile applications, backend systems, APIs, cloud architecture, integrations, modernisation, websites, consultancy, AI supervision, code review and debugging. Consumer use of our own products is governed separately; mandatory legal rights remain unaffected.

@@ -17,7 +17,7 @@ Google Tag Manager (GTM-KQSKRHDF) loads configured analytics tags only after you
 
 ## Optional live chat
 
-JivoChat loads only after you opt in to live chat. It may use browser storage and identifiers to provide chat functionality and process messages and technical connection information. See [JivoChat's privacy policy](https://www.jivochat.com/privacy/). You can instead contact us directly by email or choose to visit WhatsApp.
+JivoChat loads only after you opt in to live chat. It may use browser storage and identifiers to provide chat functionality and process messages and technical connection information. See [JivoChat's privacy policy (PDF)](https://www.jivochat.com/files/privacy_policy.pdf). You can instead contact us directly by email or choose to visit WhatsApp.
 
 ## Your choices
 

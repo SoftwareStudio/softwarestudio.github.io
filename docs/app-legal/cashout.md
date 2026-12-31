@@ -1,5 +1,5 @@
 ---
-title: "CashOut mobile expense app — Privacy and legal information"
+title: "CashOut privacy and support"
 description: "Privacy information, support and legal notice links for CashOut mobile expense app."
 legal: true
 ---
@@ -15,3 +15,9 @@ Read our [main Privacy Policy](/privacy-policy.html) for information about Subha
 ## Application terms and support
 
 See [Application Terms and Privacy](/application-legal.html). For questions about this product, its permissions, privacy rights or applicable terms, email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) and include the product name. Please do not include sensitive personal data in your initial message.
+
+## Reporting a receipt scanning problem
+
+Identify the field that came out wrong and describe where it appears on the receipt. For example, a café receipt might show a subtotal of £10 and a final total of £12. If CashOut selected the subtotal, those example figures are enough to illustrate the problem.
+
+Include your phone model and app version. You can describe a faint print line or a folded corner without sending a photograph of your receipt or sharing payment details.

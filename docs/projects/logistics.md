@@ -18,4 +18,6 @@ The driver app is one part of that work. The integration also has to serve the o
 
 Pick a completed job. Ask a dispatcher to find the driver’s last update and a customer service colleague to find the corresponding customer record. Which identifiers connect them? If the two teams give different answers, trace the first point where the records diverge.
 
+Now try a delivery that was only partly completed. A driver might return with one item while the office still has a single order marked as delivered. Can the adviser identify the item, see the reason for its return and tell the customer what happens next? Check whether the daily report tells the same story.
+
 [Explore bespoke logistics software](/industries/logistics.md) · [Read about mobile retries](/blog/driver-app-retries.md)

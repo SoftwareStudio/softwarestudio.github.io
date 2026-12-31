@@ -1,5 +1,5 @@
 ---
-title: "Match Wild Animals — Privacy and legal information"
+title: "Match Wild Animals privacy and support"
 description: "Privacy information, support and legal notice links for Match Wild Animals."
 legal: true
 ---
@@ -15,3 +15,9 @@ Read our [main Privacy Policy](/privacy-policy.html) for information about Subha
 ## Application terms and support
 
 See [Application Terms and Privacy](/application-legal.html). For questions about this product, its permissions, privacy rights or applicable terms, email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) and include the product name. Please do not include sensitive personal data in your initial message.
+
+## Identify the animal and the puzzle
+
+Several of our games feature animals. Please use the name Match Wild Animals in your message so we can distinguish it from the farm and sea animal puzzles. Tell us which animal was shown and what happened when you chose its match.
+
+If you are unsure of the name, a few details such as the markings, tail or ears are useful. A parent or carer can describe the illustration without including any information about the child.

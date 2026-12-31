@@ -12,3 +12,7 @@ Client products use the same catalogue, with clientName and supportEmail in fron
 - https://data-protection.bookingonline.co.uk/ (linked by Google Play for both apps).
 
 Artwork: reviewed official CDN URLs are stored in docs/.vitepress/theme/store-media.json. Run node scripts/refresh-product-media.mjs to enrich with official Apple lookup and Google Play screenshots; CI runs this before building. Network failures preserve known URLs, never substitute another app's art. Review images in the preview, including older titles, before merge. Remote images use no-referrer; store hosts still receive network requests. Product descriptions summarise store facts and verified release notes rather than generic hypothetical engineering tests.
+
+For Apploft titles with an unconfirmed UK Apple link, keep the recorded Apple ID for artwork and set `appleCatalogueOnly: true` to direct readers to the publisher’s catalogue. Remove the flag once the individual UK listing has been verified. This does not change Android links or the historical product rules.
+
+Product pages describe portfolio work using WebPage markup. Only use software rich result markup when pricing and authentic reviews or ratings are verified and visible on the page.

@@ -125,8 +125,4 @@ em {
   text-underline-offset: 4px;
 }
 
-.header-anchor {
-  display: none;
-}
-
 .hero h1 { text-wrap: balance; }

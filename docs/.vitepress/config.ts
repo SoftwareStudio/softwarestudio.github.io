@@ -22,6 +22,8 @@ export default defineConfigWithTheme<StudioTheme>({
   description,
   srcExclude: ['**/_drafts/**'],
   appearance: false,
+  // Preserve fragment IDs for shared links without VitePress's empty permalink anchors.
+  markdown: { anchor: { permalink: undefined } },
   head: [
     ['script', {}, `var mode = 'auto'; try { mode = localStorage.getItem('vitepress-theme-appearance') || 'auto'; } catch {} document.documentElement.classList.toggle('dark', mode === 'dark' || (mode !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)); try { var p = JSON.parse(localStorage.getItem('studio-appearance-v1') || '{}'); if (['large','larger'].includes(p.size)) document.documentElement.dataset.studioSize = p.size; if (p.contrast === 'high') document.documentElement.dataset.studioContrast = 'high'; if (['blue','violet'].includes(p.colour)) document.documentElement.dataset.studioColour = p.colour; } catch {}`],
     ['meta', { name: 'google-site-verification', content: '66ZKVFkpwTAhCbZ-gqHf1Fn8X5Z6ZSwR0ctZt4yHrE8' }],
@@ -40,6 +42,8 @@ export default defineConfigWithTheme<StudioTheme>({
   // VitePress carries frontmatter head tags through client-side navigation.
   transformPageData(page) {
     if (page.isNotFound) return
+    const headline = page.title
+    if (page.frontmatter.seoTitle) page.title = page.frontmatter.seoTitle
     const title = page.title ? page.title + ' | ' + name : name
     const summary = page.description || description
     const path = '/' + page.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '.html')
@@ -60,14 +64,12 @@ export default defineConfigWithTheme<StudioTheme>({
     const url = origin + path
     const studio = { '@type': 'Organization', name, url: origin + '/', logo: origin + '/logo.webp' }
     const entity = post
-      ? { '@type': 'BlogPosting', headline: page.title, datePublished: page.frontmatter.date,
+      ? { '@type': 'BlogPosting', headline, datePublished: page.frontmatter.date,
           author: studio, publisher: studio, mainEntityOfPage: url, description: summary }
+      // Portfolio entries have no verified offer prices or review data for app rich results.
       : page.frontmatter.productType
-        ? { '@type': page.frontmatter.productType === 'game' ? 'VideoGame' : 'SoftwareApplication',
-            name: page.title, url, description: summary, applicationCategory: page.frontmatter.category,
-            ...(page.frontmatter.androidPackage || page.frontmatter.appleAppId ? {
-              operatingSystem: [page.frontmatter.androidPackage ? 'Android' : '', page.frontmatter.appleAppId ? 'iOS' : ''].filter(Boolean).join(', ')
-            } : {}) }
+        ? { '@type': 'WebPage', name: page.title, url, description: summary,
+            about: { '@type': 'CreativeWork', name: page.title, genre: page.frontmatter.category } }
       : path === '/' ? studio : { '@type': 'WebPage', name: page.title, url, description: summary }
     head.push(
       ['link', { rel: 'canonical', href: url }],

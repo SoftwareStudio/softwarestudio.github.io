@@ -14,3 +14,5 @@ Our games portfolio includes interactive educational products and casual puzzles
 <ProductCatalogue kind="game" />
 
 [Selected business projects](/projects/) · [Mobile applications](/apps/) · [Application privacy and support](/application-legal.html)
+
+Looking for help with an older copy of Fruity Crush? Visit [Fruity Crush privacy and support](/fruity-crush-privacy-policy/).

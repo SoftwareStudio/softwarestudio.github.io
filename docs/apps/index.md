@@ -14,3 +14,5 @@ Our mobile product work includes white-label logistics applications for clients,
 <ProductCatalogue kind="app" />
 
 [Selected business projects](/projects/) · [Mobile games](/games/) · [Application privacy and support](/application-legal.html)
+
+For an older installation of PAK Road Services, see [PAK Road Services privacy and support](/pak-road-services-privacy-policy/).

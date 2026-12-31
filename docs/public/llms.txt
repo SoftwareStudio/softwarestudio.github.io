@@ -1,0 +1,27 @@
+# Software Studio
+
+> Software Studio is a Manchester software engineering business. It builds bespoke software, mobile apps and integrations for UK and US teams.
+
+## Services
+
+- [Bespoke software](https://softwarestudio.co.uk/services/bespoke-software.html)
+- [Mobile apps](https://softwarestudio.co.uk/services/mobile-apps.html)
+- [Cloud architecture](https://softwarestudio.co.uk/services/cloud-architecture.html)
+- [Legacy modernisation](https://softwarestudio.co.uk/services/legacy-modernisation.html)
+- [Workflow automation](https://softwarestudio.co.uk/services/workflow-automation.html)
+- [Code review](https://softwarestudio.co.uk/code-review.html)
+
+## Work and articles
+
+- [Industries](https://softwarestudio.co.uk/industries/): Example workflows and scenarios.
+- [Projects](https://softwarestudio.co.uk/projects/): Client work and product case studies.
+- [Mobile apps](https://softwarestudio.co.uk/apps/): Product catalogue, including client applications.
+- [Games](https://softwarestudio.co.uk/games/): Educational games and puzzles.
+- [Engineering blog](https://softwarestudio.co.uk/blog/): Practical engineering notes.
+
+## Company and support
+
+- [About Software Studio](https://softwarestudio.co.uk/about.html)
+- [Contact](https://softwarestudio.co.uk/contact/)
+- [Website privacy](https://softwarestudio.co.uk/privacy-policy.html)
+- [Application terms and privacy](https://softwarestudio.co.uk/application-legal.html): Directory of product support and privacy information.

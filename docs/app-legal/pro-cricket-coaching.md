@@ -1,5 +1,5 @@
 ---
-title: "Pro Cricket Coaching — Privacy and legal information"
+title: "Pro Cricket Coaching privacy and support"
 description: "Privacy information, support and legal notice links for Pro Cricket Coaching."
 legal: true
 ---
@@ -15,3 +15,9 @@ Read our [main Privacy Policy](/privacy-policy.html) for information about Subha
 ## Application terms and support
 
 See [Application Terms and Privacy](/application-legal.html). For questions about this product, its permissions, privacy rights or applicable terms, email [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) and include the product name. Please do not include sensitive personal data in your initial message.
+
+## Finding the coaching material you mean
+
+If a section won’t open, name the skill and the last heading you could read. For example, if batting guidance opens but wicketkeeping does not, explain what happens when you select wicketkeeping. A blank screen and an app that closes are useful distinctions.
+
+Mention whether you use Android or iOS and give the app version if available. For an Android offline issue, say whether the same section opens when you reconnect to the internet.
