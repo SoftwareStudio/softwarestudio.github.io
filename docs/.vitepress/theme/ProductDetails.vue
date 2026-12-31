@@ -20,7 +20,7 @@ const apple = computed(() => fm.value.appleAppId ? 'https://apps.apple.com/gb/ap
         <a v-if="apple" :href="apple" class="button">View App Store listing</a>
       </div>
     </template>
-    <p><a :href="fm.privacyPath">Product privacy and legal information</a> · <a href="mailto:farrukh@softwarestudio.co.uk">Product support</a></p>
+    <p><a :href="fm.privacyPath">Product privacy and legal information</a> · <a :href="'mailto:' + (fm.supportEmail || 'farrukh@softwarestudio.co.uk')">Product support</a></p>
     <template v-if="related.length">
       <h2>Related products</h2>
       <ul><li v-for="product in related" :key="product.url"><a :href="product.url">{{ product.title }}</a></li></ul>

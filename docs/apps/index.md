@@ -1,6 +1,6 @@
 ---
 title: Mobile applications
-description: "Explore Software Studio's mobile finance, navigation and sports applications, including earlier releases."
+description: "Explore Software Studio's mobile logistics, finance, navigation and sports applications, including earlier releases."
 collection: true
 ---
 <script setup lang="ts">
@@ -9,7 +9,7 @@ import ProductCatalogue from '../.vitepress/theme/ProductCatalogue.vue'
 
 # Mobile applications
 
-Our mobile product work includes finance, travel and instructional applications. Explore published and historical projects, their purpose and engineering considerations.
+Our mobile product work includes white-label logistics applications for clients, alongside finance, travel and instructional products. Explore published and historical projects, their purpose and engineering considerations.
 
 <ProductCatalogue kind="app" />
 

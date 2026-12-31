@@ -60,3 +60,29 @@ test('product catalogue, category filter, details and legal navigation', async (
     return schema['@type']
   }).toBe('SoftwareApplication')
 })
+
+test('Booking Online white-label apps use client attribution and support', async ({ page }) => {
+  await page.route('**/*', route => new URL(route.request().url()).origin === 'http://127.0.0.1:4173' ? route.continue() : route.abort())
+  await page.goto('/apps/')
+  await page.getByRole('button', { name: 'Reject all' }).click()
+  const catalogue = page.getByRole('region', { name: 'Apps catalogue' })
+  await catalogue.getByLabel('Filter by category').selectOption('Logistics and delivery')
+  const variants = [{"slug":"bcn-driver-app-lite","package":"uk.co.bookingonline.bcnlite","id":"1527238487"},{"slug":"bcn-driver-app-pro","package":"uk.co.bookingonline.bcnpro","id":"1530942310"}]
+  for (const variant of variants) {
+    const card = catalogue.locator('.product-card[href="/apps/' + variant.slug + '.html"]')
+    await expect(card).toContainText('Client project · Booking Online Ltd')
+  }
+  for (const variant of variants) {
+    const path = '/apps/' + variant.slug + '.html'
+    await page.goto(path)
+    await expect(page.locator('main')).toContainText('white-label client project')
+    await expect(page.getByRole('link', { name: 'View Google Play listing' })).toHaveAttribute('href', 'https://play.google.com/store/apps/details?id=' + variant.package)
+    await expect(page.getByRole('link', { name: 'View App Store listing' })).toHaveAttribute('href', 'https://apps.apple.com/gb/app/id' + variant.id)
+    await expect(page.getByRole('link', { name: 'Product support', exact: true })).toHaveAttribute('href', 'mailto:app@bookingonline.co.uk')
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://softwarestudio.co.uk' + path)
+    await page.getByRole('link', { name: 'Product privacy and legal information' }).click()
+    await expect(page).toHaveURL(new RegExp('/app-legal/' + variant.slug + '\\.html$'))
+    await expect(page.locator('main a[href="https://data-protection.bookingonline.co.uk/"]')).toBeVisible()
+    await expect(page.locator('main a[href="/privacy-policy.html"]')).toBeVisible()
+  }
+})

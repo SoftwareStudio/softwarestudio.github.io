@@ -7,6 +7,7 @@ export interface Product {
   category: string
   status: 'listed' | 'historical'
   privacyPath: string
+  clientName?: string
 }
 export declare const data: Product[]
 export default createContentLoader(['apps/*.md', 'games/*.md', 'projects/cashout.md'], {
@@ -21,6 +22,8 @@ export default createContentLoader(['apps/*.md', 'games/*.md', 'projects/cashout
           !['app', 'game'].includes(fm.productType) || !['listed', 'historical'].includes(fm.productStatus) ||
           typeof fm.privacyPath !== 'string' || !/^\/(?:[a-z0-9-]+\/|app-legal\/[a-z0-9-]+\.html)$/.test(fm.privacyPath))
         throw new Error('Incomplete product metadata: ' + url)
+      if (fm.clientName && (typeof fm.clientName !== 'string' || !fm.clientName.trim() || typeof fm.supportEmail !== 'string' || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fm.supportEmail)))
+        throw new Error('Missing client attribution or support address: ' + url)
       if (slugs.has(fm.productSlug)) throw new Error('Duplicate product slug: ' + fm.productSlug)
       if (policies.has(fm.privacyPath)) throw new Error('Duplicate product policy: ' + fm.privacyPath)
       slugs.add(fm.productSlug)
@@ -33,7 +36,7 @@ export default createContentLoader(['apps/*.md', 'games/*.md', 'projects/cashout
         identifiers.add(key)
       }
       if (fm.productStatus === 'listed' && !fm.androidPackage && !fm.appleAppId) throw new Error('Missing store identifier: ' + url)
-      products.push({ url, title: fm.title, description: fm.description, kind: fm.productType, category: fm.category, status: fm.productStatus, privacyPath: fm.privacyPath })
+      products.push({ url, title: fm.title, description: fm.description, kind: fm.productType, category: fm.category, status: fm.productStatus, privacyPath: fm.privacyPath, ...(fm.clientName ? { clientName: fm.clientName } : {}) })
     }
     return products.sort((a, b) => a.title.localeCompare(b.title, 'en-GB'))
   }

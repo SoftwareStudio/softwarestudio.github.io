@@ -23,6 +23,7 @@ const visible = computed(() => products.value.filter(product => !category.value 
         <span class="label">{{ product.category }}</span>
         <strong>{{ product.title }} →</strong>
         <span>{{ product.description }}</span>
+        <small v-if="product.clientName">Client project · {{ product.clientName }}</small>
         <small>{{ product.status === 'historical' ? 'Historical product' : 'Store listing recorded' }}</small>
       </a>
     </div>

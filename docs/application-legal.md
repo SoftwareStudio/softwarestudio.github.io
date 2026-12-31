@@ -42,6 +42,9 @@ Each application requires its own terms and privacy notice reflecting its featur
 
 For software operated by a client, the client's product terms and privacy notice normally apply. Contact the operator for questions about its processing. Where Software Studio processes data on behalf of a client, the agreed [Data Processing Agreement](/data-processing-agreement.html) governs that relationship.
 
+- [BCN Driver App Lite — Booking Online Ltd](/app-legal/bcn-driver-app-lite.html)
+- [BCN Driver App Pro — Booking Online Ltd](/app-legal/bcn-driver-app-pro.html)
+
 ## Website enquiries
 
 Our [Privacy Policy](/privacy-policy.html) applies to enquiries sent directly to Software Studio. Contact [farrukh@softwarestudio.co.uk](mailto:farrukh@softwarestudio.co.uk) for product legal information or privacy enquiries.
