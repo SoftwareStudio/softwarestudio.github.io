@@ -24,7 +24,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SITE_ORIGIN: ${{ vars.SITE_ORIGIN }}
+  SITE_ORIGIN: https://softwarestudio.co.uk
 
 jobs:
   build:

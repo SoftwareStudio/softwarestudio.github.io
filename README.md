@@ -1,6 +1,6 @@
 # Software Studio
 
-Source for the live VitePress site at https://softwarestudio.github.io/. The legacy WordPress domain is managed separately.
+Source for the live VitePress site at https://softwarestudio.co.uk/. GitHub Pages is the production hosting platform; legacy URL redirects must be verified separately.
 
 ## Local development
 
@@ -48,4 +48,6 @@ To start any manual action, select it under **Actions**, choose **Run workflow**
 
 Both hosts use the same Analytics container, WhatsApp links, QR code, chat, search metadata and sitemap. Filter Analytics by hostname for production reporting. Host-level HTTP headers may still differ. End-to-end tests check the integration markup and intercept external traffic.
 
-The canonical origin defaults to https://softwarestudio.github.io. When moving to softwarestudio.co.uk, set the repository Actions variable `SITE_ORIGIN` to `https://softwarestudio.co.uk` without a trailing slash. Check redirects and the sitemap after the domain is connected. To test locally, set the same variable for both the build and test commands.
+The canonical origin is `https://softwarestudio.co.uk`. Both workflows explicitly use this origin and the configuration rejects a conflicting non-empty `SITE_ORIGIN`. The former repository Actions variable no longer controls these workflows. Local builds default to the same primary domain. Azure previews retain production canonicals; verify preview indexing restrictions separately.
+
+The build verifies the exact sitemap inventory, unique canonicals and matching social/schema URLs. Playwright checks missing-route HTTP status on the local preview. These checks do not prove the hosting platform's HTTP behavior. After an approved deployment, verify the public sitemap, production canonicals, unknown-path 404s and legacy redirects using direct HTTP GETs without following redirects first. Redirect sources must not be submitted in the sitemap; preserve equivalent app and legal destinations. Do not redirect unrelated retired URLs to the homepage.

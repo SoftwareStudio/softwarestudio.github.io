@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test'
 import { readdirSync, readFileSync } from 'node:fs'
 
 const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'))
-const origin = process.env.SITE_ORIGIN || 'https://softwarestudio.github.io'
+const origin = 'https://softwarestudio.co.uk'
 const pages = readdirSync(new URL('../docs/.vitepress/dist/', import.meta.url), { recursive: true })
   .filter(file => file.endsWith('.html') && file !== '404.html')
   .map(file => '/' + file.replace(/(^|\/)index\.html$/, '$1'))
@@ -17,7 +17,9 @@ for (const path of pages) {
     expect(response.status()).toBe(200)
     await expect(page.locator('head meta[name="google-site-verification"]'))
       .toHaveAttribute('content', '66ZKVFkpwTAhCbZ-gqHf1Fn8X5Z6ZSwR0ctZt4yHrE8')
+    await expect(page.locator('link[rel="canonical"]')).toHaveCount(1)
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', origin + path)
+    await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', origin + path)
     await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(0)
     await expect(page.locator('script[src*="googletagmanager.com/gtm.js"]')).toHaveCount(0)
     await page.getByRole('button', { name: 'Reject all' }).click()
@@ -106,4 +108,13 @@ test('legal navigation and optional service consent', async ({ page }) => {
   await page.getByRole('button', { name: 'Reject all' }).click()
   await expect(analytics).toHaveCount(0)
   await expect(chat).toHaveCount(0)
+})
+
+// The local static preview must not serve nonexistent URLs as successful pages.
+// Production host status is a separate, read-only release verification.
+test('unknown routes return HTTP 404 without redirects', async ({ request }) => {
+  for (const path of ['/__indexing-regression-missing__', '/__indexing-regression-missing__.html', '/__indexing-regression-missing__/']) {
+    const response = await request.get(path, { maxRedirects: 0 })
+    expect(response.status(), path).toBe(404)
+  }
 })
