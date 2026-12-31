@@ -1,6 +1,6 @@
 ---
 title: "Veggies Crush Carrot Race"
-description: "A vegetable-themed casual match-three game."
+description: "A vegetable-themed match-three puzzle with star-based progression."
 productType: game
 productSlug: veggies-crush
 category: "Casual and puzzle"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Veggies Crush Carrot Race
 
-A vegetable-themed casual match-three game.
+A vegetable-themed match-three puzzle with star-based progression.
 
-## About the product
-
-Matching mechanics are applied to a vegetable-themed board.
-
-## Engineering considerations
-
-Test combinations, consecutive moves and resetting score. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Swap adjacent vegetables to create matching sets, clear pieces and collect points. Aim to complete stages with three stars.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

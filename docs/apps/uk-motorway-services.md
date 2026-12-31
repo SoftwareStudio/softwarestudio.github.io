@@ -1,6 +1,6 @@
 ---
 title: "UK Motorway Services Alert"
-description: "A location-aware travel app for alerts about nearby UK motorway service stations."
+description: "A travel utility highlighting nearby UK motorway service stations."
 productType: app
 productSlug: uk-motorway-services
 category: "Travel and navigation"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # UK Motorway Services Alert
 
-A location-aware travel app for alerts about nearby UK motorway service stations.
+A travel utility highlighting nearby UK motorway service stations.
 
-## About the product
-
-The Android listing describes proximity alerts and ordering service stations by distance.
-
-## Engineering considerations
-
-Test stale locations, denied permissions, notification timing and battery use; avoid interaction while driving. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+The app sorts services by proximity, displays distance and provides nearby alerts, including while another navigation app is in use. Google Play records an August 2026 maintenance update. Set up alerts before travelling and avoid interacting with the device while driving.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

@@ -1,6 +1,6 @@
 ---
 title: "Farm Animals for Kids"
-description: "An illustrated early-learning game introducing farm animals and their sounds."
+description: "Discover farm animals through illustration, animation and sound."
 productType: game
 productSlug: learn-about-farm-animals
 category: "Educational"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Farm Animals for Kids
 
-An illustrated early-learning game introducing farm animals and their sounds.
+Discover farm animals through illustration, animation and sound.
 
-## About the product
-
-Familiar farm animals are the subject of picture and audio activities.
-
-## Engineering considerations
-
-Verify image, sound and name consistency and interrupted playback. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Explore cows, horses, sheep and chickens, with names, sounds and facts about their food and habitats. The June 2026 Google Play update introduced animated animals.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

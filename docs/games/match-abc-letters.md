@@ -1,6 +1,6 @@
 ---
 title: "Match ABC Letters"
-description: "An earlier mobile game focused on English alphabet recognition."
+description: "An alphabet game covering the 26 English letters."
 productType: game
 productSlug: match-abc-letters
 category: "Educational"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Match ABC Letters
 
-An earlier mobile game focused on English alphabet recognition.
+An alphabet game covering the 26 English letters.
 
-## About the product
-
-This title is part of our alphabet learning catalogue.
-
-## Engineering considerations
-
-Test similar glyphs, legibility and resetting a round. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Explore the shapes and spoken names of letters from A to Z through matching activities.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

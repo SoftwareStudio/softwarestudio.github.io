@@ -1,24 +1,19 @@
 ---
-title: "Cars Crush Animals Car Race"
-description: "An earlier vehicle-themed mobile game in our historical catalogue."
+title: "Cars Crush Heroes Car Race"
+description: "A vehicle-themed match-three game with race-inspired progression."
 productType: game
 productSlug: cars-crush
 category: "Casual and puzzle"
-productStatus: historical
+productStatus: listed
 privacyPath: "/app-legal/cars-crush.html"
+androidPackage: "uk.softwarestudio.carscrush"
 storeReviewed: "2026-12-31"
 ---
 
-# Cars Crush Animals Car Race
+# Cars Crush Heroes Car Race
 
-An earlier vehicle-themed mobile game in our historical catalogue.
+A vehicle-themed match-three game with race-inspired progression.
 
-## About the product
-
-Current gameplay and availability have not been confirmed.
-
-## Engineering considerations
-
-For a comparable vehicle game, test input handling and recovery after interruption. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Swap neighbouring cars to form matching groups, earn points and collect stars as the racing heroes progress.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

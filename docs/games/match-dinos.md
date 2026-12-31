@@ -1,6 +1,6 @@
 ---
 title: "Match Dinos"
-description: "An interactive dinosaur matching game with silhouettes and spoken names."
+description: "A dinosaur matching adventure for young learners."
 productType: game
 productSlug: match-dinos
 category: "Educational"
@@ -13,14 +13,8 @@ storeReviewed: "2026-12-31"
 
 # Match Dinos
 
-An interactive dinosaur matching game with silhouettes and spoken names.
+A dinosaur matching adventure for young learners.
 
-## About the product
-
-Match dinosaurs with their outlines; visual and spoken feedback supports recognition.
-
-## Engineering considerations
-
-Check drag targets, interrupted audio and layout at different screen sizes. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Drag prehistoric creatures onto matching silhouettes and hear their names. The game introduces dinosaurs including Tyrannosaurus rex, Triceratops and Stegosaurus.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

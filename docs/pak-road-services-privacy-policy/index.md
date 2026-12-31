@@ -6,7 +6,7 @@ legal: true
 
 # PAK Road Services — Privacy and legal information
 
-This is the product-specific legal information page for [PAK Road Services](/apps/pak-road-services.html), part of Software Studio's product portfolio.
+This legacy legal address is retained for users who have an earlier copy of the application. Current store availability has not been confirmed.
 
 ## Privacy policy
 

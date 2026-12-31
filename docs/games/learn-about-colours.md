@@ -1,6 +1,6 @@
 ---
 title: "Learn About Colours"
-description: "An early-learning mobile game centred on colour recognition."
+description: "A playful preschool game for recognising colours."
 productType: game
 productSlug: learn-about-colours
 category: "Educational"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Learn About Colours
 
-An early-learning mobile game centred on colour recognition.
+A playful preschool game for recognising colours.
 
-## About the product
-
-Colour activities introduce a visual subject for young learners.
-
-## Engineering considerations
-
-Check labels, contrast and feedback that does not rely solely on colour. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Match objects of the same colour while listening to cheerful music, designed for early learners discovering everyday colours.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

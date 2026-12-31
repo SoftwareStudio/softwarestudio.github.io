@@ -1,6 +1,6 @@
 ---
 title: "DNA Dash"
-description: "A timed puzzle game with a DNA-inspired scientific theme."
+description: "A science-inspired, 60-second puzzle game."
 productType: game
 productSlug: dna-dash
 category: "Casual and puzzle"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # DNA Dash
 
-A timed puzzle game with a DNA-inspired scientific theme.
+A science-inspired, 60-second puzzle game.
 
-## About the product
-
-The game combines scientific subject matter with time-based puzzle play.
-
-## Engineering considerations
-
-Test countdown behaviour, backgrounding and completion rules. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Collect or match adenine, guanine, cytosine and thymine in a timed challenge inspired by DNA sequences. This is a casual game, not a scientific analysis tool.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

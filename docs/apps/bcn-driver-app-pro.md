@@ -23,8 +23,9 @@ Our team developed this application for Booking Online Ltd as a white-label clie
 
 Pro extends [BCN Driver App Lite](/apps/bcn-driver-app-lite.html) with live information for office teams, enabling delivery-route adjustments. Drivers can submit photographs as delivery evidence, view outstanding order balances and communicate with customers or administrators. Background location updates can inform operators and customers; the driver can disable device tracking.
 
-## Engineering considerations
 
-The application illustrates integration between mobile users and central operational records. For comparable systems, we would test late or out-of-order updates, interrupted photo submissions, changes to tracking permissions and consistency of order balances. These are illustrative acceptance checks, not claims of specific implemented safeguards.
+## Product evolution
+
+The App Store version history records improvements to biometric authentication, performance, delivery signatures and image uploads between 2024 and 2026. Version 2.4.8 (May 2026) refined job-card display choices.
 
 [Mobile app engineering](/services/mobile-apps.html) · [Logistics software](/industries/logistics.html)

@@ -1,6 +1,6 @@
 ---
 title: "Match 123 Numbers"
-description: "A historical number recognition and matching puzzle."
+description: "A number-matching game introducing digits 1 to 9."
 productType: game
 productSlug: match-123-numbers
 category: "Educational"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Match 123 Numbers
 
-A historical number recognition and matching puzzle.
+A number-matching game introducing digits 1 to 9.
 
-## About the product
-
-The product forms part of our earlier learning catalogue.
-
-## Engineering considerations
-
-Test numeric labels and repeat selections. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Early learners associate each digit with its shape and spoken name.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

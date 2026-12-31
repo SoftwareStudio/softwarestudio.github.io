@@ -20,8 +20,8 @@ Recording a purchase on a phone usually starts with a small piece of paper and s
 
 The receipt already contains much of the information the user needs. Capturing it at the point of purchase moves the work from transcribing a document towards checking the extracted details.
 
-## What to test in a similar project
+## Daily expense management
 
-Use receipts with tips, multiple tax rates and faint print. Compare the amount paid against the figure suggested by the app. A recognisable number can still be the subtotal. Give the user a way to correct it before posting to a finance system.
+The public Android listing also describes income and expense records, monthly and yearly reports, cloud-backed history, optional reminders and a daily tracking streak. The October 2026 release notes describe a refreshed user interface. Receipt scanning is part of our engineering project; feature availability can vary by release.
 
 [Discuss a mobile app](/services/mobile-apps.md) · [Read our receipt testing guide](/blog/receipt-scanning.md)

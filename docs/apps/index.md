@@ -9,7 +9,7 @@ import ProductCatalogue from '../.vitepress/theme/ProductCatalogue.vue'
 
 # Mobile applications
 
-Our mobile product work includes white-label logistics applications for clients, alongside finance, travel and instructional products. Explore published and historical projects, their purpose and engineering considerations.
+Our mobile product work includes white-label logistics applications for clients, alongside finance, travel and instructional products. Explore published and historical projects, their features, store imagery and availability.
 
 <ProductCatalogue kind="app" />
 

@@ -1,6 +1,6 @@
 ---
 title: "Match Sea Animals"
-description: "A marine animal matching game for young learners."
+description: "An ocean-themed picture matching puzzle for children."
 productType: game
 productSlug: match-sea-animals
 category: "Educational"
@@ -13,14 +13,8 @@ storeReviewed: "2026-12-31"
 
 # Match Sea Animals
 
-A marine animal matching game for young learners.
+An ocean-themed picture matching puzzle for children.
 
-## About the product
-
-Sea creatures provide the subject of interactive matching.
-
-## Engineering considerations
-
-Test repeated images, quick successive taps and restarting a round. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Find matching dolphins, fish, jellyfish and starfish across puzzle rounds. The Google Play description identifies offline play and repeatable levels.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

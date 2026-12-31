@@ -1,6 +1,6 @@
 ---
 title: "Match Wild Animals"
-description: "A mobile matching puzzle introducing wild animals through pictures."
+description: "Explore wild animals through visual matching puzzles."
 productType: game
 productSlug: learn-about-wild-animals
 category: "Educational"
@@ -13,14 +13,8 @@ storeReviewed: "2026-12-31"
 
 # Match Wild Animals
 
-A mobile matching puzzle introducing wild animals through pictures.
+Explore wild animals through visual matching puzzles.
 
-## About the product
-
-Animal illustrations are the basis of recognition activities.
-
-## Engineering considerations
-
-Test visually similar animals, matching state and touch targets. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Children match animal pictures and learn to associate illustrations with the wildlife they represent.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

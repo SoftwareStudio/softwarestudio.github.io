@@ -1,6 +1,6 @@
 ---
 title: "Learning Game Names of Clothes"
-description: "A picture-based mobile game introducing clothing vocabulary."
+description: "Discover clothing vocabulary through shape matching."
 productType: game
 productSlug: learn-names-of-clothes
 category: "Educational"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Learning Game Names of Clothes
 
-A picture-based mobile game introducing clothing vocabulary.
+Discover clothing vocabulary through shape matching.
 
-## About the product
-
-Familiar clothing items provide the learning subject.
-
-## Engineering considerations
-
-Check illustration and vocabulary consistency and small-screen touch targets. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Young learners match familiar garments to their outlines, connecting the shape of each item with its name.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

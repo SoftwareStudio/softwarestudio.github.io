@@ -1,6 +1,6 @@
 ---
 title: "Learn Arabic Letters"
-description: "Arabic letter recognition through interactive matching and pronunciation."
+description: "Learn the shapes and sounds of Arabic letters."
 productType: game
 productSlug: learn-arabic-letters
 category: "Educational"
@@ -13,14 +13,8 @@ storeReviewed: "2026-12-31"
 
 # Learn Arabic Letters
 
-Arabic letter recognition through interactive matching and pronunciation.
+Learn the shapes and sounds of Arabic letters.
 
-## About the product
-
-The product introduces Arabic letter shapes and sounds.
-
-## Engineering considerations
-
-Test similar letter shapes, diacritics, right-to-left rendering and pronunciation. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Children pair characters with corresponding shapes and hear their pronunciation. A published update also introduced Arabic numbers from 1 to 10.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

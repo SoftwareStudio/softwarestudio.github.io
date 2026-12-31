@@ -1,6 +1,6 @@
 ---
 title: "Fishy Crush"
-description: "A fish-themed mobile match-three puzzle."
+description: "A colourful fish-themed match-three puzzle."
 productType: game
 productSlug: fishy-crush
 category: "Casual and puzzle"
@@ -13,14 +13,8 @@ storeReviewed: "2026-12-31"
 
 # Fishy Crush
 
-A fish-themed mobile match-three puzzle.
+A colourful fish-themed match-three puzzle.
 
-## About the product
-
-Fish-themed pieces provide the basis of the casual matching mechanic.
-
-## Engineering considerations
-
-Test valid moves, score consistency and board state after cascades. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Swap neighbouring fish to line up three or more matching pieces, earn points and aim for three stars. Google Play records a technical update in May 2026.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

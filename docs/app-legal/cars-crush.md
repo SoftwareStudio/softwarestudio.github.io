@@ -1,12 +1,12 @@
 ---
-title: "Cars Crush Animals Car Race — Privacy and legal information"
-description: "Privacy information, support and legal notice links for Cars Crush Animals Car Race."
+title: "Cars Crush Heroes Car Race — Privacy and legal information"
+description: "Privacy information, support and legal notice links for Cars Crush Heroes Car Race."
 legal: true
 ---
 
-# Cars Crush Animals Car Race — Privacy and legal information
+# Cars Crush Heroes Car Race — Privacy and legal information
 
-This is the product-specific legal information page for [Cars Crush Animals Car Race](/games/cars-crush.html), part of Software Studio's product portfolio.
+This is the product-specific legal information page for [Cars Crush Heroes Car Race](/games/cars-crush.html), part of Software Studio's product portfolio.
 
 ## Privacy policy
 

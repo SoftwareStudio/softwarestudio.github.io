@@ -1,6 +1,6 @@
 ---
 title: "Foody Crush for Food Lovers"
-description: "An earlier food-themed casual mobile game."
+description: "A food-themed match-three game for casual puzzle players."
 productType: game
 productSlug: foody-crush
 category: "Casual and puzzle"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Foody Crush for Food Lovers
 
-An earlier food-themed casual mobile game.
+A food-themed match-three game for casual puzzle players.
 
-## About the product
-
-The title forms part of our historical game catalogue.
-
-## Engineering considerations
-
-For a similar game, verify input responsiveness, scoring and state restoration. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Move adjacent food items to create matching sets of three or more, clear pieces and earn points.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

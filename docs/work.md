@@ -22,7 +22,7 @@ This project demonstrates our expertise in architecting business-critical logist
 
 [Browse mobile applications](/apps/) · [Browse games](/games/) · [Application legal information](/application-legal.html)
 
-Our mobile product portfolio spans personal finance, location-based travel tools and educational games. These products illustrate the engineering questions we bring to system design, implementation oversight and software reviews. The review questions for our travel tools and educational games are illustrative, not documented project outcomes.
+Our mobile product portfolio spans personal finance, location-based travel tools and educational games. The catalogues showcase actual product features and store imagery.
 
 ### BCN Driver Apps — Booking Online Ltd
 
@@ -36,12 +36,12 @@ We engineered CashOut, a mobile expense tracking app that uses AI to scan receip
 
 [See CashOut in detail](/projects/cashout.md)
 
-### UK Motorway Services Alert and PAK Road Services
+### UK Motorway Services Alert
 
-These apps help travellers find road services. For a location-based product, we would test what users see when location access changes or the last known position becomes stale.
+A location-aware travel tool for finding motorway services and receiving nearby-service alerts. [View the app](/apps/uk-motorway-services.html).
 
 ### Educational games
 
-Our catalogue includes Learn Arabic Letters, Match Dinos and Learn About Colours. For a matching game, we would check how the game handles rapid taps, interrupted rounds and changes of screen size.
+Our catalogue includes Learn Arabic Letters, Match Dinos and Learn About Colours. [Browse the games showcase](/games/).
 
 [See a worked example of an engineering review](/review.md)

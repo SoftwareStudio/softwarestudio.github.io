@@ -1,6 +1,6 @@
 ---
 title: "Match Vegetables"
-description: "A historical matching game about recognising vegetables."
+description: "A vegetable recognition game with illustrated characters."
 productType: game
 productSlug: match-vegetables
 category: "Educational"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Match Vegetables
 
-A historical matching game about recognising vegetables.
+A vegetable recognition game with illustrated characters.
 
-## About the product
-
-Vegetable illustrations provide the subject of learning puzzles.
-
-## Engineering considerations
-
-Test visual differentiation, matching rules and interrupted rounds. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Match vegetables to their outlines to become familiar with names and shapes.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

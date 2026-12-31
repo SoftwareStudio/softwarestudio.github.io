@@ -1,6 +1,6 @@
 ---
 title: "Pro Cricket Coaching"
-description: "A mobile cricket coaching guide covering batting, bowling, fielding and wicketkeeping."
+description: "A mobile cricket coaching guide for core playing skills."
 productType: app
 productSlug: pro-cricket-coaching
 category: "Sports and learning"
@@ -13,14 +13,8 @@ storeReviewed: "2026-12-31"
 
 # Pro Cricket Coaching
 
-A mobile cricket coaching guide covering batting, bowling, fielding and wicketkeeping.
+A mobile cricket coaching guide for core playing skills.
 
-## About the product
-
-The Android listing describes instructional content and offline access.
-
-## Engineering considerations
-
-Test content navigation, legibility and offline access where supported. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Explore practical guidance on batting, bowling, fielding and wicketkeeping. The Android listing describes access without an internet connection.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

@@ -1,6 +1,6 @@
 ---
 title: "Learn Shapes Kids Puzzle"
-description: "An educational puzzle introducing geometric shapes."
+description: "Learn circles, triangles, squares, rectangles and cones through puzzles."
 productType: game
 productSlug: learn-shapes
 category: "Educational"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Learn Shapes Kids Puzzle
 
-An educational puzzle introducing geometric shapes.
+Learn circles, triangles, squares, rectangles and cones through puzzles.
 
-## About the product
-
-Shape recognition is the basis of the learning activity.
-
-## Engineering considerations
-
-Test similar outlines, scaling and clear feedback for correct matches. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+The game introduces geometric shapes and their names in a relaxed, illustrated activity for children preparing for preschool or kindergarten.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

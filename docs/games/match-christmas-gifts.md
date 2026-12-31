@@ -1,6 +1,6 @@
 ---
 title: "Match Christmas Gifts"
-description: "A seasonal mobile puzzle featuring Christmas gifts and shapes."
+description: "A festive puzzle featuring Christmas presents and shapes."
 productType: game
 productSlug: match-christmas-gifts
 category: "Casual and puzzle"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Match Christmas Gifts
 
-A seasonal mobile puzzle featuring Christmas gifts and shapes.
+A festive puzzle featuring Christmas presents and shapes.
 
-## About the product
-
-Festive imagery is the subject of matching activities.
-
-## Engineering considerations
-
-Check similar gifts, matching accuracy and different screen dimensions. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Match gift shapes across repeatable rounds. The App Store records version 1.1 in December 2025 with minor fixes.
 
 [Explore mobile app engineering](/services/mobile-apps.html)

@@ -1,6 +1,6 @@
 ---
 title: "Matching Cars"
-description: "A vehicle recognition and matching game."
+description: "A vehicle matching puzzle with pictures and sounds."
 productType: game
 productSlug: matching-cars
 category: "Educational"
@@ -12,14 +12,8 @@ storeReviewed: "2026-12-31"
 
 # Matching Cars
 
-A vehicle recognition and matching game.
+A vehicle matching puzzle with pictures and sounds.
 
-## About the product
-
-Cars provide the subject of visual matching activities.
-
-## Engineering considerations
-
-Test visually similar vehicles, matching accuracy and responsive layouts. These are suggested acceptance checks for comparable software, not claims of completed testing or internal architecture.
+Match vehicles to shapes or images and discover the names of bulldozers, excavators, school buses, police cars and tractors.
 
 [Explore mobile app engineering](/services/mobile-apps.html)
