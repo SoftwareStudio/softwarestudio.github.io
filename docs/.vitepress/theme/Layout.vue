@@ -8,6 +8,7 @@ import SiteFooter from './SiteFooter.vue'
 import PrivacyControls from './PrivacyControls.vue'
 import Stack from './Stack.vue'
 import ProductDetails from './ProductDetails.vue'
+import ProductShowcase from './ProductShowcase.vue'
 const { page, frontmatter: fm } = useData()
 let media: MediaQueryList | undefined
 onMounted(() => {
@@ -72,6 +73,7 @@ const back = computed(() => {
         <time :datetime="fm.date">{{ fm.date }}</time> · Software Studio · {{ fm.topic }}
       </div>
       <Content/>
+      <ProductShowcase v-if="fm.productType"/>
       <ProductDetails v-if="fm.productType"/>
       <aside v-if="!fm.collection && page.relativePath !== 'contact/index.md' && !fm.legal && !fm.settings" class="next-action">
         <strong>Have a similar project in mind?</strong>

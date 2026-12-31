@@ -1,4 +1,7 @@
 import { createContentLoader } from 'vitepress'
+import { readFileSync } from 'node:fs'
+const media = JSON.parse(readFileSync('docs/.vitepress/theme/store-media.json', 'utf8')) as Record<string, { icon?: string; screenshots?: string[] }>
+const allowed = (value: unknown): value is string => typeof value === 'string' && /^https:\/\/(?:[a-z0-9-]+\.mzstatic\.com|play-lh\.googleusercontent\.com)\//.test(value)
 export interface Product {
   title: string
   description: string
@@ -8,6 +11,8 @@ export interface Product {
   status: 'listed' | 'historical'
   privacyPath: string
   clientName?: string
+  icon?: string
+  screenshots: string[]
 }
 export declare const data: Product[]
 export default createContentLoader(['apps/*.md', 'games/*.md', 'projects/cashout.md'], {
@@ -36,7 +41,8 @@ export default createContentLoader(['apps/*.md', 'games/*.md', 'projects/cashout
         identifiers.add(key)
       }
       if (fm.productStatus === 'listed' && !fm.androidPackage && !fm.appleAppId) throw new Error('Missing store identifier: ' + url)
-      products.push({ url, title: fm.title, description: fm.description, kind: fm.productType, category: fm.category, status: fm.productStatus, privacyPath: fm.privacyPath, ...(fm.clientName ? { clientName: fm.clientName } : {}) })
+      const artwork = media[fm.productSlug] ?? {}
+      products.push({ icon: allowed(artwork.icon) ? artwork.icon : undefined, screenshots: (artwork.screenshots ?? []).filter(allowed).slice(0, 6), url, title: fm.title, description: fm.description, kind: fm.productType, category: fm.category, status: fm.productStatus, privacyPath: fm.privacyPath, ...(fm.clientName ? { clientName: fm.clientName } : {}) })
     }
     return products.sort((a, b) => a.title.localeCompare(b.title, 'en-GB'))
   }

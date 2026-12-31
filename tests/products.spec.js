@@ -28,7 +28,7 @@ test('product catalogue, category filter, details and legal navigation', async (
   const catalogue = page.getByRole('region', { name: 'Games catalogue' })
   await expect(catalogue).toBeVisible()
   const cards = catalogue.locator('.product-card')
-  await expect.poll(() => cards.count(), { message: 'Games catalogue must render at least 20 cards' }).toBeGreaterThanOrEqual(20)
+  await expect.poll(() => cards.count(), { message: 'Games catalogue must render at least 19 cards' }).toBeGreaterThanOrEqual(19)
   await expect(cards.filter({ hasText: 'Match Dinos' })).toBeVisible()
   const total = await cards.count()
   const casualCount = await cards.filter({ has: page.locator('.label', { hasText: /^Casual and puzzle$/ }) }).count()
@@ -38,17 +38,19 @@ test('product catalogue, category filter, details and legal navigation', async (
   await filter.selectOption('Casual and puzzle')
   await expect(cards).toHaveCount(casualCount)
   await expect(cards.filter({ hasText: 'Match Dinos' })).toHaveCount(0)
-  await expect(cards.filter({ hasText: 'Fruity Crush' })).toBeVisible()
+  await expect(cards.filter({ hasText: 'Fishy Crush' })).toBeVisible()
   await filter.selectOption('')
   await expect(cards).toHaveCount(total)
   await expect(cards.filter({ hasText: 'Match Dinos' })).toBeVisible()
   await filter.selectOption('Casual and puzzle')
   await expect(cards).toHaveCount(casualCount)
-  await cards.filter({ hasText: 'Fruity Crush' }).click()
-  await expect(page.locator('.product-details')).toContainText('Historical product')
-  await expect(page.locator('.product-details .product-links a')).toHaveCount(0)
+  await cards.filter({ hasText: 'Fishy Crush' }).click()
+  await expect(page.getByRole('region', { name: 'Product images' })).toBeVisible()
+  await expect(page.locator('.showcase-hero img')).toHaveAttribute('src', /^https:\/\//)
+  await expect(page.locator('.showcase-gallery img').first()).toHaveAttribute('src', /^https:\/\//)
+  await expect(page.getByRole('heading', { name: 'Engineering considerations' })).toHaveCount(0)
   await page.getByRole('link', { name: 'Product privacy and legal information' }).click()
-  await expect(page).toHaveURL(/\/fruity-crush-privacy-policy\/$/)
+  await expect(page).toHaveURL(/\/fishy-crush-privacy-policy\/$/)
   await expect(page.locator('main a[href="/privacy-policy.html"]')).toBeVisible()
   await page.goto('/apps/')
   await expect(page.locator('.product-card[href="/projects/cashout.html"]')).toHaveCount(1)
@@ -84,5 +86,17 @@ test('Booking Online white-label apps use client attribution and support', async
     await expect(page).toHaveURL(new RegExp('/app-legal/' + variant.slug + '\\.html$'))
     await expect(page.locator('main a[href="https://data-protection.bookingonline.co.uk/"]')).toBeVisible()
     await expect(page.locator('main a[href="/privacy-policy.html"]')).toBeVisible()
+  }
+})
+
+
+test('unverified showcases are removed but legacy legal addresses remain', async ({ request }) => {
+  for (const path of ['/games/fruity-crush.html', '/apps/pak-road-services.html']) {
+    expect((await request.get(path, { maxRedirects: 0 })).status()).toBe(404)
+  }
+  for (const path of ['/games/', '/apps/', '/work.html', '/application-legal.html', '/sitemap.xml']) {
+    const html = await (await request.get(path)).text()
+    expect(html).not.toContain('/games/fruity-crush.html')
+    expect(html).not.toContain('/apps/pak-road-services.html')
   }
 })
