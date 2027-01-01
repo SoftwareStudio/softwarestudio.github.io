@@ -1,21 +1,40 @@
 ---
-description: Bespoke logistics software development for UK and US transport teams, including driver apps, dispatch, proof of delivery and CRM integration.
+seoTitle: Logistics Software & Driver App Development
+description: Connect courier dispatch, driver apps and proof of delivery to your transport management system. Start with one route and test what happens offline.
+enquiry: Which delivery update does your dispatch team still have to chase by phone?
 ---
 
-# Bespoke logistics software development
+# Bespoke logistics software for dispatch and delivery
 
-When a customer asks where a consignment is, the answer may sit on a driver’s phone. We build custom logistics software to connect driver apps, dispatch, customer records and reporting. [See what we built for a UK logistics operator](/projects/logistics.md).
+A driver has finished a drop. Dispatch is waiting for the photo. Finance wants to know whether it can raise an invoice. Which of those three things does the word **delivered** mean in your system?
 
-## Connect a driver app to your transport system
+We build driver apps and connect transport management systems (TMS), customer records and billing tools for courier and logistics teams. We start with the handover that costs your team the most phone calls.
 
-For a proof-of-delivery workflow, agree which system owns the job number and what counts as completion. A signature, a photograph and a partial delivery can each require different handling. Map those events to the transport management system (TMS) before designing the screens.
+## Can you keep your current TMS?
 
-## Test a route with poor reception
+If the TMS already plans routes and assigns job numbers, check what its driver app and integrations can do. Ask the supplier to demonstrate a partial delivery on a route with poor reception. If the driver and the office can both finish the job with the existing tools, a configuration change may be enough.
 
-Have a driver record a delivery offline, then reconnect twice. Check that dispatch sees one delivery, the correct time and the right evidence. If an invoice is triggered automatically, verify that it is created once.
+If the gap is in the handover, we can assess the available APIs and exports. For example, a connector could match a signed delivery note to a job in your TMS. A [custom mobile app](/services/mobile-apps.md) makes sense when drivers also need to capture evidence or handle exceptions away from a connection.
 
-## What to bring to a first call
+## What we have built
 
-An anonymised job sheet, the name of your existing TMS and one example of a failed handover will help us decide whether an integration or a custom app is the better starting point.
+For a [UK logistics operator](/projects/logistics.md), we connected driver applications, operations, customer records and reporting through APIs.
+
+Our work for Booking Online Ltd includes [BCN Driver App Lite](/apps/bcn-driver-app-lite.md), which returns delivery documents and recipient confirmations to the office. [BCN Driver App Pro](/apps/bcn-driver-app-pro.md) also supports photographic evidence and route updates.
+
+## What a first release could cover
+
+Take one route, one depot and one type of consignment. Agree which system assigns the job number and how each delivery attempt links back to it.
+
+- **Dispatch** can see who accepted the job and when the driver last received an update.
+- **Drivers** can save item counts, a reason for any shortfall and the required evidence offline. The app shows which updates still need to sync.
+- **Customer service** can see which items arrived and who will arrange the next visit.
+- **Finance** can see whether the job meets the agreed billing rule and what is holding it up.
+
+## How to judge a pilot
+
+Count the calls needed to locate delivery evidence per 100 stops. Record how long completed jobs wait for billing approval and how many need a correction. Compare similar routes before and during the pilot, keeping failed and partial deliveries in the figures.
+
+Use our [proof-of-delivery test for dispatch teams](/blog/dispatch-proof-of-delivery.md) to try a difficult stop.
 
 [Explore mobile app development](/services/mobile-apps.md) · [How to handle retries](/blog/driver-app-retries.md)

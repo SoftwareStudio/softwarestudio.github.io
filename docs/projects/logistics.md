@@ -20,4 +20,6 @@ Pick a completed job. Ask a dispatcher to find the driver’s last update and a 
 
 Now try a delivery that was only partly completed. A driver might return with one item while the office still has a single order marked as delivered. Can the adviser identify the item, see the reason for its return and tell the customer what happens next? Check whether the daily report tells the same story.
 
+Use this [partial delivery rehearsal](/blog/dispatch-proof-of-delivery.md) with your own dispatch team to trace a refused parcel from the driver’s phone to billing.
+
 [Explore bespoke logistics software](/industries/logistics.md) · [Read about mobile retries](/blog/driver-app-retries.md)

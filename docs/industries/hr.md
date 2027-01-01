@@ -1,25 +1,44 @@
 ---
-description: Integrate HR onboarding with equipment requests, manager approvals and payroll handovers while keeping each team’s tasks visible.
+seoTitle: HR Onboarding Automation & Integration
+description: Connect HR, IT and payroll so you can see who is ready to start, which tasks need attention and what happens when a new starter changes their date.
+enquiry: Which new starter task does your HR team spend the most time chasing?
 ---
 
-# Bespoke HR software and onboarding
+# HR onboarding automation from offer to first day
 
-A new starter needs a contract, equipment and access to the right tools. A late change to the start date can leave IT and payroll working to different schedules.
+On Friday afternoon, a manager asks if Monday’s new starter has a laptop and a working account. HR sent both requests a week ago. The manager still needs to know whether anyone has completed them.
 
-## Coordinate the handover
+We connect HR systems with IT, equipment and payroll workflows so the people responsible for each task can confirm the outcome. A manager can then see what is ready, what is missing and who can resolve it.
 
-Use the HR record as the source for the confirmed start date. Send each department just the details needed for its task, and distinguish a request from a completed action. Give the hiring manager a view of anything still outstanding.
+## Start with one handover
 
-## What should happen when a date changes?
+In a [2026 survey by HR software provider 50skills](https://www.50skills.com/state-of-hr-automation-2026), 97% of the 200 UK HR leaders surveyed reported errors or delays from manual work at least once a month. To find out where automation would help your team, look at the last few people you hired. Which task took the most follow-up emails? Which delay actually stopped someone working?
 
-Suppose a new colleague moves their start date back a fortnight. IT can reschedule account activation, but the courier may already have collected the laptop. Ask the equipment team to confirm delivery arrangements and keep the original tracking number against the request.
+Check your current HR software first. If its onboarding module can assign tasks, track completion and handle changes, start there. If IT or payroll works in a different system, we can assess whether a supported connector or a custom integration can return the missing confirmation.
 
-Payroll may have closed its monthly run. Give the payroll team a way to record when the change will take effect so the manager can answer the new starter’s questions.
+## A practical checklist for a new starter
 
-Some tasks also depend on the role. A teacher joining midway through term may need access to a [school trip register](/industries/schools.md) only while covering a particular class.
+Use the HR record for the confirmed start date. Agree what each team needs to receive and what counts as complete.
 
-## A scenario to test
+- **Hiring manager** confirms the role, location and equipment. An approver handles requests outside the usual package.
+- **IT** links the account request to a ticket and confirms the planned activation date. The person approving access can see when temporary permissions should expire.
+- **Equipment team** records dispatch and delivery separately so a laptop in transit stays visible.
+- **Payroll** confirms which pay run will include the starter and flags any pension administration that needs follow-up.
 
-Send the revised start date twice, as might happen if a connection drops. Check that IT receives one request and that no second laptop is dispatched.
+A hiring manager may only need to see that payroll has confirmed the task. Bank details can stay in payroll.
+
+## What if the start date moves?
+
+Suppose a new colleague postpones their start by a fortnight. IT can reschedule activation, but a courier has already collected the laptop. The equipment team needs the original tracking number and a decision about delivery. If payroll has closed its monthly run, someone needs to confirm when the change will take effect.
+
+Test the same update twice, then send the earlier date again. Check that the latest date still applies, the courier receives no second order and the manager can see the unresolved payroll decision. Our [workflow automation guide](/services/workflow-automation.md) explains how to handle updates arriving out of order.
+
+## When a temporary role ends
+
+A teacher may need access to a [school trip register](/industries/schools.md) while covering a particular class. If cover finishes early, close the temporary assignment and ask IT to confirm removal of that access. Keep the teacher’s other duties and permissions intact.
+
+## How to measure the first release
+
+For one department, compare the proportion of starters with all essential tasks complete by their first morning, the number of manual reminders per hire and the oldest unresolved task. Review exceptions with the people who handled them before expanding to more roles.
 
 [Connect your HR tools](/services/workflow-automation.md) · [Explore other industries](/industries/)
