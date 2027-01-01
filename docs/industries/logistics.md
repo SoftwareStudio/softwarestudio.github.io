@@ -19,3 +19,5 @@ Have a driver record a delivery offline, then reconnect twice. Check that dispat
 An anonymised job sheet, the name of your existing TMS and one example of a failed handover will help us decide whether an integration or a custom app is the better starting point.
 
 [Explore mobile app development](/services/mobile-apps.md) · [How to handle retries](/blog/driver-app-retries.md)
+
+If dispatch depends on a shared workbook, our [Excel replacement approach](/services/replace-excel.md) helps establish one authoritative job record.

@@ -2,14 +2,14 @@
 import { computed, onMounted, onUnmounted, type Component } from 'vue'
 import { syncThemeMode } from './appearance'
 import { useData } from 'vitepress'
-import { ArrowRight, ArrowUpRight, ArrowLeft, Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch } from '@lucide/vue'
+import { ArrowRight, ArrowUpRight, ArrowLeft, Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch, Sheet, GraduationCap } from '@lucide/vue'
 import SiteHeader from './SiteHeader.vue'
 import SiteFooter from './SiteFooter.vue'
 import PrivacyControls from './PrivacyControls.vue'
 import Stack from './Stack.vue'
 import ProductDetails from './ProductDetails.vue'
 import ProductShowcase from './ProductShowcase.vue'
-const { page, frontmatter: fm } = useData()
+const { page, frontmatter: fm, theme } = useData()
 let media: MediaQueryList | undefined
 onMounted(() => {
   media = matchMedia('(prefers-color-scheme: dark)')
@@ -21,7 +21,7 @@ onUnmounted(() => {
   media?.removeEventListener('change', syncThemeMode)
   window.removeEventListener('storage', syncThemeMode)
 })
-const icons: Record<string, Component> = { Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch }
+const icons: Record<string, Component> = { Blocks, Smartphone, Cloud, Workflow, RefreshCw, FileSearch, Sheet, GraduationCap }
 const back = computed(() => {
   const [section, file] = page.value.relativePath.split('/')
   if (file && file !== 'index.md' && ['blog', 'projects', 'industries', 'apps', 'games'].includes(section))
@@ -76,8 +76,17 @@ const back = computed(() => {
       <ProductShowcase v-if="fm.productType"/>
       <ProductDetails v-if="fm.productType"/>
       <aside v-if="!fm.collection && page.relativePath !== 'contact/index.md' && !fm.legal && !fm.settings" class="next-action">
-        <strong>Have a similar project in mind?</strong>
-        <a href="/contact/">Discuss it with an engineer →</a>
+        <template v-if="fm.enquiry">
+          <strong>{{ fm.enquiry }}</strong>
+          <div class="enquiry-links">
+            <a class="button green" :href="theme.whatsapp" data-enquiry-channel="whatsapp">Message us on WhatsApp</a>
+            <a href="/contact/" data-enquiry-channel="contact">Other contact options</a>
+          </div>
+        </template>
+        <template v-else>
+          <strong>Have a similar project in mind?</strong>
+          <a href="/contact/">Discuss it with an engineer →</a>
+        </template>
       </aside>
     </article>
   </main>

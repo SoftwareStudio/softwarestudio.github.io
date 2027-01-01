@@ -23,3 +23,5 @@ Group repeat visits by unit, location and fault. Three leaks in neighbouring fla
 Reopen a repair after the invoice arrives. Can the team see the original visit and the new work without paying twice?
 
 [Explore mobile inspections](/services/mobile-apps.md) · [Explore other industries](/industries/)
+
+If repair approvals live in a shared workbook, consider [replacing Excel with custom software](/services/replace-excel.md) for that workflow.

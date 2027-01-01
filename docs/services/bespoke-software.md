@@ -1,5 +1,6 @@
 ---
 description: Bespoke software development for UK and US businesses that need customer portals, operational systems and integrations with existing tools.
+enquiry: What is the one business rule your current software struggles to handle?
 ---
 
 # Bespoke software development
@@ -19,5 +20,7 @@ Try that example in a product demonstration. If changing one setting solves it, 
 ## What a first release could cover
 
 Take one order from enquiry to completion. Define who can change it, where the price comes from and what happens if the customer cancels. Build the smallest useful path, including one exception, then compare handling time and corrections against the existing process.
+
+If the shared workbook is the main problem, see [how to replace Excel with custom software](/services/replace-excel.md) while preserving useful reports.
 
 [See a UK logistics project](/projects/logistics.md) · [Explore workflow automation](/services/workflow-automation.md)

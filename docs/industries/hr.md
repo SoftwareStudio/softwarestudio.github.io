@@ -23,3 +23,5 @@ Some tasks also depend on the role. A teacher joining midway through term may ne
 Send the revised start date twice, as might happen if a connection drops. Check that IT receives one request and that no second laptop is dispatched.
 
 [Connect your HR tools](/services/workflow-automation.md) · [Explore other industries](/industries/)
+
+If a shared workbook controls start dates, explore [replacing Excel with a shared workflow](/services/replace-excel.md). For staff who draft induction materials, see [AI training for teams](/services/ai-training.md).
