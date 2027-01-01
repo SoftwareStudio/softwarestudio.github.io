@@ -118,3 +118,27 @@ test('unknown routes return HTTP 404 without redirects', async ({ request }) => 
     expect(response.status(), path).toBe(404)
   }
 })
+
+test('priority services are discoverable and lead to a consultation', async ({ page }) => {
+  await page.route('**/*', route => new URL(route.request().url()).origin === 'http://127.0.0.1:4173'
+    ? route.continue() : route.abort())
+  for (const [path, heading] of [
+    ['/services/legacy-modernisation.html', 'Legacy software modernisation without stopping operations'],
+    ['/services/replace-excel.html', 'Replace Excel with custom software'],
+    ['/services/ai-training.html', 'AI training for teams: use AI safely on your real work']
+  ]) {
+    await page.goto('/')
+    if (path === '/services/legacy-modernisation.html') await page.getByRole('button', { name: 'Reject all' }).click()
+    await page.locator('#services .service-grid a[href="' + path + '"]').click()
+    await expect(page.locator('main h1')).toHaveText(heading)
+    const contact = page.locator('main [data-enquiry-channel="whatsapp"]')
+    await expect(contact).toBeVisible()
+    await expect(contact).toHaveAttribute('href', await page.locator('footer .footer-contact').getAttribute('href'))
+    await expect(page.locator('main [data-enquiry-channel="contact"]')).toHaveAttribute('href', '/contact/')
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', origin + path)
+  }
+  await page.goto('/services/replace-excel.html')
+  await page.getByRole('link', { name: 'spreadsheet migration checklist' }).click()
+  await expect(page.locator('main h1')).toHaveText('A spreadsheet migration checklist for your first workflow')
+  await expect(page.locator('main a[href="/services/replace-excel.html"]')).toBeVisible()
+})

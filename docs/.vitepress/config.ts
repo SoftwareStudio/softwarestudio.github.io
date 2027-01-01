@@ -90,6 +90,8 @@ export default defineConfigWithTheme<StudioTheme>({
       'Cloud architecture': '/services/cloud-architecture.html',
       'Legacy modernisation': '/services/legacy-modernisation.html',
       'Workflow automation': '/services/workflow-automation.html',
+      'Replace Excel': '/services/replace-excel.html',
+      'AI training for teams': '/services/ai-training.html',
       'Software architecture': '/architecture.html',
       'AI development supervision': '/supervision.html',
       'Code review': '/code-review.html',

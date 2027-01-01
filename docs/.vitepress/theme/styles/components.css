@@ -53,7 +53,7 @@
 }
 
 .service-grid p {
-  font-size: 0.9375rem;
+  font-size: 1rem;
 }
 
 .symbol {
@@ -179,6 +179,21 @@ time, .byline { color: var(--green); font: 600 0.875rem ui-monospace, monospace;
   #engineering-insights, .proof { padding-block: 44px; }
 }
 
+.enquiry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  align-items: center;
+  margin-top: 8px;
+}
+.enquiry-links .button {
+  color: var(--accent-text);
+  text-decoration: none;
+  line-height: 1.45;
+  padding: 12px 18px;
+}
+.enquiry-links .button:hover { color: var(--hover-text); }
+.next-action strong { line-height: 1.5; font-size: 1.125rem; }
 .next-action {
   margin-top: 44px;
   padding: 24px;

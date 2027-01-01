@@ -25,3 +25,5 @@ We review pull requests against the business rules and design, check the tests a
 You receive a summary of what changed, outstanding risks and a release recommendation. We agree who makes the final decision before work starts.
 
 [See how we approach architecture](/architecture.md)
+
+For colleagues using AI in everyday office work, see [AI training for teams](/services/ai-training.md).

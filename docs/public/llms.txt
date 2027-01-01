@@ -9,10 +9,13 @@
 - [Cloud architecture](https://softwarestudio.co.uk/services/cloud-architecture.html)
 - [Legacy modernisation](https://softwarestudio.co.uk/services/legacy-modernisation.html)
 - [Workflow automation](https://softwarestudio.co.uk/services/workflow-automation.html)
+- [Replace Excel with custom software](https://softwarestudio.co.uk/services/replace-excel.html)
+- [AI training for teams](https://softwarestudio.co.uk/services/ai-training.html)
 - [Code review](https://softwarestudio.co.uk/code-review.html)
 
 ## Work and articles
 
+- [Spreadsheet migration checklist](https://softwarestudio.co.uk/blog/spreadsheet-migration-checklist.html)
 - [Industries](https://softwarestudio.co.uk/industries/): Example workflows and scenarios.
 - [Projects](https://softwarestudio.co.uk/projects/): Client work and product case studies.
 - [Mobile apps](https://softwarestudio.co.uk/apps/): Product catalogue, including client applications.

@@ -1,5 +1,6 @@
 ---
 description: Connect CRM, finance and operational systems with custom workflow automation, approval rules, exception handling and traceable API integrations.
+enquiry: Where does someone on your team still have to enter the same details twice?
 ---
 
 # Business workflow automation
@@ -19,5 +20,7 @@ Give each change a revision number from the HR system. Before applying an update
 ## Decide how to measure the work
 
 For a week, count the records staff retype, the corrections they make and how long the exceptions wait. Repeat after a small rollout. A faster average can hide a queue of difficult cases, so review the oldest unresolved items too.
+
+Start with [replacing a business-critical spreadsheet](/services/replace-excel.md) if that is where staff coordinate work today. For teams learning to use AI in daily tasks, see our [AI training approach](/services/ai-training.md).
 
 [Explore audit workflows](/industries/audit.md) · [See how we connect logistics systems](/projects/logistics.md)

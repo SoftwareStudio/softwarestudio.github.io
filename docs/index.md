@@ -30,6 +30,14 @@ services:
     link: /services/workflow-automation.html
     icon: Workflow
     text: Connect your CRM, finance tools and reporting so staff enter data once.
+  - name: Replace Excel
+    link: /services/replace-excel.html
+    icon: Sheet
+    text: Move live jobs and approvals into an app. Keep Excel for analysis.
+  - name: AI training for teams
+    link: /services/ai-training.html
+    icon: GraduationCap
+    text: Practise everyday tasks with approved tools and check the results.
   - name: Engineering reviews
     link: /code-review.html
     icon: FileSearch
