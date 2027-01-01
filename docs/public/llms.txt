@@ -4,6 +4,8 @@
 
 ## Services
 
+- [Google Business Profile and local listings](https://softwarestudio.co.uk/services/business-listings.html)
+- [AI coding agent supervision](https://softwarestudio.co.uk/supervision.html)
 - [Bespoke software](https://softwarestudio.co.uk/services/bespoke-software.html)
 - [Mobile apps](https://softwarestudio.co.uk/services/mobile-apps.html)
 - [Cloud architecture](https://softwarestudio.co.uk/services/cloud-architecture.html)

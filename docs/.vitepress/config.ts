@@ -106,7 +106,8 @@ export default defineConfigWithTheme<StudioTheme>({
       'Software architecture': '/architecture.html',
       'AI development supervision': '/supervision.html',
       'Code review': '/code-review.html',
-      'Debugging & recovery': '/debugging.html'
+      'Debugging & recovery': '/debugging.html',
+      'Google Business Profile': '/services/business-listings.html'
     },
     nav: { Industries: '/industries/', Projects: '/projects/', Blog: '/blog/' }
   }
