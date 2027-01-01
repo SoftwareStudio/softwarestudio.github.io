@@ -34,6 +34,10 @@ services:
     link: /code-review.html
     icon: FileSearch
     text: Check architecture, AI-generated code and release risks with an engineer.
+  - name: Local listings
+    link: /services/business-listings.html
+    icon: FileSearch
+    text: Help customers find the right branch, phone number and booking page.
 ---
 <script setup>
 import EngineeringInsights from './.vitepress/theme/EngineeringInsights.vue'
