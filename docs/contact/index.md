@@ -18,6 +18,8 @@ Tell us which part of the working day you would like to change. A few sentences 
 - **Your goal.** What would a successful first release change, and when do you need it?
 - **Your location.** Include your time zone and a suitable time to talk. We are based in Manchester, UK.
 
+Planning a [local project in Manchester](/manchester/) or [working with us from the US](/us/)? Tell us when the people who handle the work can join the conversation.
+
 ## Get in touch
 
 <p><a :href="theme.whatsapp">Message Software Studio on WhatsApp</a> · {{ theme.number }}</p>

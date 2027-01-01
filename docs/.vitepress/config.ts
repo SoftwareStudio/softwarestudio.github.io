@@ -62,10 +62,21 @@ export default defineConfigWithTheme<StudioTheme>({
       return
     }
     const url = origin + path
-    const studio = { '@type': 'Organization', name, url: origin + '/', logo: origin + '/logo.webp' }
+    const studio = {
+      '@type': 'Organization', '@id': origin + '/#studio', name,
+      url: origin + '/', logo: origin + '/logo.webp',
+      address: {
+        '@type': 'PostalAddress', streetAddress: '7 Avon Road',
+        addressLocality: 'Manchester', postalCode: 'M19 1HP', addressCountry: 'GB'
+      }
+    }
+    const region = path === '/manchester/' ? 'Greater Manchester' : path === '/us/' ? 'United States' : null
     const entity = post
       ? { '@type': 'BlogPosting', headline, datePublished: page.frontmatter.date,
-          author: studio, publisher: studio, mainEntityOfPage: url, description: summary }
+          author: studio, publisher: { '@id': studio['@id'] }, mainEntityOfPage: url, description: summary }
+      : region
+        ? { '@type': 'WebPage', name: page.title, url, description: summary,
+            mainEntity: { '@type': 'Service', name: headline, areaServed: region, provider: studio } }
       // Portfolio entries have no verified offer prices or review data for app rich results.
       : page.frontmatter.productType
         ? { '@type': 'WebPage', name: page.title, url, description: summary,

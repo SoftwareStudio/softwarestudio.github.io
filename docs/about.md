@@ -12,6 +12,10 @@ AI can produce a plausible implementation from a short prompt. Business rules of
 
 We bring those decisions into the design and review the implementation against them. You can see our approach in this [sample review](/review.md).
 
+## Working with our team
+
+Our [Manchester software development team](/manchester/) works with organisations across the North West. For [US software projects](/us/), we agree when both teams can review a change and how to hand over decisions between time zones.
+
 ## Starting a conversation
 
 Tell us what your software should do and where you are getting stuck. Please leave out credentials, customer records and private source code. We can agree a suitable way to share project material together.
