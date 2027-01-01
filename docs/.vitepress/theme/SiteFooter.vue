@@ -39,7 +39,9 @@ function openPrivacy() { window.dispatchEvent(new Event('studio-privacy-open')) 
         <a href="/work.html">Full portfolio</a>
         <a href="/apps/">Mobile apps</a>
         <a href="/games/">Games</a>
-        <a href="/review.html">Reviews</a>
+        <a href="/review.html">Sample review</a>
+        <a href="/manchester/">Manchester</a>
+        <a href="/us/">US businesses</a>
         <a href="/contact/">Contact</a>
         <a href="/about.html">About us</a>
         <a href="/terms-and-conditions.html">Terms and Conditions</a>
