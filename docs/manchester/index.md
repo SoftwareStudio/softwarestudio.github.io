@@ -28,6 +28,10 @@ Ask for a quote that separates the work people see from the work needed to conne
 
 A useful first scope names the users, the records to import, the systems that stay in place and a test your staff can run. We can estimate the essential work separately from later improvements, including any ongoing support you want.
 
+## Comparing Manchester software suppliers?
+
+Use our [one-page software development brief](/blog/how-to-write-a-software-development-brief.md) to give each team the same job and a difficult exception. Then use these [questions for shortlisted developers](/blog/choosing-a-software-development-company.md) to compare their estimates, first demonstration and handover arrangements.
+
 ## Can we meet locally?
 
 [Contact our Manchester team](/contact/) with your area, a preferred time and whether you would like to meet in person or online. We will agree the arrangements with you before you travel.

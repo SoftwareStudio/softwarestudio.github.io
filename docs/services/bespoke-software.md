@@ -28,6 +28,8 @@ If the shared workbook is the main problem, see [how to replace Excel with custo
 
 ## What will the first release cost?
 
+Use our [one-page software brief](/blog/how-to-write-a-software-development-brief.md) to describe the first job and [compare suppliers](/blog/choosing-a-software-development-company.md) against the same test.
+
 Bring a blank order form and an example of an exception your team handles manually. Our [Manchester software developers](/manchester/) can use the free initial consultation to separate the work needed for launch from changes that can wait.
 
 A portal that reads prices from one system is a different job from a portal that recalculates discounts, records approvals and updates two ledgers. Supplier access, the condition of historical data and the number of rules to test all affect the quote. A detailed written specification with acceptance tests can support a fixed price. We can also quote by stage.
