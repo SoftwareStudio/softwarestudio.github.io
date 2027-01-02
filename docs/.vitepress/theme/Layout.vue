@@ -40,7 +40,7 @@ const back = computed(() => {
   <main id="main-content" v-else-if="fm.home">
     <section class="wrap hero">
       <div>
-        <div class="label"><i/>{{ fm.label }}</div>
+        <div class="label"><i/><a href="/manchester/">{{ fm.label }}</a></div>
         <h1>{{ fm.heroTitle }} <em>{{ fm.highlight }}</em></h1>
         <p>{{ fm.intro }}</p>
         <div class="actions">

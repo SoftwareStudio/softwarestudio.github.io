@@ -14,7 +14,7 @@ We bring those decisions into the design and review the implementation against t
 
 ## Working with our team
 
-Our [Manchester software development team](/manchester/) works with organisations across the North West. For [US software projects](/us/), we agree when both teams can review a change and how to hand over decisions between time zones.
+Our [Manchester software development team](/manchester/) can meet online or in person to walk through a process with the staff who use it. Bring one routine job and one exception so we can compare the steps. For [US software projects](/us/), we agree when both teams can review a change and how to hand over decisions between time zones.
 
 ## Starting a conversation
 

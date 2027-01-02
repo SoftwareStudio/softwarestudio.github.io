@@ -1,10 +1,14 @@
 ---
-seoTitle: School MIS Integration and Trip Software
+seoTitle: Bespoke Education Software UK | School MIS
 description: Connect school trip permissions, registers and staff handovers to your MIS. Plan a change of supplier and test what happens when a pupil’s details change.
 enquiry: Which school task still depends on someone copying a list out of your MIS?
 ---
 
-# School MIS integration and bespoke software
+# Bespoke education software for UK schools
+
+We help school offices connect parent replies, staff handovers and registers to their management information system (MIS). Before adding another portal, check where a change can get lost between the office and the member of staff responsible for a pupil.
+
+## School trip example — what happens when consent changes?
 
 A parent withdraws permission for a trip just after a teacher prints the register. How does the school office know who has the old list and whether the teacher has seen the change?
 

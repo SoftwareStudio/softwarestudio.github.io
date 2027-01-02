@@ -1,5 +1,5 @@
 ---
-seoTitle: Legacy Software Modernisation in Stages
+seoTitle: Legacy Software Modernisation UK
 description: Replace ageing business software one workflow at a time. Plan a parallel run, reconcile data and rehearse rollback to minimise disruption to day-to-day operations.
 enquiry: Which part of your system has to keep running during the move?
 ---
@@ -8,11 +8,15 @@ enquiry: Which part of your system has to keep running during the move?
 
 When a booking system needs replacing, customers still need to place orders and finance still needs to close the month. We help UK and US teams move one workflow at a time, test it alongside the old system and rehearse switching back before staff depend on it.
 
+## Do you need a new system or help with the one you have?
+
+If your supplier has left and the next release is uncertain, start with [legacy software support](/services/legacy-software-support.md). If a platform limit is blocking a change, we can isolate the affected component, estimate that stage separately and agree the pace of the work around your budget.
+
 ## When an old application becomes a business risk
 
 Sometimes the problem is a single application that only runs on an old front-desk PC or Windows server. Updating the operating system without checking the application can break access to years of records or a critical workflow.
 
-- Microsoft lists 12 January 2027 as the end of extended support for [Windows Server 2016](https://learn.microsoft.com/en-gb/lifecycle/products/windows-server-2016).
+- Microsoft lists 12 January 2027 as the end of extended support for [Windows Server 2016](https://learn.microsoft.com/en-gb/lifecycle/products/windows-server-2016). [Check whether you need a server move or an application rewrite](/blog/windows-server-2016-end-of-support.md).
 - Standard support for Windows 10 version 22H2 ended on 14 October 2025. The second year of [commercial Extended Security Updates](https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates) began in October 2026.
 - Microsoft [Office 2021](https://learn.microsoft.com/en-us/lifecycle/products/office-2021) reached retirement in October 2026. Check any macros, add-ins and document integrations before upgrading.
 
@@ -27,6 +31,10 @@ Trace one transaction through the website, APIs, database, scheduled tasks and r
 A read-only report is a useful candidate. Run it against both systems and investigate differences in totals, date boundaries and cancelled records. Move writes only when the team has agreed who owns each record and how to handle changes made during a rollback.
 
 For a legacy .NET application, establish a supported target runtime, inventory third-party libraries, identify database and authentication dependencies, and test representative transactions before introducing live traffic. Our [legacy .NET migration checklist](/blog/dotnet-migration.md) explains how to choose that first report.
+
+## What should a parallel run prove?
+
+Give both versions the same set of orders and compare individual references as well as totals. One missing £50 order and one duplicate £50 order leave the total unchanged. Keep just one system responsible for collecting payment and sending confirmations. Agree who investigates each mismatch before moving the next workflow.
 
 ## Rehearse the switch back
 

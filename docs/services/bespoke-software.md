@@ -1,9 +1,10 @@
 ---
+seoTitle: Bespoke Software Development Services UK
 description: Bespoke software development for UK and US businesses that need customer portals, operational systems and integrations with existing tools.
 enquiry: What is the one business rule your current software struggles to handle?
 ---
 
-# Bespoke software development
+# Bespoke software development services for UK businesses
 
 When a standard product handles most of your work, the expensive part can be the last few steps. Someone exports a spreadsheet, checks the order against a second system and emails a manager for approval. We design custom software around those gaps.
 
@@ -23,4 +24,16 @@ Take one order from enquiry to completion. Define who can change it, where the p
 
 If the shared workbook is the main problem, see [how to replace Excel with custom software](/services/replace-excel.md) while preserving useful reports.
 
-[See a UK logistics project](/projects/logistics.md) · [Explore workflow automation](/services/workflow-automation.md)
+## What will the first release cost?
+
+Bring a blank order form and an example of an exception your team handles manually. Our [Manchester software developers](/manchester/) can use the free initial consultation to separate the work needed for launch from changes that can wait.
+
+A portal that reads prices from one system is a different job from a portal that recalculates discounts, records approvals and updates two ledgers. Supplier access, the condition of historical data and the number of rules to test all affect the quote. A detailed written specification with acceptance tests can support a fixed price. We can also quote by stage.
+
+## Could another team maintain it?
+
+You own the source code we develop for your project. We document how to build, test and release it. A practical handover test is to have another developer use those instructions to deploy a test copy and reproduce an agreed order total.
+
+For a UK logistics operator, we connected driver applications, customer records, operations and reporting. The [project overview](/projects/logistics.md) shows where each system fits.
+
+[Explore workflow automation](/services/workflow-automation.md)

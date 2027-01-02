@@ -1,10 +1,14 @@
 ---
-seoTitle: Mobile App Development for Field Teams
-description: Build a mobile app for drivers and field teams with offline capture, photo uploads and integration with dispatch or back-office systems.
+seoTitle: Mobile App Development Studio UK
+description: Explore business apps for iOS and Android, from receipt scanning to offline delivery photos. Compare internal distribution, public release and ongoing support.
 enquiry: What does your team need to record when they are away from a desk?
 ---
 
-# Custom mobile app development for drivers and field teams
+# Mobile app development studio for business and field teams
+
+Our Manchester team builds iOS and Android apps for staff and customers. We have delivered Angular and Vue apps through internal and public app stores. The first decision is often where a phone can save someone a second trip to a desk.
+
+## What happens when a driver loses signal?
 
 A driver takes a delivery photo in a loading bay with no signal. Can they leave for the next stop? Can the dispatcher tell the difference between a missing photo and one still waiting to upload?
 
@@ -31,6 +35,12 @@ If the phone has already sent a list of expected files, the report can flag the 
 We developed [BCN Driver App Lite](/apps/bcn-driver-app-lite.md) and [BCN Driver App Pro](/apps/bcn-driver-app-pro.md) for Booking Online Ltd, which publishes them through its own store accounts. Lite handles delivery documentation and recipient acceptance. Pro adds photographic evidence, messaging and live updates for office teams.
 
 Our [CashOut expense app](/projects/cashout.md) illustrates a different use of the camera. A receipt photograph gives the user a starting point for checking transaction details.
+
+## Who looks after the app after launch?
+
+For an internal app, agree who distributes updates and which devices staff use. For a public app, plan for customers who still have an older version installed. We can maintain the app, test operating system updates and check that [changes to the API](/services/api-integration.md) still work with older releases.
+
+[Discuss your app brief](/contact/) with one task to try, the devices involved and the system that needs the result.
 
 ## App Store and Google Play listing management
 

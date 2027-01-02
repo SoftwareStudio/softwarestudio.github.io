@@ -1,10 +1,20 @@
 ---
-seoTitle: HR Onboarding Automation & Integration
+seoTitle: Custom HR Software Development UK
 description: Connect HR, IT and payroll so you can see who is ready to start, which tasks need attention and what happens when a new starter changes their date.
 enquiry: Which new starter task does your HR team spend the most time chasing?
 ---
 
-# HR onboarding automation from offer to first day
+# Custom HR software development for approvals and onboarding
+
+We connect HR, payroll and staff systems when a change needs approval in one place and action in another. Start with the decision that people keep chasing by email.
+
+## Who approves a change after payroll closes?
+
+Imagine a manager approves a change in contracted hours after the payroll cut-off. HR needs the effective date, payroll needs to know which pay run to adjust and the employee needs confirmation. A custom approval workflow can keep the request open until payroll acknowledges it, with a record of who approved each step.
+
+Before building a connector, check whether your current HR system can already route the request. If the gap is an acknowledgement from payroll, a small [integration](/services/api-integration.md) may be enough.
+
+## Onboarding example — is the new starter ready?
 
 On Friday afternoon, a manager asks if Monday’s new starter has a laptop and a working account. HR sent both requests a week ago. The manager still needs to know whether anyone has completed them.
 
