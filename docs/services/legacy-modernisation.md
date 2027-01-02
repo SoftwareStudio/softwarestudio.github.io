@@ -12,6 +12,8 @@ When a booking system needs replacing, customers still need to place orders and 
 
 If your supplier has left and the next release is uncertain, start with [legacy software support](/services/legacy-software-support.md). If a platform limit is blocking a change, we can isolate the affected component, estimate that stage separately and agree the pace of the work around your budget.
 
+Use [one postponed change to compare a rewrite, refactoring and partial replacement](/blog/rewrite-or-refactor-legacy-software.md) before committing to a rebuild.
+
 ## When an old application becomes a business risk
 
 Sometimes the problem is a single application that only runs on an old front-desk PC or Windows server. Updating the operating system without checking the application can break access to years of records or a critical workflow.
@@ -31,6 +33,8 @@ Trace one transaction through the website, APIs, database, scheduled tasks and r
 A read-only report is a useful candidate. Run it against both systems and investigate differences in totals, date boundaries and cancelled records. Move writes only when the team has agreed who owns each record and how to handle changes made during a rollback.
 
 For a legacy .NET application, establish a supported target runtime, inventory third-party libraries, identify database and authentication dependencies, and test representative transactions before introducing live traffic. Our [legacy .NET migration checklist](/blog/dotnet-migration.md) explains how to choose that first report.
+
+For an application built with ASP.NET, [follow a Web Forms amendment through a staged migration](/blog/modernise-aspnet-web-forms.md), including the return to the old screen.
 
 ## What should a parallel run prove?
 
