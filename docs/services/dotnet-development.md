@@ -26,6 +26,8 @@ Imagine a customer changes their delivery address after receiving a quote. The n
 
 You can leave the booking screen in place until replacing it makes business sense. See [how to choose the first part of a .NET migration](/blog/dotnet-migration.md).
 
+Our [Web Forms migration walkthrough](/blog/modernise-aspnet-web-forms.md) covers permissions, open forms and the checks to run before switching users back.
+
 ## What can we build?
 
 - **Business software and SaaS.** Booking and payment systems, business management applications, customer and supplier portals, Windows desktop applications and background services.
