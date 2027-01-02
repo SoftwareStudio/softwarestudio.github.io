@@ -18,6 +18,8 @@ We build mobile apps around work that happens away from a desk. For a first rele
 
 A responsive web app can suit a team that looks up records and submits occasional forms. Test a mobile build early if the job depends on the camera, offline storage, background syncing or managed devices. We compare the development and support costs with the time saved on each task.
 
+Our [guide to business mobile app costs](/blog/business-mobile-app-development-cost.md) explains what we include in API-connected apps, which features change the quote and how to spread delivery over time.
+
 ## How should a driver app work offline?
 
 Agree which job details drivers can access without a connection and what must wait for confirmation from dispatch. Show when a photograph has been saved on the phone, when it is being uploaded and when the office has received it.
@@ -29,6 +31,8 @@ During a trial, interrupt the connection just after the server records a deliver
 Consider a [property inspection](/industries/real-estate.md) that starts on a phone and finishes on a tablet. The inspector saves twelve photographs in a basement. Only eight reach the office before the inspector opens the report on the tablet.
 
 If the phone has already sent a list of expected files, the report can flag the four missing images. Otherwise the inspector needs a way to confirm that the upload has finished on the original phone before signing off.
+
+[Run a two-person offline inspection test](/blog/offline-mobile-data-capture.md) to check what survives a restart and when the office can sign off.
 
 ## Examples of our mobile work
 
