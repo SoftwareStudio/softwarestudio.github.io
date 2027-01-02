@@ -10,13 +10,15 @@ A driver has finished a drop. Dispatch is waiting for the photo. Finance wants t
 
 We build driver apps and connect transport management systems (TMS), customer records and billing tools for courier and logistics teams. We start with the handover that costs your team the most phone calls.
 
-We build logistics software that connects dispatch and proof of delivery to your transport management system (TMS). A useful first change is a list of completed stops that still need evidence. Dispatch can chase a missing signature while accounts sees which jobs are ready to invoice.
+A useful first change is a list of completed stops that still need evidence. Dispatch can chase a missing signature while accounts sees [which charges are ready to invoice](/blog/proof-of-delivery-invoicing.md).
 
 ## Can you keep your current TMS?
 
 If the TMS already plans routes and assigns job numbers, check what its driver app and integrations can do. Ask the supplier to demonstrate a partial delivery on a route with poor reception. If the driver and the office can both finish the job with the existing tools, a configuration change may be enough.
 
 If the gap is in the handover, we can assess the available APIs and exports. For example, a connector could match a signed delivery note to a job in your TMS. A [custom mobile app](/services/mobile-apps.md) makes sense when drivers also need to capture evidence or handle exceptions away from a connection.
+
+Use our [driver app business case](/blog/custom-driver-app-business-case.md) to compare the office time saved with the extra time drivers spend at each stop.
 
 ## What we have built
 
