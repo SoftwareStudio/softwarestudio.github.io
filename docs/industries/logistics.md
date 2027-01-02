@@ -1,5 +1,5 @@
 ---
-seoTitle: Logistics Software & Driver App Development
+seoTitle: Logistics Software Development UK
 description: Connect courier dispatch, driver apps and proof of delivery to your transport management system. Start with one route and test what happens offline.
 enquiry: Which delivery update does your dispatch team still have to chase by phone?
 ---
@@ -9,6 +9,8 @@ enquiry: Which delivery update does your dispatch team still have to chase by ph
 A driver has finished a drop. Dispatch is waiting for the photo. Finance wants to know whether it can raise an invoice. Which of those three things does the word **delivered** mean in your system?
 
 We build driver apps and connect transport management systems (TMS), customer records and billing tools for courier and logistics teams. We start with the handover that costs your team the most phone calls.
+
+We build logistics software that connects dispatch and proof of delivery to your transport management system (TMS). A useful first change is a list of completed stops that still need evidence. Dispatch can chase a missing signature while accounts sees which jobs are ready to invoice.
 
 ## Can you keep your current TMS?
 
