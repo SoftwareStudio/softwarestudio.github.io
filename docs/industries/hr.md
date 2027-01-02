@@ -8,11 +8,19 @@ enquiry: Which new starter task does your HR team spend the most time chasing?
 
 We connect HR, payroll and staff systems when a change needs approval in one place and action in another. Start with the decision that people keep chasing by email.
 
+## Where a small HR application can help
+
+For one recruitment team, two people spent a couple of hours preparing and posting a vacancy across multiple channels. We connected the channels so one person could prepare the advert and a second could approve it. Publication then took as little as a minute after approval. The team could also schedule a vacancy or take it down.
+
+We’ve also built tools for screening applications, recording attendance at social care sites and tracking equipment through department moves. We can start with the step your current platform leaves to staff.
+
 ## Who approves a change after payroll closes?
 
 Imagine a manager approves a change in contracted hours after the payroll cut-off. HR needs the effective date, payroll needs to know which pay run to adjust and the employee needs confirmation. A custom approval workflow can keep the request open until payroll acknowledges it, with a record of who approved each step.
 
 Before building a connector, check whether your current HR system can already route the request. If the gap is an acknowledgement from payroll, a small [integration](/services/api-integration.md) may be enough.
+
+Use a temporary promotion that ends early to [compare an HR platform, an integration and a custom build](/blog/hr-platform-or-custom-software.md).
 
 ## Onboarding example — is the new starter ready?
 
@@ -36,6 +44,8 @@ Use the HR record for the confirmed start date. Agree what each team needs to re
 - **Payroll** confirms which pay run will include the starter and flags any pension administration that needs follow-up.
 
 A hiring manager may only need to see that payroll has confirmed the task. Bank details can stay in payroll.
+
+Try our [employee onboarding checklist for HR, IT and payroll](/blog/employee-onboarding-checklist.md) to test a last-minute change of induction venue.
 
 ## What if the start date moves?
 
