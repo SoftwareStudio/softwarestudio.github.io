@@ -16,7 +16,7 @@ Choose a routine job and one that went wrong. A blank form and a description of 
 
 For a transport team, we might follow a delivery from the depot to the accounts desk. If the photograph is already on the server, a new mobile app may change very little. We would check whether the photo carries the same job reference as the invoice, then see if the existing system can show accounts which jobs are ready.
 
-For a school office, we might follow a trip permission from a parent’s reply to the register a teacher takes on the coach. An [MIS integration](/industries/schools.md) is worth exploring if staff still have to reconcile two lists by hand.
+For a school office, we might check whether a community group can request a hall and projector for the same evening. Our [school booking example](/industries/schools.md) shows how staff kept the final say over each booking.
 
 ## What have we delivered?
 

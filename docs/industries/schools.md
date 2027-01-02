@@ -1,39 +1,39 @@
 ---
-seoTitle: Bespoke Education Software UK | School MIS
-description: Connect school trip permissions, registers and staff handovers to your MIS. Plan a change of supplier and test what happens when a pupil’s details change.
-enquiry: Which school task still depends on someone copying a list out of your MIS?
+seoTitle: Bespoke Education Software for UK Schools
+description: Explore parent portals, bilingual learning games and school lettings software. See how one school increased hire income while staff kept booking approval.
+enquiry: Which school booking, lesson or message home would you like to improve?
 ---
 
 # Bespoke education software for UK schools
 
-We help school offices connect parent replies, staff handovers and registers to their management information system (MIS). Before adding another portal, check where a change can get lost between the office and the member of staff responsible for a pupil.
+We build software for schools that need a better way to share classwork with families, help pupils practise at home or hire out rooms and equipment. Bring us one example of where your current tools fall short. We’ll help you check what you can do with them before you commission anything new.
 
-## School trip example — what happens when consent changes?
+## School lettings and equipment bookings
 
-A parent withdraws permission for a trip just after a teacher prints the register. How does the school office know who has the old list and whether the teacher has seen the change?
+One school told us its biggest improvement was **higher income from hiring out its facilities**. Previously, reception might have to send someone to the room to check a paper booking sheet. A projector could be booked separately for the whole day.
 
-We help schools and multi-academy trusts connect their management information system (MIS) to the tools staff use for trips, clubs and cover. The first step is to check what your current software can already do. Sometimes a change to an existing report saves the cost of a new application.
+We built an app that let community groups check rooms and equipment for the same time slot and request them online. Staff could reserve time for school activities and approve community bookings. The school also reported better use of equipment.
 
-## Which list can staff rely on?
+Try our [hall and projector booking test](/blog/when-schools-need-custom-software.md) with your current calendar.
 
-Keep pupil details and class membership in the MIS. For each trip, agree where staff record permission, who can change it and when the change takes effect. A register should show when it last received an update and flag any records the systems could not match.
+## Parent portals for classroom work and home revision
 
-Where a school uses Arbor, Bromcom or SIMS, we check the supplier’s supported connections, permissions and any extra licence costs before proposing an integration. A daily export may suit next term’s planning. A withdrawal just before departure needs a quicker route to the trip leader.
+Teachers used an app we built to photograph classwork and explain what to practise next. Parents and pupils had their own logins and could share work from home. Teachers approved access and could invite feedback on a piece of work without showing the author’s name to the group.
 
-## How does a change reach the coach?
+Some parents found time to reply after their children had gone to bed. Teachers could use those replies to decide what to revisit and which families to contact.
 
-Give each printed or downloaded register a version and a time. If a parent withdraws permission, show the office which version the leader has. If the device is offline, staff can follow the school’s agreed contact procedure and record who acknowledged the change. A system showing that it sent a message still needs to distinguish that from a reply.
+[Follow a piece of work from the classroom to a parent’s evening reply](/blog/school-parent-portal.md).
 
-## Who takes over an after-school club?
+## Learning games built around a teacher’s lesson
 
-Suppose a member of staff calls in sick. The office assigns a colleague to cover one session. The [staff system](/industries/hr.md) can supply the assignment, while the club organiser confirms who is attending.
+For a history topic, pupils identified a building from a picture using Arabic words, learnt its English name and then tried an English-only quiz. Children could practise again at home with a parent.
 
-The covering colleague needs access to that session’s register. When the session ends, the temporary access should expire. For a trust with several schools, test that a colleague at one site cannot see another school’s registers simply because both run a football club.
+We reused the game template for other topics, including laboratory equipment and parts of the body. If you bring a few words and pictures from a lesson, we can work out whether an existing quiz tool, a reusable template or a new activity would suit your pupils.
 
-## A scenario to test
+## Do we need to connect to the school MIS?
 
-If you are changing supplier, pick a trip that spans the switch. Rehearse a withdrawal, a class move and a change of leader using invented records. Ask the office to identify the current list, explain every difference and check the handover with the teacher.
+Start by identifying the information the task needs. A picture quiz may work without pupil records. A school trip register may need current class details and a way to show a teacher that a parent has changed their reply. If you are switching systems, our [MIS checklist](/blog/school-mis-migration.md) includes a practice run with fictional records.
 
-Our [school MIS migration checklist](/blog/school-mis-migration.md) gives you a rehearsal to run with both suppliers. If you are keeping your MIS, we can [connect one administration workflow](/services/workflow-automation.md) and measure how often staff still have to reconcile lists by hand.
+## What to bring to a first conversation
 
-For an initial discussion, the names of your systems, a blank form and a description of a difficult handover are enough. Please leave out pupil and family details.
+A blank booking sheet, a sample lesson or a made-up exchange between a parent and teacher is enough. Tell us who needs to approve the next step and how you would judge whether a small trial worked. Please leave out identifiable pupil and family information.
