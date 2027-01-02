@@ -18,6 +18,8 @@ Suppose a [property management team](/industries/real-estate.md) needs an ownerâ
 
 Try that example in a product demonstration. If changing one setting solves it, you can rule out a custom approval screen.
 
+[Run the complete supplier demonstration](/blog/when-to-replace-off-the-shelf-software.md) to see whether configuration, integration or replacement would solve the problem.
+
 ## What a first release could cover
 
 Take one order from enquiry to completion. Define who can change it, where the price comes from and what happens if the customer cancels. Build the smallest useful path, including one exception, then compare handling time and corrections against the existing process.
@@ -29,6 +31,8 @@ If the shared workbook is the main problem, see [how to replace Excel with custo
 Bring a blank order form and an example of an exception your team handles manually. Our [Manchester software developers](/manchester/) can use the free initial consultation to separate the work needed for launch from changes that can wait.
 
 A portal that reads prices from one system is a different job from a portal that recalculates discounts, records approvals and updates two ledgers. Supplier access, the condition of historical data and the number of rules to test all affect the quote. A detailed written specification with acceptance tests can support a fixed price. We can also quote by stage.
+
+[Compare two example portal quotes](/blog/bespoke-software-development-cost.md) and calculate how many manual requests you would need to eliminate to cover the extra cost.
 
 ## Could another team maintain it?
 

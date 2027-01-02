@@ -19,6 +19,8 @@ The first conversation is free. If you decide to proceed, we agree the scope of 
 3. **Maintenance.** Can we build the application from the available code and reproduce the behaviour your staff rely on?
 4. **First change.** How will staff test the fix, and how would we undo it if something went wrong?
 
+Use our [software handover checklist](/blog/software-handover-checklist.md) to check whether the available code matches production and rehearse an invoice run with your incoming developer.
+
 ### What if the source code is missing?
 
 We can start with a feasibility assessment. We examine available backups, deployment files, exports and supplier records to see what can be recovered. We explain which support options are practical given the material available and your rights to use it.
